@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Winterdorf Gummersbach",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T12:00:00+01:00",
-    "ort": "Steinmüllerallee, 51643 Gummersbach",
-    "preis": "",
-    "link": "http://www.winterdorf-gummersbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
-  },
-  {
-    "titel": "Weihnachtsmarkt Waldbröl",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T12:00:00+01:00",
-    "ort": "City Park am Merkurareal, Droste-Hülshoff-Strasse, 51545 Waldbröl",
-    "preis": "",
-    "link": "https://www.waldbroel.de/veranstaltung/weihnachtsmarkt-3-3/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 27. bis einschließlich 29. November läutet der Waldbröler Weihnachtsmarkt die Adventszeit ein. Aufgrund von Bauarbeiten an der neuen Markthalle findet der Weihnachtsmarkt in diesem Jahr nicht auf dem Marktplatz, sond"
-  },
-  {
     "titel": "Denklinger Burgweihnacht",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T13:00:00+01:00",
@@ -188,6 +168,26 @@
     "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
     "quelle": "Das Bergische",
     "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
+  },
+  {
+    "titel": "Winterdorf Gummersbach",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T12:00:00+01:00",
+    "ort": "Steinmüllerallee, 51643 Gummersbach",
+    "preis": "",
+    "link": "http://www.winterdorf-gummersbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
+    "titel": "Weihnachtsmarkt Waldbröl",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T12:00:00+01:00",
+    "ort": "City Park am Merkurareal, Droste-Hülshoff-Strasse, 51545 Waldbröl",
+    "preis": "",
+    "link": "https://www.waldbroel.de/veranstaltung/weihnachtsmarkt-3-3/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 27. bis einschließlich 29. November läutet der Waldbröler Weihnachtsmarkt die Adventszeit ein. Aufgrund von Bauarbeiten an der neuen Markthalle findet der Weihnachtsmarkt in diesem Jahr nicht auf dem Marktplatz, sond"
   },
   {
     "titel": "Mascha und der Bär -  der Winterzauber",
