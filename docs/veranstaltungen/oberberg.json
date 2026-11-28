@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Winterfest \"Rund um die Bonte Kerke\"",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T16:00:00+01:00",
-    "ort": "\"Bonte Kerke\" (Lieberhausen), Kirchplatz, 51647 Gummersbach",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Programm: Samstag: Vorabendprogramm zum Winterfest von 16 – 21 Uhr der Feuerwehr Löschgruppe Homert.Sonntag: 10.30 Uhr – Gottesdienst „Musik zum Advent“, Programm: Chor „Resonanz Wiehl“, Alt- und Sopranflöte, Orgel, Veeh"
-  },
-  {
     "titel": "Nachts im Museum",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T17:00:00+01:00",
@@ -20,36 +10,6 @@
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
-    "titel": "GWN Wintermärchen",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T17:00:00+01:00",
-    "ort": "Evangelische Kirche Nümbrecht, Hauptstraße, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Einschalten der Weihnachtsbeleuchtung, Bastelzelt Anglühen des Weihnachtsbaumes, Gänse- und Ballonfahrtverlosung, Posaunenchor Wirtenbach Veranstalter: Gemeindewerke Nümbrecht Veranstaltungsort: Evangelische Kirche (Vorp"
-  },
-  {
-    "titel": "Musical: Melodie des Meeres",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T19:00:00+01:00",
-    "ort": "Schauspielhaus Bergneustadt, Kölner Straße 273, 51702 Bergneustadt",
-    "preis": "ab 26 €",
-    "link": "http://www.schauspielhaus-bergneustadt.de/events/melodie%20des%20meeres%20musical%20von%20eva%20marie%20monhof%20%26%20leon%20gleser%20%E2%80%93%20regie%20christine%20bretz2026-11-28.html",
-    "quelle": "Das Bergische",
-    "teaser": "Melodie des Meeres ist ein neues, berührendes Musical von Eva-Marie Monhof und Leon Gleser – eine Geschichte über die Kraft der Musik, Vergangenheit und Gegenwart, Verlust und Neuanfang, Schuld und Vergebung. Im Zentrum "
-  },
-  {
-    "titel": "Krimilokal – Lokalkrimi: Heiter rieselt der Tod",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T19:30:00+01:00",
-    "ort": "Landhotel Napoleon, Lamsfuß 12, 51688 Wipperfürth",
-    "preis": "ab 90 €",
-    "link": "https://krimilokal-lokalkrimi.de/event/heiter-rieselt-der-tod-45/",
-    "quelle": "Das Bergische",
-    "teaser": "Weihnachtszeit: Glühwein und Plätzchenduft, Tannengrün und leuchtende Kerzen. Alle Jahre wieder steht Weihnachten ins Haus. Das Fest der Liebe. Aber was ist das? Statt Liebe gibt es nur Stress. Die Menschen hetzen schnel"
-  },
-  {
     "titel": "Glockenklang und Weihnachtszauber im Bergischen Drehorgelmuseum ",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T10:00:00+01:00",
@@ -58,6 +18,16 @@
     "link": "http://www.leierkastenheiterkeit.com./",
     "quelle": "Das Bergische",
     "teaser": "Glockenklang und Weihnachtszauber im Bergischen Drehorgelmuseums Ein Advents- und Weihnachtsprogramm mechanischer Musikinstrumente mit Geschichte, Gedichten und Liedern zum Mitsingen. Um Terminvereinbarungen für Einzelbe"
+  },
+  {
+    "titel": "Winterfest \"Rund um die Bonte Kerke\"",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T10:30:00+01:00",
+    "ort": "\"Bonte Kerke\" (Lieberhausen), Kirchplatz, 51647 Gummersbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Programm: Samstag: Vorabendprogramm zum Winterfest von 16 – 21 Uhr der Feuerwehr Löschgruppe Homert.Sonntag: 10.30 Uhr – Gottesdienst „Musik zum Advent“, Programm: Chor „Resonanz Wiehl“, Alt- und Sopranflöte, Orgel, Veeh"
   },
   {
     "titel": "Ling´r Winterwald",

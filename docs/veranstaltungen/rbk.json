@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Glühweinfest in Odenthal-Holz",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T16:00:00+01:00",
-    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T19:00:00+01:00",
@@ -158,6 +148,16 @@
     "link": "https://www.sinneswald.de/termine/termine-2026/trio-ivoire-resurrection",
     "quelle": "Das Bergische",
     "teaser": "„Resurrection“ ist ein rauschendes Fest der Klangfarben, der Virtuosität und des gegenseitigen Verstehens Aly Keïta, Hans Lüdemann und Christian Thomé bilden seit nunmehr 25 Jahren eines der faszinierendsten Trios der eu"
+  },
+  {
+    "titel": "Glühweinfest in Odenthal-Holz",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T16:00:00+01:00",
+    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+    "quelle": "Das Bergische",
+    "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
   },
   {
     "titel": "Klassik in der Mühle",
