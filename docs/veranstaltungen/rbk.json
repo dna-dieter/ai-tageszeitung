@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T13:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
     "titel": "Weihnachtsmarkt in Kürten",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T14:00:00+01:00",
@@ -138,6 +128,16 @@
     "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/weihnachtsbrunch",
     "quelle": "Das Bergische",
     "teaser": "Genießen Sie die traditionelle Vorweihnachtzeit und freuen sich zusammen mit Ihrer Familie, Freunden oder Kollegen auf weihnachtliche Köstlichkeiten und feine Gerichte. Was kann es Schöneres geben, als in der Vorweihnach"
+  },
+  {
+    "titel": "Refrather Weihnachtsdorf",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T13:00:00+01:00",
+    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.refrather-weihnachtsdorf.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
   },
   {
     "titel": "Öffentliche Führung im Bergischen Museum für Bergbau, Handwerk und Gewerbe",
