@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T15:00:00+01:00",
-    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
-    "preis": "",
-    "link": "https://weihnachtsmarkt-burscheid.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
-  },
-  {
-    "titel": "Weihnachtsbasar im GFO Hospiz Vinzenz Pallotti Bensberg",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T15:00:00+01:00",
-    "ort": "GFO Hospiz Vinzenz Pallotti Bensberg, Vinzenz-Pallotti-Straße 20, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Alle Jahre wieder, laden wir herzlich dazu ein, die Adventszeit mit uns zu begrüßen! Klaviermusik und Chorgesang schallen durch die Flure. Für die Feinschmecker bereiten wir Herzhaftes vom Grill und aus der Fritteuse sow"
-  },
-  {
     "titel": "Glühweinfest in Odenthal-Holz",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T16:00:00+01:00",
@@ -128,6 +108,16 @@
     "link": "http://www.dasbergische.de/",
     "quelle": "Das Bergische",
     "teaser": "Vom 27.-29.11.2026 findet auf der Karlheinz-Stockhausen-Platz wieder der alljährlicher Weihnachtsmarkt statt. Auch in diesem Jahr gibt es zahlreiche Aussteller, die das ganze Jahr gebastelt und gewerkelt haben und für ei"
+  },
+  {
+    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T13:00:00+01:00",
+    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
+    "preis": "",
+    "link": "https://weihnachtsmarkt-burscheid.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
   },
   {
     "titel": "Öffentliche Führung im Bergischen Museum für Bergbau, Handwerk und Gewerbe",

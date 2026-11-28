@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T15:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
-    "titel": "Nikolausmarkt am Heimatmuseum Bergneustadt",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T15:00:00+01:00",
-    "ort": "Heimatmuseum Bergneustadt, Wallstraße 1, 51702 Bergneustadt",
-    "preis": "",
-    "link": "http://www.heimatmuseum-bergneustadt.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Nikolausmarkt am Heimatmuseum in der historischen Altstadt Bergneustadts, der traditionell am ersten Adventswochenende stattfindet, wird ausschließlich von Neustädter Vereinen, Schulen, Kindergärten, etc. gestaltet. "
-  },
-  {
     "titel": "Winterfest \"Rund um die Bonte Kerke\"",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T16:00:00+01:00",
@@ -90,6 +70,16 @@
     "teaser": "5 Jahre Ling'r Winterwald Weihnachtsmarkt Freitag 27.11.2026 ab 18:00 Uhr Anleuchten an der Grillhütte Feuerzangenbowle und frische Wildwurst Samstag 28.11.2026 ab 14:00 Uhr Sonntag 29.11.2026 ab 11:00 Uhr Wild und Kunst"
   },
   {
+    "titel": "Nikolausmarkt am Heimatmuseum Bergneustadt",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T11:00:00+01:00",
+    "ort": "Heimatmuseum Bergneustadt, Wallstraße 1, 51702 Bergneustadt",
+    "preis": "",
+    "link": "http://www.heimatmuseum-bergneustadt.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Nikolausmarkt am Heimatmuseum in der historischen Altstadt Bergneustadts, der traditionell am ersten Adventswochenende stattfindet, wird ausschließlich von Neustädter Vereinen, Schulen, Kindergärten, etc. gestaltet. "
+  },
+  {
     "titel": "Adventstreff Wipperfürth",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T11:00:00+01:00",
@@ -128,6 +118,16 @@
     "link": "http://www.winterdorf-gummersbach.de/",
     "quelle": "Das Bergische",
     "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T12:00:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Weihnachtsmarkt Waldbröl",
