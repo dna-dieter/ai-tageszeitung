@@ -1,45 +1,5 @@
 [
   {
-    "titel": "Kunstausstellung Haus der Kunst",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
-  },
-  {
-    "titel": "Ling´r Winterwald",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Sportplatz Linde, Frangenberg 44, 51789 Lindlar",
-    "preis": "",
-    "link": "https://www.lindlar.de/tourismus-und-freizeit/aktuelles-und-termine/veranstaltungen/detail/6524.html",
-    "quelle": "Das Bergische",
-    "teaser": "5 Jahre Ling'r Winterwald Weihnachtsmarkt Freitag 27.11.2026 ab 18:00 Uhr Anleuchten an der Grillhütte Feuerzangenbowle und frische Wildwurst Samstag 28.11.2026 ab 14:00 Uhr Sonntag 29.11.2026 ab 11:00 Uhr Wild und Kunst"
-  },
-  {
-    "titel": "Weihnachtsmarkt Gimborn",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Schlosshotel Gimborn, Schloßstrasse 15, 51709 Marienheide",
-    "preis": "",
-    "link": "http://www.schlosshotelgimborn.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Klein und fein! Genussvoll und romantisch! Besinnlich und besonders! So beginnt die Vorweihnachtszeit! Bummelt gemütlich bei unseren Aussteller*innen und schaut in Ruhe nach handgemachten Geschenken, Kunst und Handwerk, "
-  },
-  {
-    "titel": "Adventsmarkt Marienhagen",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Dorfplatz Marienhagen, Dorfplatz, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Die Vereine und Institutionen aus Marienhagen/Pergenroth laden wieder zum gemeinsamen Start in die Weihnachtszeit auf dem Dorfplatz ein. Zahlreiche lokale Kunsthandwerker bieten ihre Waren an und mit einem abwechslungsre"
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T15:00:00+01:00",
@@ -120,6 +80,16 @@
     "teaser": "Glockenklang und Weihnachtszauber im Bergischen Drehorgelmuseums Ein Advents- und Weihnachtsprogramm mechanischer Musikinstrumente mit Geschichte, Gedichten und Liedern zum Mitsingen. Um Terminvereinbarungen für Einzelbe"
   },
   {
+    "titel": "Ling´r Winterwald",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T11:00:00+01:00",
+    "ort": "Sportplatz Linde, Frangenberg 44, 51789 Lindlar",
+    "preis": "",
+    "link": "https://www.lindlar.de/tourismus-und-freizeit/aktuelles-und-termine/veranstaltungen/detail/6524.html",
+    "quelle": "Das Bergische",
+    "teaser": "5 Jahre Ling'r Winterwald Weihnachtsmarkt Freitag 27.11.2026 ab 18:00 Uhr Anleuchten an der Grillhütte Feuerzangenbowle und frische Wildwurst Samstag 28.11.2026 ab 14:00 Uhr Sonntag 29.11.2026 ab 11:00 Uhr Wild und Kunst"
+  },
+  {
     "titel": "Adventstreff Wipperfürth",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T11:00:00+01:00",
@@ -168,6 +138,16 @@
     "link": "https://www.waldbroel.de/veranstaltung/weihnachtsmarkt-3-3/",
     "quelle": "Das Bergische",
     "teaser": "Vom 27. bis einschließlich 29. November läutet der Waldbröler Weihnachtsmarkt die Adventszeit ein. Aufgrund von Bauarbeiten an der neuen Markthalle findet der Weihnachtsmarkt in diesem Jahr nicht auf dem Marktplatz, sond"
+  },
+  {
+    "titel": "Kunstausstellung Haus der Kunst",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T14:00:00+01:00",
+    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
   },
   {
     "titel": "Mascha und der Bär -  der Winterzauber",

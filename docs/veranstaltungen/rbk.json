@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt in Kürten",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Rathaus, Karlheinz-Stockhausenplatz 1, 51515 Kürten",
-    "preis": "",
-    "link": "http://www.dasbergische.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 27.-29.11.2026 findet auf der Karlheinz-Stockhausen-Platz wieder der alljährlicher Weihnachtsmarkt statt. Auch in diesem Jahr gibt es zahlreiche Aussteller, die das ganze Jahr gebastelt und gewerkelt haben und für ei"
-  },
-  {
-    "titel": "Indoor Weihnachtsmarkt Dabringhausen",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T14:00:00+01:00",
-    "ort": "Mehrzweckhhalle Dabringhausen, An der Mehrzweckhalle 1, 42929 Wermelskirchen",
-    "preis": "",
-    "link": "https://www.regioactive.de/markt/indoor-weihnachtsmarkt-dabringhausen-2025-wermelskirchen-mehrzweckhalle-2025-11-29-ZDqr0PcMbL",
-    "quelle": "Das Bergische",
-    "teaser": "Der 38. Indoor-Weihnachtsmarkt findet unter dem gewohnten Dach der Dabringhausener Mehrzweckhalle statt. Samstag, den 29.11.2025 von 14:00 h bis 19:00 h Sonntag, den 30.11.2025 von 10:00 h bis 18:00 h Von den 60 Ausstell"
-  },
-  {
     "titel": "Weihnachtsmarkt: Ä Tännschen please!",
     "datum": "28. Nov 2026",
     "datum_raw": "2026-11-28T15:00:00+01:00",
@@ -138,6 +118,16 @@
     "link": "https://www.refrather-weihnachtsdorf.de/",
     "quelle": "Das Bergische",
     "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
+  },
+  {
+    "titel": "Weihnachtsmarkt in Kürten",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T13:00:00+01:00",
+    "ort": "Rathaus, Karlheinz-Stockhausenplatz 1, 51515 Kürten",
+    "preis": "",
+    "link": "http://www.dasbergische.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 27.-29.11.2026 findet auf der Karlheinz-Stockhausen-Platz wieder der alljährlicher Weihnachtsmarkt statt. Auch in diesem Jahr gibt es zahlreiche Aussteller, die das ganze Jahr gebastelt und gewerkelt haben und für ei"
   },
   {
     "titel": "Öffentliche Führung im Bergischen Museum für Bergbau, Handwerk und Gewerbe",
