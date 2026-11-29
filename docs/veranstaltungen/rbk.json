@@ -1,45 +1,5 @@
 [
   {
-    "titel": "Advents- und Weihnachtsbrunch",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T12:30:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 152 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/weihnachtsbrunch",
-    "quelle": "Das Bergische",
-    "teaser": "Genießen Sie die traditionelle Vorweihnachtzeit und freuen sich zusammen mit Ihrer Familie, Freunden oder Kollegen auf weihnachtliche Köstlichkeiten und feine Gerichte. Was kann es Schöneres geben, als in der Vorweihnach"
-  },
-  {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T13:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
-    "titel": "Weihnachtsmarkt in Kürten",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T13:00:00+01:00",
-    "ort": "Rathaus, Karlheinz-Stockhausenplatz 1, 51515 Kürten",
-    "preis": "",
-    "link": "http://www.dasbergische.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 27.-29.11.2026 findet auf der Karlheinz-Stockhausen-Platz wieder der alljährlicher Weihnachtsmarkt statt. Auch in diesem Jahr gibt es zahlreiche Aussteller, die das ganze Jahr gebastelt und gewerkelt haben und für ei"
-  },
-  {
-    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T13:00:00+01:00",
-    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
-    "preis": "",
-    "link": "https://weihnachtsmarkt-burscheid.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
-  },
-  {
     "titel": "Öffentliche Führung im Bergischen Museum für Bergbau, Handwerk und Gewerbe",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T14:00:00+01:00",
@@ -138,6 +98,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
+  },
+  {
+    "titel": "Refrather Weihnachtsdorf",
+    "datum": "30. Nov 2026",
+    "datum_raw": "2026-11-30T15:00:00+01:00",
+    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.refrather-weihnachtsdorf.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
   },
   {
     "titel": "Bensberger Hüttenzauber",
@@ -278,6 +248,26 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Es gibt viele unterschiedliche Aussteller damit für jeden was dabei ist. Der Weihnachtsmarkt findet rund um die Panorama Schirmbar statt. Und am 06. Dezember kommt mittags auch der Nikolaus."
+  },
+  {
+    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T15:00:00+01:00",
+    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
+    "preis": "",
+    "link": "https://weihnachtsmarkt-burscheid.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
+  },
+  {
+    "titel": "Advents- und Weihnachtsbrunch",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T12:30:00+01:00",
+    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
+    "preis": "ab 152 €",
+    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/weihnachtsbrunch",
+    "quelle": "Das Bergische",
+    "teaser": "Genießen Sie die traditionelle Vorweihnachtzeit und freuen sich zusammen mit Ihrer Familie, Freunden oder Kollegen auf weihnachtliche Köstlichkeiten und feine Gerichte. Was kann es Schöneres geben, als in der Vorweihnach"
   },
   {
     "titel": "Führung für Kinder in der Papiermühle Alte Dombach",
