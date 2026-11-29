@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Glühweinfest in Odenthal-Holz",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T16:00:00+01:00",
-    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T18:00:00+01:00",
@@ -18,26 +8,6 @@
     "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
     "quelle": "Das Bergische",
     "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
-    "titel": "Frau Höpker bittet zum Gesang - Mitsing Konzert",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T18:00:00+01:00",
-    "ort": "Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach",
-    "preis": "ab 28 €",
-    "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=9f6eb371-613f-42a4-b9ac-4616fda10fca&datum=29.11.2026",
-    "quelle": "Das Bergische",
-    "teaser": "Darf ich bitten? Sie darf. Seit 2008 begeistert die charismatische Künstlerin landauf landab mit einem musikalischen Gesangserlebnis das mehr ist als „nur“ gemeinsames Singen. Kein Wunder; Frau Höpkers Format ist einziga"
-  },
-  {
-    "titel": "Klassik in der Mühle",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T18:00:00+01:00",
-    "ort": "Relais & Châteaux Hotel Diepeschrather Mühle, Diepeschrath 2-6, 51469 Bergisch Gladbach",
-    "preis": "ab 109 €",
-    "link": "https://www.nelson-mueller.de/blogs/kulinarischer-kalender/jazz-in-der-muhle-23-11-und-21-12-25-mullers-in-der-muhle",
-    "quelle": "Das Bergische",
-    "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
   },
   {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
@@ -398,6 +368,16 @@
     "link": "http://www.becom.events/",
     "quelle": "Das Bergische",
     "teaser": "Nach der erfolgreichen Premiere im vergangenen Jahr erwartet die Besucher ein deutlich erweitertes Angebot: Zehn Tage Weihnachtswelt, mehr Fläche und zahlreiche Attraktionen für die ganze Familie. Freuen Sie sich auf fes"
+  },
+  {
+    "titel": "Glühweinfest in Odenthal-Holz",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T17:00:00+01:00",
+    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+    "quelle": "Das Bergische",
+    "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
   },
   {
     "titel": "Öffentliche Führung \"Papier – vom Handwerk zum Massenprodukt\"",
