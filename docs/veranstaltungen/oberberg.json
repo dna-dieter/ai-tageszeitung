@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Kunstausstellung Haus der Kunst",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T14:00:00+01:00",
-    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
-  },
-  {
     "titel": "Mascha und der Bär -  der Winterzauber",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T15:00:00+01:00",
@@ -78,6 +68,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am 02. und 03. Dezember, jeweils von 14:00 bis 16:00 Uhr können Kinder ab vier Jahren und ihre Familien in der Kur- & Touristinfo in Reichshof-Eckenhagen festliche Lichtgläser basteln. Beim nachhaltigen Bastelprojekt wer"
+  },
+  {
+    "titel": "Kunstausstellung Haus der Kunst",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T16:00:00+01:00",
+    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
   },
   {
     "titel": "Manufaktur Winterland",
