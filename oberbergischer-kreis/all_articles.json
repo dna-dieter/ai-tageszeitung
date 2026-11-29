@@ -1,5 +1,33 @@
 [
   {
+    "id": "b9324f01ab59",
+    "title": "Lichtblick im Derby: Löwen holen ersten Saisonsieg in Gummersbach",
+    "summary": "Oberberg – Während die HBD Löwen Oberberg nach dem Auswärtserfolg beim VfL Gummersbach II wieder an sich glauben, rutscht Nümbrecht weiter in die Krise - 'Sportsbar Lutter' präsentiert die Handball-Oberliga.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbol---------a-141119",
+    "published": "Sun, 29 Nov 2026 22:55:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach",
+      "nuembrecht"
+    ],
+    "fetched": "2026-11-29T23:17:52.423093",
+    "feed_kommunen": []
+  },
+  {
+    "id": "71ada54badb6",
+    "title": "HC-Reserve überrollt Oberwiehl - CVJM einfach noch zu grün",
+    "summary": "Oberberg - Gelpe/Strombach führt in Oberwiehl schon zur Pause mit 15 Toren - Wahlscheid erlebt bei MTV Köln II einen Tag zum Vergessen.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbfvl---------a-141123",
+    "published": "Sun, 29 Nov 2026 22:20:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T23:17:52.423217",
+    "feed_kommunen": []
+  },
+  {
     "id": "38b00f6f155f",
     "title": "Wichtiger Heimsieg: VfL klettert auf Platz Drei",
     "summary": "Gummersbach – Nach drei Niederlagen in Folge meldet sich Gummersbachs U17 im Kampf um die Meisterrunde zurück - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -23,19 +51,6 @@
       "gummersbach"
     ],
     "fetched": "2026-11-29T22:17:50.445862",
-    "feed_kommunen": []
-  },
-  {
-    "id": "c381d4a2dc23",
-    "title": "Wahlscheider Wölfinnen in Köln völlig chancenlos",
-    "summary": "Oberberg - Wahlscheid erlebt bei MTV Köln II einen Tag zum Vergessen.",
-    "link": "http://www.oberberg-aktuell.de/handball/hbfvl---------a-141123",
-    "published": "Sun, 29 Nov 2026 21:02:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-11-29T21:17:02.729245",
     "feed_kommunen": []
   },
   {
