@@ -1,5 +1,57 @@
 [
   {
+    "id": "d7fb3af20cfa",
+    "title": "Wetterwarnung: Erhöhte Glättegefahr durch gefrierenden Regen möglich",
+    "summary": "Oberberg – Der Deutsche Wetterdienst hat eine amtliche Wetterwarnung für den Sonntagnachmittag herausgegeben.",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/wetterwarnung--erh--hte-gl--ttegefahr-durch-gefrierenden-regen-m--glich-a-141145",
+    "published": "Sun, 29 Nov 2026 12:11:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T12:17:57.729893",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f8d313aaa0c7",
+    "title": "Einbrüche haben in der Weihnachtszeit Hochkonjunktur",
+    "summary": "Oberberg – Kriminelle nahmen in den vergangenen Tagen vor allem Wohnhäuser ins Visier und machten reiche Beute.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/einbr--che-haben-in-der-weihnachtszeit-hochkonjunktur-a-141144",
+    "published": "Sun, 29 Nov 2026 11:40:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T12:17:57.730162",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a74a78cafc64",
+    "title": "Micro-Car überschlägt sich und landet in Böschung",
+    "summary": "Wiehl – 17-Jähriger muss nach Unfall zwischen Kleinfischbach und Pfaffenberg ins Krankenhaus gebracht werden.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/micro-car---berschl--gt-sich-und-landet-in-b--schung-a-141143",
+    "published": "Sun, 29 Nov 2026 11:24:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-11-29T12:17:57.730283",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f0623b6a80c6",
+    "title": "Zwei Jugendliche bei Kollision verletzt",
+    "summary": "Reichshof – Drei Fahrzeuge waren in Unfall an der Autobahn-Anschlussstelle Eckenhagen verwickelt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-jugendliche-bei-kollision-verletzt-a-141142",
+    "published": "Sun, 29 Nov 2026 11:17:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-11-29T12:17:57.730387",
+    "feed_kommunen": []
+  },
+  {
     "id": "2d3b97488e89",
     "title": "HCGS verliert sein Heimspiel nach fulminanter Aufholjagd",
     "summary": "Oberberg - Die Regionalliga-Handballerinnen des HC Gelpe/Strombach holen gegen die Reserve des 1. FC Köln einen großen Rückstand auf und geben dennoch den Sieg aus der Hand - Die HBD Löwen Oberberg verlieren deutlich beim Tabellenführer Königshof.",
@@ -24,6 +76,114 @@
       "marienheide"
     ],
     "fetched": "2026-11-29T11:17:06.828556",
+    "feed_kommunen": []
+  },
+  {
+    "id": "21235cb0a046",
+    "title": "POL-GM: Micro-Car überschlägt sich in Böschung",
+    "summary": "Wiehl (ots) - Bei einem Verkehrsunfall auf einer Verbindungsstraße zwischen Wiehl-Kleinfischbach und Wiehl-Pfaffenberg ist am Samstag (28. November) ein 17-Jähriger leicht verletzt worden. Ein 16-jähriger Nümbrechter war gegen 15:20 Uhr mit ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399926",
+    "published": "Sun, 29 Nov 2026 11:04:05 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "nuembrecht"
+    ],
+    "fetched": "2026-11-29T12:17:55.936562",
+    "feed_kommunen": []
+  },
+  {
+    "id": "23f362123b1f",
+    "title": "POL-GM: Zusammenstoß beim Abbiegen",
+    "summary": "Reichshof (ots) - Bei einem Verkehrsunfall auf der L96 in Reichshof sind am Freitag (27. November) zwei Jugendliche leicht verletzt worden. Eine 46-jährige Reichshoferin fuhr gegen 15:50 Uhr auf der L96 aus Richtung Hespert und wollte mit ihrem VW ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399922",
+    "published": "Sun, 29 Nov 2026 11:02:53 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-11-29T12:17:55.936797",
+    "feed_kommunen": []
+  },
+  {
+    "id": "14b46df1dac9",
+    "title": "POL-GM: Schmuck und Bargeld bei Einbruch erbeutet",
+    "summary": "Wiehl; Nümbrecht (ots) - Unbekannte sind am Samstag (28. November) in Wohnhäuser in Wiehl und Nümbrecht eingebrochen. In Wiehl-Angfurten drangen sie zwischen 12 Uhr und 22:30 Uhr über die Terrassentür in ein Einfamilienhaus an der Straße \"Zur ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399919",
+    "published": "Sun, 29 Nov 2026 11:01:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "nuembrecht"
+    ],
+    "fetched": "2026-11-29T12:17:55.937001",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8bcc2b03ffed",
+    "title": "POL-GM: Einbrüche in Bergneustadt",
+    "summary": "Bergneustadt (ots) - Am Freitag (27. November) zwischen 10:45 Uhr und 18:20 Uhr drangen Unbekannte in ein Einfamilienhaus im Ortsteil Hackenberg, in der Straße Zum Knollen, ein. Sie hebelten die Terrassentür auf und durchsuchten mehrere Räume ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399916",
+    "published": "Sun, 29 Nov 2026 11:00:16 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-11-29T12:17:55.937223",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6a44b5c82bfd",
+    "title": "POL-GM: Einbrecher durchwühlen Einfamilienhaus",
+    "summary": "Marienheide (ots) - Unbekannte sind in der Zeit zwischen dem 24. November und dem 28. November (Samstag) in ein Einfamilienhaus in Kotthausen eingebrochen. Als der Bewohner am Samstag zurückkehrte, stellte er fest, dass Unbekannte die Terrassentür ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399915",
+    "published": "Sun, 29 Nov 2026 11:00:14 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-11-29T12:17:55.937445",
+    "feed_kommunen": []
+  },
+  {
+    "id": "426267d1bd40",
+    "title": "POL-GM: Einbrecher in Keilbeck unterwegs",
+    "summary": "Radevormwald (ots) - Am Samstag (28. November) kam es in Radevormwald zu zwei Einbrüchen. In der Straße \"Auf der Brede\" drangen Unbekannte zwischen 17:40 Uhr und 20:20 Uhr in ein Einfamilienhaus ein, indem sie eine Fensterscheibe einschlugen. Im ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399914",
+    "published": "Sun, 29 Nov 2026 11:00:13 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-11-29T12:17:55.937687",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9e09b4f24ae0",
+    "title": "POL-GM: Herabstürzende Eisplatte führt zu Verkehrsunfall",
+    "summary": "Marienheide (ots) - Eine herabfallende Eisplatte hat am Freitag (27. November) auf der Wipperfürther Straße bei Schmitzwipper zu einem Verkehrsunfall geführt. Gegen 12:15 Uhr war ein 62-jähriger Hückeswagener mit seinem VW auf der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399913",
+    "published": "Sun, 29 Nov 2026 11:00:06 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide",
+      "hueckeswagen",
+      "wipperfuerth"
+    ],
+    "fetched": "2026-11-29T12:17:55.937888",
+    "feed_kommunen": []
+  },
+  {
+    "id": "32f8b772fffa",
+    "title": "POL-GM: Unbekannte brechen in Lindlarer Firma ein",
+    "summary": "Lindlar (ots) - In der Nacht von Donnerstag auf Freitag (26./27. November) sind Einbrecher in eine Firma für Maschinenbau in der Gerberstraße eingestiegen. Die Unbekannten hebelten eine Seitentür auf und gelangten so in die Produktionshalle. Dort ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6399911",
+    "published": "Sun, 29 Nov 2026 11:00:00 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-11-29T12:17:55.938111",
     "feed_kommunen": []
   },
   {
