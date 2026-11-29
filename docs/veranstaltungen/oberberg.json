@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Winterdorf Gummersbach",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T12:00:00+01:00",
-    "ort": "Steinmüllerallee, 51643 Gummersbach",
-    "preis": "",
-    "link": "http://www.winterdorf-gummersbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
-  },
-  {
-    "titel": "Manufaktur Winterland",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T12:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
-    "titel": "Weihnachtsmarkt Waldbröl",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T12:00:00+01:00",
-    "ort": "City Park am Merkurareal, Droste-Hülshoff-Strasse, 51545 Waldbröl",
-    "preis": "",
-    "link": "https://www.waldbroel.de/veranstaltung/weihnachtsmarkt-3-3/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 27. bis einschließlich 29. November läutet der Waldbröler Weihnachtsmarkt die Adventszeit ein. Aufgrund von Bauarbeiten an der neuen Markthalle findet der Weihnachtsmarkt in diesem Jahr nicht auf dem Marktplatz, sond"
-  },
-  {
     "titel": "Kunstausstellung Haus der Kunst",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T14:00:00+01:00",
@@ -80,6 +50,16 @@
     "teaser": "Melodie des Meeres ist ein neues, berührendes Musical von Eva-Marie Monhof und Leon Gleser – eine Geschichte über die Kraft der Musik, Vergangenheit und Gegenwart, Verlust und Neuanfang, Schuld und Vergebung. Im Zentrum "
   },
   {
+    "titel": "Winterdorf Gummersbach",
+    "datum": "30. Nov 2026",
+    "datum_raw": "2026-11-30T12:00:00+01:00",
+    "ort": "Steinmüllerallee, 51643 Gummersbach",
+    "preis": "",
+    "link": "http://www.winterdorf-gummersbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "1. Dez 2026",
     "datum_raw": "2026-12-01T11:00:00+02:00",
@@ -98,6 +78,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am 02. und 03. Dezember, jeweils von 14:00 bis 16:00 Uhr können Kinder ab vier Jahren und ihre Familien in der Kur- & Touristinfo in Reichshof-Eckenhagen festliche Lichtgläser basteln. Beim nachhaltigen Bastelprojekt wer"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T17:30:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Nachts im Museum",
