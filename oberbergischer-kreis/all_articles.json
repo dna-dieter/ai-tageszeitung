@@ -1,5 +1,48 @@
 [
   {
+    "id": "0c7353451ceb",
+    "title": "Mit Herzschlagmusik die Vielfalt des Lebens ausloten",
+    "summary": "Gummersbach – Beim Moonlight Concert gingen der Kölner Musiker Michael Schweiger und seine Band in der Halle 32 auf eine Reise durch Musik und Poesie.",
+    "link": "http://www.oberberg-aktuell.de/gummersbach/mit-herzschlagmusik-die-vielfalt-des-lebens-ausloten-a-141138",
+    "published": "Sun, 29 Nov 2026 14:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-11-29T14:17:41.381185",
+    "feed_kommunen": []
+  },
+  {
+    "id": "16a93c15fdd8",
+    "title": "Zur richtigen Zeit",
+    "summary": "Oberberg – Wandötchen - Wan(deranek)dötchen - reale, aufgehübschte und erdachte Geschichten von Wanderungen im Bergischen von Anne Schmitz.",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/zur-richtigen-zeit-a-141070",
+    "published": "Sun, 29 Nov 2026 14:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T14:17:41.381322",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cc0a7cb1f909",
+    "title": "Glatteisgefahr im Bergischen: Wetterdienst gibt Warnung heraus",
+    "summary": "Gefrierender Regen sorgt am Nachmittag für erhöhte Unfallgefahr auf den Straßen in Remscheid und Umgebung.",
+    "link": "https://www.rga.de/lokales/remscheid/glatteisgefahr-im-bergischen-wetterdienst-gibt-warnung-heraus-NL25WZQP3VBPBICGLGZZ6WMWOE.html",
+    "published": "Sun, 29 Nov 2026 13:50:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ],
+    "fetched": "2026-11-29T14:17:36.162944",
+    "feed_kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ]
+  },
+  {
     "id": "8bbb0a92c5d9",
     "title": "Diebe in Radevormwald unterwegs: Hier schlugen Einbrecher zu",
     "summary": "Die Polizei rückte am Samstagabend zweimal in die Wupperorte aus: Einbrecher waren dort unterwegs. Das wurde erbeutet.",
@@ -41,6 +84,21 @@
     ],
     "fetched": "2026-11-29T12:17:57.730162",
     "feed_kommunen": []
+  },
+  {
+    "id": "cc3090106007",
+    "title": "Hundebestandsaufnahme – bitte Hundeanmeldung überprüfen!",
+    "summary": "In den kommenden drei Monaten ist beabsichtigt, dass die Stadt eine Hundebestandsaufnahme durchführt. Dabei soll überprüft werden, ob alle im Stadtgebiet gehaltenen Hunde ordnungsgemäß zur Hundesteuer angemeldet sind. Wir bitten […]",
+    "link": "https://www.waldbroel.de/hundebestandsaufnahme-bitte-hundeanmeldung-ueberpruefen/",
+    "published": "Sun, 29 Nov 2026 10:27:21 +0000",
+    "source": "Stadt Waldbröl (offiziell)",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-11-29T14:17:44.797739",
+    "feed_kommunen": [
+      "waldbroel"
+    ]
   },
   {
     "id": "a74a78cafc64",
