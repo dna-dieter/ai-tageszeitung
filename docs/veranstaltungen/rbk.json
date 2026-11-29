@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T11:00:00+01:00",
-    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
-  },
-  {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T11:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
-    "titel": "Weihnachtsmarkt auf Schloss Eulenbroich  ",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T11:00:00+01:00",
-    "ort": "Schloss Eulenbroich, Zum Eulenbroicher Auel 19, 51503 Rösrath",
-    "preis": "ab 7 €",
-    "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
-    "quelle": "Das Bergische",
-    "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
-  },
-  {
     "titel": "Weihnachtsmarkt der Begegnung in Bensberg",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T12:00:00+01:00",
@@ -160,6 +130,16 @@
     "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
   },
   {
+    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
+    "datum": "30. Nov 2026",
+    "datum_raw": "2026-11-30T11:00:00+01:00",
+    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
+  },
+  {
     "titel": "Wandern & Workout",
     "datum": "30. Nov 2026",
     "datum_raw": "2026-11-30T12:30:00+02:00",
@@ -168,6 +148,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "30. Nov 2026",
+    "datum_raw": "2026-11-30T17:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "Fondue Abende in der Bergischen Stube",
@@ -248,6 +238,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am Freitag, den 04.12.2026, endet die Kabarettreihe der IGP im Exil mit dem Andreas Rebers und seinem Programm „rein geschäftlich - Bilanz“. Was ist das Leben? Zufall? Witz, oder eben doch nur ein Geschäft? Um diese Frag"
+  },
+  {
+    "titel": "Weihnachtsmarkt auf Schloss Eulenbroich  ",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T11:00:00+01:00",
+    "ort": "Schloss Eulenbroich, Zum Eulenbroicher Auel 19, 51503 Rösrath",
+    "preis": "ab 7 €",
+    "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
+    "quelle": "Das Bergische",
+    "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
   },
   {
     "titel": "Märchenwald Winterzauber",
