@@ -1,5 +1,18 @@
 [
   {
+    "id": "4e107827d1bf",
+    "title": "Parkhäuser an Belastungsgrenze: Verband spricht von gutem Start ins Kölner Weihnachtsgeschäft",
+    "summary": "Die Stadt war am Samstag voll, gleichzeitig spielte der 1. FC Köln. Am Abend waren die Weihnachtsmärkte das Ziel.",
+    "link": "https://www.ksta.de/koeln/koelner-einzelhandel-zieht-positive-bilanz-zum-ersten-advent-1427895",
+    "published": "Sun, 29 Nov 2026 15:10:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T15:18:53.153358",
+    "feed_kommunen": []
+  },
+  {
     "id": "1ad9ac6addcc",
     "title": "Versammlung in Leverkusen: Nathanael Liminski bleibt Vorsitzender der CDU Mittelrhein",
     "summary": "Auf dem Bezirksparteitag in Leverkusen wurde Nathanael Liminski mit deutlicher Mehrheit als Vorsitzender der CDU Mittelrhein bestätigt.",
@@ -10,6 +23,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-11-29T14:18:53.467230",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1943cb51b64b",
+    "title": "„Hoffmanns Erzählungen“ in Köln: Ein Stück weit an behagliche Harmlosigkeit verschenkt",
+    "summary": "Guter bis ausgezeichneter Gesang, aber der brasilianische Regisseur André Heller-Lopes schöpft das Deutungspotenzial der Oper nicht aus.",
+    "link": "https://www.ksta.de/kultur-medien/hoffmanns-erzaehlungen-an-der-koelner-oper-guter-gesang-wenig-tiefe-1427843",
+    "published": "Sun, 29 Nov 2026 13:38:47 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-29T15:18:53.153390",
     "feed_kommunen": []
   },
   {
