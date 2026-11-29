@@ -30,16 +30,6 @@
     "teaser": "Die GEOLOGICA ist als Traditionsbörse für das Bergische Land in Bergisch Gladbach ein beliebter Treffpunkt für Fachleute und Sammler, die Mineralien und Fossilien tauschen, kaufen und verkaufen. Sie ist aber auch seit fü"
   },
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T11:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T11:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T11:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "Weihnachtsmarkt auf Schloss Eulenbroich  ",
@@ -120,6 +120,16 @@
     "teaser": "Jeden letzten Sonntag im Monat laden unsere fachkundigen Museumskenner auf einen unterhaltsamen und informativen Spaziergang ein. Im Haupthaus und auf dem Außengelände erfahren Sie Wissenswertes über das Leben und Arbeit"
   },
   {
+    "titel": "Trio Ivoire: RESURRECTION",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T15:00:00+01:00",
+    "ort": "SinnesWald, Wietsche 1, 42799 Leichlingen",
+    "preis": "",
+    "link": "https://www.sinneswald.de/termine/termine-2026/trio-ivoire-resurrection",
+    "quelle": "Das Bergische",
+    "teaser": "„Resurrection“ ist ein rauschendes Fest der Klangfarben, der Virtuosität und des gegenseitigen Verstehens Aly Keïta, Hans Lüdemann und Christian Thomé bilden seit nunmehr 25 Jahren eines der faszinierendsten Trios der eu"
+  },
+  {
     "titel": "Multivisionsshow Norwegen",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T15:00:00+01:00",
@@ -140,16 +150,6 @@
     "teaser": "Der Frauenchor Bella Melodica e.V lädt zusammen mit dem Musiker Les Searle zum Konzert. Geboten werden englische und deutsche Lieder wie \" Advent ist ein leuchten\" oder \" Ding dong merrily on high\". Der Musiker Les Searl"
   },
   {
-    "titel": "Trio Ivoire: RESURRECTION",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T15:00:00+01:00",
-    "ort": "SinnesWald, Wietsche 1, 42799 Leichlingen",
-    "preis": "",
-    "link": "https://www.sinneswald.de/termine/termine-2026/trio-ivoire-resurrection",
-    "quelle": "Das Bergische",
-    "teaser": "„Resurrection“ ist ein rauschendes Fest der Klangfarben, der Virtuosität und des gegenseitigen Verstehens Aly Keïta, Hans Lüdemann und Christian Thomé bilden seit nunmehr 25 Jahren eines der faszinierendsten Trios der eu"
-  },
-  {
     "titel": "Glühweinfest in Odenthal-Holz",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T16:00:00+01:00",
@@ -160,16 +160,6 @@
     "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
   },
   {
-    "titel": "Klassik in der Mühle",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T18:00:00+01:00",
-    "ort": "Relais & Châteaux Hotel Diepeschrather Mühle, Diepeschrath 2-6, 51469 Bergisch Gladbach",
-    "preis": "ab 109 €",
-    "link": "https://www.nelson-mueller.de/blogs/kulinarischer-kalender/jazz-in-der-muhle-23-11-und-21-12-25-mullers-in-der-muhle",
-    "quelle": "Das Bergische",
-    "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
-  },
-  {
     "titel": "Frau Höpker bittet zum Gesang - Mitsing Konzert",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T18:00:00+01:00",
@@ -178,6 +168,16 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=9f6eb371-613f-42a4-b9ac-4616fda10fca&datum=29.11.2026",
     "quelle": "Das Bergische",
     "teaser": "Darf ich bitten? Sie darf. Seit 2008 begeistert die charismatische Künstlerin landauf landab mit einem musikalischen Gesangserlebnis das mehr ist als „nur“ gemeinsames Singen. Kein Wunder; Frau Höpkers Format ist einziga"
+  },
+  {
+    "titel": "Klassik in der Mühle",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T18:00:00+01:00",
+    "ort": "Relais & Châteaux Hotel Diepeschrather Mühle, Diepeschrath 2-6, 51469 Bergisch Gladbach",
+    "preis": "ab 109 €",
+    "link": "https://www.nelson-mueller.de/blogs/kulinarischer-kalender/jazz-in-der-muhle-23-11-und-21-12-25-mullers-in-der-muhle",
+    "quelle": "Das Bergische",
+    "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
   },
   {
     "titel": "Wandern & Workout",
@@ -440,16 +440,6 @@
     "teaser": "Das Eifgenbachtal zählt völlig zu Recht zu den absoluten Glanzstücken im Bergischen Land. Mit seinem verwunschenen Charme und lauschigen Waldpfaden zieht uns das wunderschöne Bachtal nahe Altenberg sofort in seinen Bann."
   },
   {
-    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T14:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 29 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
-    "quelle": "Das Bergische",
-    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
-  },
-  {
     "titel": "Sunday Terrace Club Weihnachtsedition",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T14:00:00+01:00",
@@ -458,6 +448,16 @@
     "link": "http://www.hotel-zur-post.de/",
     "quelle": "Das Bergische",
     "teaser": "Freut euch auf einen gemütlichen Wintertag auf der Terrasse des Hotel Restaurant Zur Post in Odenthal. Mit winterlichen Gerichten und Snacks aus der Post-Küche, hausgemachtem Glühwein und weiteren heißen Getränken laden "
+  },
+  {
+    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T14:00:00+01:00",
+    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
+    "preis": "ab 29 €",
+    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
+    "quelle": "Das Bergische",
+    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
   },
   {
     "titel": "Der kleine Drache Kokosnuss reist um die Welt",

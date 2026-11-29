@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nachts im Museum",
-    "datum": "28. Nov 2026",
-    "datum_raw": "2026-11-28T17:00:00+01:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
-  },
-  {
     "titel": "Glockenklang und Weihnachtszauber im Bergischen Drehorgelmuseum ",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T10:00:00+01:00",
@@ -30,16 +20,6 @@
     "teaser": "Programm: Samstag: Vorabendprogramm zum Winterfest von 16 – 21 Uhr der Feuerwehr Löschgruppe Homert.Sonntag: 10.30 Uhr – Gottesdienst „Musik zum Advent“, Programm: Chor „Resonanz Wiehl“, Alt- und Sopranflöte, Orgel, Veeh"
   },
   {
-    "titel": "Ling´r Winterwald",
-    "datum": "29. Nov 2026",
-    "datum_raw": "2026-11-29T11:00:00+01:00",
-    "ort": "Sportplatz Linde, Frangenberg 44, 51789 Lindlar",
-    "preis": "",
-    "link": "https://www.lindlar.de/tourismus-und-freizeit/aktuelles-und-termine/veranstaltungen/detail/6524.html",
-    "quelle": "Das Bergische",
-    "teaser": "5 Jahre Ling'r Winterwald Weihnachtsmarkt Freitag 27.11.2026 ab 18:00 Uhr Anleuchten an der Grillhütte Feuerzangenbowle und frische Wildwurst Samstag 28.11.2026 ab 14:00 Uhr Sonntag 29.11.2026 ab 11:00 Uhr Wild und Kunst"
-  },
-  {
     "titel": "Nikolausmarkt am Heimatmuseum Bergneustadt",
     "datum": "29. Nov 2026",
     "datum_raw": "2026-11-29T11:00:00+01:00",
@@ -48,6 +28,16 @@
     "link": "http://www.heimatmuseum-bergneustadt.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Nikolausmarkt am Heimatmuseum in der historischen Altstadt Bergneustadts, der traditionell am ersten Adventswochenende stattfindet, wird ausschließlich von Neustädter Vereinen, Schulen, Kindergärten, etc. gestaltet. "
+  },
+  {
+    "titel": "Ling´r Winterwald",
+    "datum": "29. Nov 2026",
+    "datum_raw": "2026-11-29T11:00:00+01:00",
+    "ort": "Sportplatz Linde, Frangenberg 44, 51789 Lindlar",
+    "preis": "",
+    "link": "https://www.lindlar.de/tourismus-und-freizeit/aktuelles-und-termine/veranstaltungen/detail/6524.html",
+    "quelle": "Das Bergische",
+    "teaser": "5 Jahre Ling'r Winterwald Weihnachtsmarkt Freitag 27.11.2026 ab 18:00 Uhr Anleuchten an der Grillhütte Feuerzangenbowle und frische Wildwurst Samstag 28.11.2026 ab 14:00 Uhr Sonntag 29.11.2026 ab 11:00 Uhr Wild und Kunst"
   },
   {
     "titel": "Adventstreff Wipperfürth",
@@ -170,6 +160,16 @@
     "teaser": "Am 02. und 03. Dezember, jeweils von 14:00 bis 16:00 Uhr können Kinder ab vier Jahren und ihre Familien in der Kur- & Touristinfo in Reichshof-Eckenhagen festliche Lichtgläser basteln. Beim nachhaltigen Bastelprojekt wer"
   },
   {
+    "titel": "Nachts im Museum",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T17:00:00+01:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
+  },
+  {
     "titel": "Hückeswagener Hüttenzauber ",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T17:00:00+01:00",
@@ -200,6 +200,16 @@
     "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
   },
   {
+    "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T11:00:00+01:00",
+    "ort": "Rathaus Wiehl, Bahnhofstr. 1, 51674 Wiehl",
+    "preis": "",
+    "link": "https://www.wiehl.de/aktuelles/veranstaltungskalender/veranstaltung/?id=3377",
+    "quelle": "Das Bergische",
+    "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
+  },
+  {
     "titel": "Weihnachtsmarkt Wiehl",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T11:00:00+01:00",
@@ -218,16 +228,6 @@
     "link": "http://www.hofladen-uelfetal.de/",
     "quelle": "Das Bergische",
     "teaser": "Am 5. Dezember wird es weihnachtlich im Ülfetal: Der Nikolaus schaut vorbei und bringt gemütliche Stimmung für Groß und Klein mit. Dazu gibt es leckeren Waffelduft und warme Getränke – perfekt für eine kleine Adventspaus"
-  },
-  {
-    "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T11:00:00+01:00",
-    "ort": "Rathaus Wiehl, Bahnhofstr. 1, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.wiehl.de/aktuelles/veranstaltungskalender/veranstaltung/?id=3377",
-    "quelle": "Das Bergische",
-    "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
   },
   {
     "titel": "Benefiz Hundeweihnachtsmarkt ",
@@ -250,16 +250,6 @@
     "teaser": "Am zweiten Adventswochenende öffnen wir die Türen unseres Wintermarkt im Waldheim Dörspetal. Freuen Sie sich auf Honig, Marmeladen, Schmuck, Keramik, winterliche Dekoration, Holzarbeiten und vieles mehr – liebevoll gefer"
   },
   {
-    "titel": "Kasperle und die verschwundene Nikolaus-Socke",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "Eckenhääner Huus, Reichshofstraße 30, 51580 Reichshof",
-    "preis": "ab 10 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Am Samstag, den 5.12. wird es im Eckenhääner Huus (Reichshofstr. 30, 51580 Reichshof-Eckenhagen) vorweihnachtlich. Zu Gast ist das mobile Puppentheater PuppenSpielZauber mit dem Stück „Kasperle und die verschwundene Niko"
-  },
-  {
     "titel": "Nikolausmarkt in Holpe",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T15:00:00+01:00",
@@ -268,6 +258,16 @@
     "link": "http://heimatverein-holpe.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Nikolausmarkt in Holpe findet, wie immer, am Fritz-Wingen-Platz/Schulhof und im ev. Gemeindehaus statt. Die Bewirtung erfolgt durch die Holper Vereine (Löschgruppe, SG Holpe-Wallerhausen, Heimatverein), sowie Kaffee "
+  },
+  {
+    "titel": "Kasperle und die verschwundene Nikolaus-Socke",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T15:00:00+01:00",
+    "ort": "Eckenhääner Huus, Reichshofstraße 30, 51580 Reichshof",
+    "preis": "ab 10 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Am Samstag, den 5.12. wird es im Eckenhääner Huus (Reichshofstr. 30, 51580 Reichshof-Eckenhagen) vorweihnachtlich. Zu Gast ist das mobile Puppentheater PuppenSpielZauber mit dem Stück „Kasperle und die verschwundene Niko"
   },
   {
     "titel": "5. jecker Weihnachtsmarkt in Morsbach",
@@ -370,16 +370,6 @@
     "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
   },
   {
-    "titel": "Die gemütliche Kurzstrecke",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T14:00:00+01:00",
-    "ort": "Eissporthalle Wiehl, Mühlenstraße 23, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "einfache Wege, ca. 4-5 km Schlusseinkehr: möglich Veranstalter: SGV Abteilung Homburger Land Treffpunkt: 14:00 Uhr Wiehl, Parkplatz Vorderbereich Eissporthalle Wanderführer: Rosemarie Romboy"
-  },
-  {
     "titel": "Christkindmarkt Engelskirchen",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T14:00:00+01:00",
@@ -388,6 +378,16 @@
     "link": "http://www.engelskirchen.de/",
     "quelle": "Das Bergische",
     "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
+  },
+  {
+    "titel": "Die gemütliche Kurzstrecke",
+    "datum": "11. Dez 2026",
+    "datum_raw": "2026-12-11T14:00:00+01:00",
+    "ort": "Eissporthalle Wiehl, Mühlenstraße 23, 51674 Wiehl",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "einfache Wege, ca. 4-5 km Schlusseinkehr: möglich Veranstalter: SGV Abteilung Homburger Land Treffpunkt: 14:00 Uhr Wiehl, Parkplatz Vorderbereich Eissporthalle Wanderführer: Rosemarie Romboy"
   },
   {
     "titel": "Fackelwanderung mit Schnitzeljagd",
