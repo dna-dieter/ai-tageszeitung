@@ -428,5 +428,35 @@
     "link": "http://www.kirchefueroberberg.de/weihnachten",
     "quelle": "Das Bergische",
     "teaser": "Der Himmel ist nicht weit weg. Gott selbst blieb nicht unerreichbar für uns, sondern kam und wurde Mensch, so wie wir. Durch Jesus berührte der Himmel die Erde. Wonach du auch in diesem Leben suchst, es ist doch so simpe"
+  },
+  {
+    "titel": "Neujahrsblues",
+    "datum": "16. Jan 2027",
+    "datum_raw": "2027-01-16T18:30:00+01:00",
+    "ort": "Eckenhääner Huus, Reichshofstraße 30, 51580 Reichshof",
+    "preis": "ab 25 €",
+    "link": "https://www.reichshof.org/veranstaltungen/index.html?idart=11259&client=1",
+    "quelle": "Das Bergische",
+    "teaser": "Am 16. Januar 2027 wird Reichshof-Eckenhagen zum Treffpunkt für hochkarätigen Blues: Mundharmonika-Virtuose Chris Kramer und Hamburger Blues-Ikone Abi Wallenstein gestalten gemeinsam den dritten Neujahrs-Blues der Gemein"
+  },
+  {
+    "titel": "80s/90s Flashback Musikvideoparty in der PM1, Homburger Papiermühle!",
+    "datum": "23. Jan 2027",
+    "datum_raw": "2027-01-23T19:00:00+01:00",
+    "ort": "Homburger Papiermühle, PM1, Homburger Papiermühle 1, 51588 Nümbrecht",
+    "preis": "",
+    "link": "http://www.facebook.com/events/1104189012189004",
+    "quelle": "Das Bergische",
+    "teaser": "Die 80’s/90s Flashback Rock ‘n Pop Party führt euch auf einer musikalischen Reise zurück in die revolutionären 80er und 90er Jahre. Euch erwarten 100% Musik- und Video-Clips zu den typischen Hits und zeitlosen Klassikern"
+  },
+  {
+    "titel": "Krimidinner: Ein todsicheres Wiedersehen",
+    "datum": "23. Jan 2027",
+    "datum_raw": "2027-01-23T19:30:00+01:00",
+    "ort": "Landhotel Napoleon, Lamsfuß 12, 51688 Wipperfürth",
+    "preis": "ab 90 €",
+    "link": "https://krimilokal-lokalkrimi.de/event/ein-todsicheres-wiedersehen-34/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Tatort Sie sind garantiert neugierig, was Ihre ehemaligen Kommilitonen heute machen! Was ist nur aus den Prof- Lieblingen, was aus der süßen Schwarzhaarigen und dem Romeo der Uni geworden? Lassen Sie beim Campus- Tre"
   }
 ]
