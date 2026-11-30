@@ -1,5 +1,150 @@
 [
   {
+    "id": "b10e6fc2151b",
+    "title": "Bergneustadt: Abriss am ehemaligen Extra-Markt läuft – Platz für Rettungswache und Wohnungen",
+    "summary": "Der ehemalige Extra-Markt an der Othestraße in Bergneustadt wird abgerissen, den Parkplatz hat die Stadt am 18. November bis auf Weiteres gesperrt. Geplant sind eine Rettungswache des Kreises und Wohnungen.",
+    "link": "https://www.news-on-tour.de/347262/bergneustadt-extra-markt-abriss/",
+    "published": "Mon, 30 Nov 2026 14:09:25 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-11-30T15:18:56.976380",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5c48b12e3960",
+    "title": "Nach 20 Jahren: TuS Wiehl beendet Sportabzeichen-Aktion",
+    "summary": "Nach 20 Jahren beendet der TuS Wiehl seine Jedermann-Aktion: Sinkende Teilnehmerzahlen und der Aufwand machten das Angebot kaum noch machbar.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/tus-wiehl-beendet-aktion-zum-deutschen-sportabzeichen-1428673",
+    "published": "Mon, 30 Nov 2026 14:46:02 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-11-30T15:19:01.669415",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3946cd0cb021",
+    "title": "Bach trifft Rilke: Schweigers Band spielt in Halle 32",
+    "summary": "Das Moonlight Konzert des Kölner Singer-Songwriters Michael Schweiger gefällt in der Halle 32 in Gummersbach mit Bach und Händel.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/michael-schweiger-moonlight-konzert-in-der-gummersbacher-halle-32-1428665",
+    "published": "Mon, 30 Nov 2026 14:44:10 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-11-30T15:19:01.669568",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d7ca93a1f5b3",
+    "title": "Wunschbäume in Oberberg: Geschenke für bedürftige Kinder",
+    "summary": "AOK, Sparkasse und Caritas starten ihre Wunschbaumaktion: Wer einen Wunschzettel pflückt, kann bis zum 12. Dezember Kindern eine Freude machen.",
+    "link": "https://www.ksta.de/region/oberberg/wunschbaumaktion-in-oberberg-geschenke-fuer-beduerftige-kinder-1428652",
+    "published": "Mon, 30 Nov 2026 14:41:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T15:19:01.669746",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a43e3618ae62",
+    "title": "Drolshagen-Frenkhausen: Krippenweg lädt zum Sternen-Spaziergang",
+    "summary": "In Drolshagen-Frenkhausen heißt es wieder „Folge dem Stern“: Entlang des Weges laden 70 Krippen zum Innehalten und Entdecken ein.",
+    "link": "https://www.ksta.de/region/oberberg/krippenweg-in-drolshagen-frenkhausen-70-krippen-laden-ein-1428647",
+    "published": "Mon, 30 Nov 2026 14:36:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T15:19:01.669917",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b49777275496",
+    "title": "Windräder in Lindlar: Bau liegt gut im Zeitplan",
+    "summary": "Der Bau der drei Windräder auf dem Lindlarer Vogelpark liegt gut im Zeitplan, die Flügel sollen im Spätsommer montiert werden.",
+    "link": "https://www.ksta.de/region/oberberg/lindlar/windpark-lindlar-bau-der-drei-windraeder-liegt-im-zeitplan-1428643",
+    "published": "Mon, 30 Nov 2026 14:33:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-11-30T15:19:01.670057",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cf75be1be25b",
+    "title": "Rekord in Marienhagen: 1603 Läufer im Glühweinfieber",
+    "summary": "Der 14. Glühweinlauf in Marienhagen lockt mit 1603 Startern so viele Menschen an wie nie – 650 Liter Glühwein warten im Ziel.",
+    "link": "https://www.ksta.de/region/oberberg/gluehweinlauf-in-marienhagen-1603-laeufer-sorgen-fuer-rekord-1428631",
+    "published": "Mon, 30 Nov 2026 14:26:57 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T15:19:01.670212",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cba0ea8b93da",
+    "title": "Bergneustadt saniert Freibad: Bund gibt 777.000 Euro dazu",
+    "summary": "Der Stadtrat beschließt einstimmig die Sanierung des Bergneustädter Freibads, während Max Schultz den Förderverein anführt.",
+    "link": "https://www.ksta.de/region/oberberg/bergneustadt/bergneustadt-stadtrat-beschliesst-energetische-freibad-sanierung-1428623",
+    "published": "Mon, 30 Nov 2026 14:24:08 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-11-30T15:19:01.670362",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1ddf33c11b9e",
+    "title": "Aktionstag vom Lindengymnasium: Spenden zum ersten Advent",
+    "summary": "Beim Aktionstag des Lindengymnasiums in Gummersbach und beim Basar der Lichtbrücke in Engelskirchen stand der gute Zweck im Mittelpunkt.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/lindengymnasium-gummersbach-aktionstag-lindenfunkeln-fuer-den-guten-zweck-1428615",
+    "published": "Mon, 30 Nov 2026 14:17:56 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach",
+      "engelskirchen"
+    ],
+    "fetched": "2026-11-30T15:19:01.670504",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6de03e419d7e",
+    "title": "Mord in Nümbrecht: Krimilesung in der Wiehler Bücherei",
+    "summary": "Im Dezember gibt es Basteln mit Waffeln, einen Kinoabend, einen Vorlesenachmittag und eine Krimilesung für Erwachsene in der Bücherei.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/wiehler-stadtbuecherei-programm-fuer-dezember-vorgestellt-1428605",
+    "published": "Mon, 30 Nov 2026 14:12:48 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl",
+      "nuembrecht"
+    ],
+    "fetched": "2026-11-30T15:19:01.670650",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a0d250f738c2",
+    "title": "Sexuellen Nötigung: Polizei sucht Täter nach Überfall bei Osberghausen",
+    "summary": "Nach einer sexuellen Nötigung in einem Wald bei Osberghausen sucht die Polizei mit einem Phantombild nach einem unbekannten Mann.",
+    "link": "https://www.ksta.de/region/oberberg/engelskirchen/osberghausen-polizei-sucht-taeter-nach-sexueller-noetigung-1428578",
+    "published": "Mon, 30 Nov 2026 14:10:53 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T15:19:01.670818",
+    "feed_kommunen": []
+  },
+  {
     "id": "c153f480631a",
     "title": "Schwere Prüfung zum Jahresausklang",
     "summary": "Gummersbach – Zum 67. Mal richtet die LG Gummersbach den Silvester-Crosslauf aus – Anmeldungen werden ab sofort entgegengenommen.",
@@ -36,6 +181,19 @@
       "wiehl"
     ],
     "fetched": "2026-11-30T14:17:27.829608",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5f4a96e4183a",
+    "title": "Budenzauber Waldbröl: 36 weiße Buden und 24 Krippen",
+    "summary": "Der Budenzauber ist erstmals auf das Merkur-Areal gezogen und kommt gut an. Dazu gibt es auf der Hochstraße einen neuen Krippenweg.",
+    "link": "https://www.ksta.de/region/oberberg/waldbroel/budenzauber-in-waldbroel-neuer-standort-auf-dem-merkur-areal-1428569",
+    "published": "Mon, 30 Nov 2026 13:42:21 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-11-30T15:19:01.670970",
     "feed_kommunen": []
   },
   {
