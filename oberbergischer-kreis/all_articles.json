@@ -1,5 +1,18 @@
 [
   {
+    "id": "f86074315aba",
+    "title": "Einblick in die Stadtgeschichte: Neuauflage des Bergneustadt-Comics",
+    "summary": "Bergneustadt - Der Comic verbindet die historischen Ereignisse des 13. Jahrhunderts mit den Persönlichkei-ten jener Zeit zu einer spannenden Abenteuergeschichte.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/einblick-in-die-stadtgeschichte--neuauflage-des-bergneustadt-comics-a-141181",
+    "published": "Mon, 30 Nov 2026 18:19:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-11-30T19:17:38.354311",
+    "feed_kommunen": []
+  },
+  {
     "id": "547963cc2948",
     "title": "Wiehl-Hübender: Brand in Mehrfamilienhaus – Feuerwehr im Einsatz",
     "summary": "In Wiehl-Hübender brennt es in einem Mehrfamilienhaus an der Römerstraße. Feuerwehr, Rettungsdienst und Polizei sind im Einsatz.",
@@ -67,6 +80,19 @@
       "engelskirchen"
     ],
     "fetched": "2026-11-30T17:17:53.646874",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6ff0082bd3f9",
+    "title": "Kreiskrankenhaus Gummersbach: Klinik operiert jetzt mit „Da Vinci“-System",
+    "summary": "Das Kreiskrankenhaus Gummersbach hat ein modernes „Da Vinci“-Operationssystem angeschafft, das Ärzte bei Eingriffen unterstützen soll.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/kreiskrankenhaus-gummersbach-setzt-da-vinci-roboter-bei-ops-ein-4-1422987",
+    "published": "Mon, 30 Nov 2026 17:00:19 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-11-30T19:17:36.707573",
     "feed_kommunen": []
   },
   {
