@@ -1,5 +1,31 @@
 [
   {
+    "id": "a66c4d1d0839",
+    "title": "Zukunft der „Via Culturalis“: Kulturpfad in der Kölner Altstadt ist nach 30 Jahren nicht fertig",
+    "summary": "Ein Forum im Gürzenich hat neue Impulse für den Kölner Kulturpfad geliefert. Die Stadt will erste Vorschläge zur Aufwertung nun zeitnah testen.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-nord/via-culturalis-in-koeln-neue-ideen-fuer-den-kulturpfad-gesucht-1416032",
+    "published": "Mon, 30 Nov 2026 05:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T05:18:10.324671",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d1a87c0e8e85",
+    "title": "Museum Deutzer Hafen: Der Traum von einem neuen Wahrzeichen für Köln",
+    "summary": "Das Ehepaar Storch plant ein neues Kunstmuseum an der Spitze des Deutzer Hafens. Ein Architekturwettbewerb soll ein prägendes Wahrzeichen schaffen.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/deutz/neues-museum-fuer-moderne-kunst-im-deutzer-hafen-geplant-1426562",
+    "published": "Mon, 30 Nov 2026 05:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T05:18:10.324693",
+    "feed_kommunen": []
+  },
+  {
     "id": "4e107827d1bf",
     "title": "Parkhäuser an Belastungsgrenze: Verband spricht von gutem Start ins Kölner Weihnachtsgeschäft",
     "summary": "Die Stadt war am Samstag voll, gleichzeitig spielte der 1. FC Köln. Am Abend waren die Weihnachtsmärkte das Ziel.",
@@ -400,6 +426,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-11-27T18:18:11.140155",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1bd47d5e3909",
+    "title": "Stadt Köln legt Jahresabschluss 2025 vor",
+    "summary": "27. November 2026, 16:40Differenz zwischen Erträgen und Aufwendungen wird größer",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/stadt-koeln-legt-jahresabschluss-2025-vor",
+    "published": "Fri, 27 Nov 2026 16:40:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T05:18:10.145997",
     "feed_kommunen": []
   },
   {
