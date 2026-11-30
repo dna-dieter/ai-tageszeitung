@@ -100,26 +100,6 @@
     "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
   },
   {
-    "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T11:00:00+01:00",
-    "ort": "Rathaus Wiehl, Bahnhofstr. 1, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.wiehl.de/aktuelles/veranstaltungskalender/veranstaltung/?id=3377",
-    "quelle": "Das Bergische",
-    "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
-  },
-  {
-    "titel": "Weihnachtsmarkt Wiehl",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T11:00:00+01:00",
-    "ort": "Rathausplatz, Bahnhofstraße 1, 51674 Wiehl",
-    "preis": "",
-    "link": "http://www.wiehl.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Am zweiten Adventswochenende verwandelt sich die Innenstadt wieder in eine kleine Weihnachtswelt. Zahlreiche Stände mit Kunsthandwerk, Leckereien und Geschenkideen, bestückt von Händlern und Wiehler Vereinen, erwarten di"
-  },
-  {
     "titel": "Nikolaus, Waffelduft und warme Getränke",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T11:00:00+01:00",
@@ -138,6 +118,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am Samstag, den 05.12.2026, wird es bei uns in Radevormwald richtig weihnachtlich! Von 11:00 bis 17:00 Uhr laden wir euch zu unserem kleinen, gemütlichen Benefiz-Weihnachtsmarkt für Mensch & Hund ein. Freut euch auf eine"
+  },
+  {
+    "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T11:00:00+01:00",
+    "ort": "Rathaus Wiehl, Bahnhofstr. 1, 51674 Wiehl",
+    "preis": "",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9621-stimmungsvoller-wiehler-weihnachtsmarkt.html",
+    "quelle": "Das Bergische",
+    "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
   },
   {
     "titel": "Wintermarkt im Dörspetal",
