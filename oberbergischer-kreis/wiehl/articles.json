@@ -1,5 +1,19 @@
 [
   {
+    "id": "532372379b96",
+    "title": "17-jähriger Beifahrer wird verletzt",
+    "summary": "Bei einem Unfall zwischen Wiehl-Kleinfischbach und Wiehl-Pfaffenberg ist am Samstag (28. November) ein 17-Jähriger leicht verletzt worden. Das Micro-Car, in dem er als Beifahrer saß, kam von der Straße ab und überschlug sich. Am Steuer saß ein 16-Jähriger aus Nümbrecht. Er war gegen 15.20 Uhr auf der Verbindungsstraße in Richtung Pfaffenberg unterwegs, als das Fahrzeug in einer Kurve nach rechts v",
+    "link": "https://www.rheinische-anzeigenblaetter.de/wiehl/c-blaulicht/17-jaehriger-beifahrer-wird-verletzt_a383723",
+    "published": "Mon, 30 Nov 2026 11:04:58 +0100",
+    "source": "Rheinische Anzeigenblätter Oberberg",
+    "kommunen": [
+      "nuembrecht",
+      "wiehl"
+    ],
+    "fetched": "2026-11-30T11:17:23.238367",
+    "feed_kommunen": []
+  },
+  {
     "id": "71ada54badb6",
     "title": "HC-Reserve überrollt Oberwiehl - CVJM einfach noch zu grün",
     "summary": "Oberberg - Gelpe/Strombach führt in Oberwiehl schon zur Pause mit 15 Toren - Wahlscheid erlebt bei MTV Köln II einen Tag zum Vergessen.",
@@ -5531,6 +5545,36 @@
       "wiehl"
     ],
     "fetched": "2026-11-27T13:17:46.732675",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3e84c4c0108d",
+    "title": "Sperrungen wegen Weihnachtsmarkt",
+    "summary": "Am 5. und 6. Dezember findet der diesjährige Wiehler Weihnachtsmarkt statt. Damit verbunden sind verschiedene Straßensperrungen.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9626-sperrungen-wegen-weihnachtsmarkt.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-11-30T11:17:24.566514",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "aa712b110b87",
+    "title": "Frau Sturm wagt die „Arschbombe“",
+    "summary": "Am Mittwoch, 2. Dezember 2026, ist die Kabarettistin Frau Sturm mit ihrem Programm „Arschbombe ins Leben“ zu Gast im Burghaus Bielstein – im Rahmen der Reihe „Forum XXelle“.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9630-frau-sturm-wagt-die-arschbombe.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-11-30T11:17:24.566632",
     "feed_kommunen": [
       "wiehl"
     ]
