@@ -1,16 +1,46 @@
 [
   {
-    "id": "d941957c16c9",
-    "title": "(Update 4) Gummersbach LIVE: VfL beschließt Tischtennis-Vorrunde gegen Reichshof – mehr Fotos folgen",
-    "summary": "Update: Der VfL Gummersbach führt gegen den TuS Reichshof mit 1:0, das erste Doppel geht nach 2:2 Sätzen in den Entscheidungssatz.",
+    "id": "ac567cd92eca",
+    "title": "(Update 15) Gummersbach LIVE: VfL beschließt Tischtennis-Vorrunde gegen Reichshof – mehr Fotos folgen",
+    "summary": "Update: Der VfL Gummersbach hat gegen den TuS Reichshof gewonnen: Michael Rien schlug Günter Becher zum 6:1. Florian Mayer verkürzt gegen Daniel Rath auf 1:2 Sätze.",
     "link": "https://www.news-on-tour.de/347279/gummersbach-tischtennis-reichshof/",
-    "published": "Mon, 30 Nov 2026 19:15:48 +0000",
+    "published": "Mon, 30 Nov 2026 20:15:54 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
-      "reichshof",
-      "gummersbach"
+      "gummersbach",
+      "reichshof"
     ],
-    "fetched": "2026-11-30T20:17:45.301976",
+    "fetched": "2026-11-30T21:17:35.688065",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b07cd4fc4dd8",
+    "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid",
+    "summary": "Der Adventskalender des RGA läuft vom 1. bis 24. Dezember auf rga.de. So einfach können Sie mitmachen.",
+    "link": "https://www.rga.de/lokales/remscheid/24-tuerchen-24-chancen-rga-verlost-taeglich-besondere-preise-fuer-remscheid-W6JG6Y24LJAB3DP3XUTBXNYMVA.html",
+    "published": "Mon, 30 Nov 2026 21:04:51 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ],
+    "fetched": "2026-11-30T21:17:36.469897",
+    "feed_kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "d021023f055d",
+    "title": "Ehrenpatenschaft für Manuel: Bundespräsident übernimmt Patenschaft für siebtes Kind",
+    "summary": "Der Bundespräsident übernimmt die Ehrenpatenschaft für den fünf Monate alten Manuel, das siebte Kind einer Familie aus Oberbantenberg.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/bundespraesident-uebernimmt-ehrenpatenschaft-fuer-kind-in-wiehl-4-1423063",
+    "published": "Mon, 30 Nov 2026 21:00:23 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-11-30T21:17:39.809649",
     "feed_kommunen": []
   },
   {
