@@ -1,5 +1,57 @@
 [
   {
+    "id": "3134ee9f1f8f",
+    "title": "Evangelische Kirche: Kerstin Herrenbrück ist Kölns neue Stadtsuperintendentin",
+    "summary": "Die Theologin Kerstin Herrenbrück übernimmt Anfang 2027 als erste Frau die Leitung des Evangelischen Kirchenverbandes Köln und Region.",
+    "link": "https://www.ksta.de/koeln/kerstin-herrenbrueck-wird-neue-stadtsuperintendentin-in-koeln-1425828",
+    "published": "Tue, 01 Dec 2026 05:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T05:20:18.791341",
+    "feed_kommunen": []
+  },
+  {
+    "id": "55ce9a422094",
+    "title": "„Wunderbarer Baustein fürs Jahrhundertprojekt“: So regieren Politik und Kunstszene auf neues Kölner Museum",
+    "summary": "Das Ehepaar Storch plant ein privat finanziertes Kunstmuseum im Deutzer Hafen. Politik und Fachwelt loben das Projekt als Bereicherung für Köln.",
+    "link": "https://www.ksta.de/koeln/reaktionen-auf-neues-kunstmuseum-fuer-den-deutzer-hafen-geplant-1428588",
+    "published": "Tue, 01 Dec 2026 05:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T05:20:18.791369",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0a5351d4d49e",
+    "title": "25 Prozent mehr als bislang: Stadt Köln will die Parkgebühren auf der Straße deutlich erhöhen",
+    "summary": "Die Stadt Köln plant eine deutliche Erhöhung der Parkgebühren, um den Haushalt zu sanieren und den Autoverkehr in der Innenstadt stärker zu lenken.",
+    "link": "https://www.ksta.de/koeln/parkgebuehren-in-koeln-stadt-plant-deutliche-erhoehung-1428754",
+    "published": "Tue, 01 Dec 2026 05:02:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T05:20:18.791388",
+    "feed_kommunen": []
+  },
+  {
+    "id": "887e35871076",
+    "title": "Wir öffnen ein Türchen: Die wohl kleinste Konditorei in Köln in einem Büdchen",
+    "summary": "An der Decksteiner Mühle betreibt Ingrid Schneider Kölns wohl kleinste Konditorei. In dem Holzkiosk backt sie täglich frische Kuchen.",
+    "link": "https://www.ksta.de/koeln/lindenthal/muengersdorf/wir-oeffnen-ein-tuerchen-die-wohl-kleinste-konditorei-in-koeln-in-einem-buedchen-1428422",
+    "published": "Tue, 01 Dec 2026 05:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T05:20:18.791405",
+    "feed_kommunen": []
+  },
+  {
     "id": "b200836e4421",
     "title": "Drohnen-Alarm am Flughafen Köln-Bonn: Die wichtigsten Fragen und Antworten zu Abwehr und Gefahren",
     "summary": "Nach einer Drohnensichtung am Flughafen Köln/Bonn stand der Flugverkehr stundenlang still. Wir klären über Sicherheitsrisiken und Abwehr auf.",
