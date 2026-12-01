@@ -160,6 +160,16 @@
     "teaser": "Am Samstag, den 5.12. wird es im Eckenhääner Huus (Reichshofstr. 30, 51580 Reichshof-Eckenhagen) vorweihnachtlich. Zu Gast ist das mobile Puppentheater PuppenSpielZauber mit dem Stück „Kasperle und die verschwundene Niko"
   },
   {
+    "titel": "Führung durch den historischen Eiskeller am Heinzelmännchen",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T16:00:00+01:00",
+    "ort": "Heimatmuseum Bergneustadt, Wallstraße 1, 51702 Bergneustadt",
+    "preis": "ab 5 €",
+    "link": "http://www.heimatmuseum-bergneustadt.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Im Eiskeller, unterhalb der Altstadt gelegen, wurden früher Eisblöcke, die im Winter aus dem in der Nähe gelegenen, zugefrorenen ‚Oehler-Teich’ gesägt wurden, eingelagert um damit Bierfässer zu kühlen. Im 2. Weltkrieg di"
+  },
+  {
     "titel": "5. jecker Weihnachtsmarkt in Morsbach",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T16:00:00+01:00",
@@ -170,14 +180,14 @@
     "teaser": "Wie gewohnt erwarten euch weihnachtliche Köstlichkeiten, hübsche Kleinigkeiten und natürlich unsere Tombola. Wir freuen uns schon jetzt auf die weihnachtliche Stimmung am Kulturbahnhof und die besondere Atmosphäre. Muesc"
   },
   {
-    "titel": "Führung durch den historischen Eiskeller am Heinzelmännchen",
+    "titel": "Christmas Special mit Konzert",
     "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T16:00:00+01:00",
-    "ort": "Heimatmuseum Bergneustadt, Wallstraße 1, 51702 Bergneustadt",
-    "preis": "ab 5 €",
-    "link": "http://www.heimatmuseum-bergneustadt.de/",
+    "datum_raw": "2026-12-05T17:00:00+01:00",
+    "ort": "3H - Hubertus-Halle-Hülsenbusch, Zur Gummershardt 8, 51647 Gummersbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
-    "teaser": "Im Eiskeller, unterhalb der Altstadt gelegen, wurden früher Eisblöcke, die im Winter aus dem in der Nähe gelegenen, zugefrorenen ‚Oehler-Teich’ gesägt wurden, eingelagert um damit Bierfässer zu kühlen. Im 2. Weltkrieg di"
+    "teaser": "Natürlich findet auch dieses Jahr wieder das traditionelle Christmas Special statt. Auch dieses Jahr wieder wie gewohnt mit dem Dreiklang \"Kunst- und Kunsthandwerkermarkt\", \"Adventsfenster\", \"Konzert\". Ab 17 Uhr lädt dab"
   },
   {
     "titel": "SSV Weihnachtsmarkt",
@@ -200,6 +210,16 @@
     "teaser": "Haben Sie auch schon einmal vor dem Umkleidekabinenspiegel über das Leben nachgedacht? Sind Sie followersüchtig? Wenn Sie von einem gutaussehenden Radfahrer, fast über den Haufen gefahren - und anschließend zum Essen ein"
   },
   {
+    "titel": "Kunst- und Kunsthandwerkermarkt in der 3H",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T11:00:00+01:00",
+    "ort": "3H - Hubertus-Halle-Hülsenbusch, Zur Gummershardt 8, 51647 Gummersbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Am zweiten Tag des Christmas-Specials starten wir ab 11 Uhr. Der Kunst- und Kunsthandwerkmarkt erweitert sich dann um zusätzliche weitere Aussteller, die am Samstag nicht mehr in die aufgeteilte Halle gepasst hätten. Es "
+  },
+  {
     "titel": "Schmiedevorführung im Museum Achse, Rad und Wagen",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T13:00:00+01:00",
@@ -218,6 +238,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am 6. Dezember 2026 laden die Kur- & Touristinfo Reichshof, das Kammerorchester des Kulturtreff Waldbröl und die Evangelische Jugend der Kirchengemeinde um 17:00 Uhr in die Evangelische Barockkirche Eckenhagen zum advent"
+  },
+  {
+    "titel": "Dorfkino in der 3H",
+    "datum": "8. Dez 2026",
+    "datum_raw": "2026-12-08T19:00:00+01:00",
+    "ort": "3H - Hubertus-Halle-Hülsenbusch, Zur Gummershardt 8, 51647 Gummersbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es wieder zurück: Das Dorfkino in der 3H! Erst musste die Sanierung der 3H abgewartet werden, dann hatte der neue Beamer Lieferschwierigkeiten. Jetzt aber legt die engagierte Kinogruppe wieder los und präsent"
   },
   {
     "titel": "Heimsuchung (Abiturstück) nach Jenny Erpenbeck",

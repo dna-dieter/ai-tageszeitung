@@ -1,5 +1,20 @@
 [
   {
+    "id": "9bd3bf814c01",
+    "title": "Gewalt gegen Frauen: Darum war der Orange Day in Wermelskirchen ein Erfolg",
+    "summary": "Die Gleichstellungsbeauftragte der Stadt freut sich, dass sich so viele an der Aktion beteiligt haben. „Wir konnten ein Zeichen setzen und hoffentlich etwas Mut machen“, sagt sie.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/gewalt-gegen-frauen-darum-war-der-orange-day-in-wermelskirchen-ein-erfolg-ER5PN7EBMVAYPEDTY7I3STFRTM.html",
+    "published": "Tue, 01 Dec 2026 16:30:01 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-01T17:16:06.936249",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
     "id": "e7b69ba78638",
     "title": "Schwierige Standortsuche: Tierhilfe Leichlingen braucht Fünffaches der Fläche",
     "summary": "Seit rund zehn Jahren nutzt die Tierhilfe Leichlingen drei Container am Stockberg. Doch der Verein bräuchte nahezu das Fünffache an Fläche. Deswegen sind geeignete Immobilien so schwer zu finden.",
@@ -58,6 +73,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "c87fe216a58c",
+    "title": "Prozess: Mann aus Burscheid hortete Kinderpornos in Massen",
+    "summary": "Vor dem Kölner Landgericht verantwortet sich ein Ex-Soldat wegen des Besitzes von zehntausenden kinderpornografischen Dateien.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/prozess-gegen-72-jaehrigen-aus-burscheid-wegen-kinderpornografie-1429635",
+    "published": "Tue, 01 Dec 2026 15:01:25 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-01T17:16:10.105338",
+    "feed_kommunen": []
+  },
+  {
     "id": "f9cd77fe24c8",
     "title": "Advents- und Benefiztour in Leverkusen und Leichlingen: Der Lichterzug der Landwirte rollt wieder",
     "summary": "Geschmückte Traktoren auf dem Imbacher Hof schon vor der Abfahrt bestaunen oder den Lichterzug an der Strecke verfolgen – am Samstag starten Landwirte die traditionelle Tour durch Leichlingen und Leverkusen-Opladen am spätern Nachmittag.",
@@ -98,6 +126,58 @@
       "leichlingen"
     ],
     "fetched": "2026-12-01T15:16:08.000439",
+    "feed_kommunen": []
+  },
+  {
+    "id": "141c20c46eb0",
+    "title": "Bernd Bobisch: Forsbacher Liedermacher bringt zweites Album",
+    "summary": "Der Forsbacher Liedermacher Bernd Bobisch singt auf seinem zweiten Album „Stück vom Glück“ über Liebe und Menschlichkeit.",
+    "link": "https://www.ksta.de/region/rhein-berg/bernd-bobisch-forsbacher-liedermacher-veroeffentlicht-neues-album-1429559",
+    "published": "Tue, 01 Dec 2026 13:16:03 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-01T17:16:10.105434",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fce76223fb30",
+    "title": "Rösrather Kitakinder: Kleine Hände schmücken Spendentanne",
+    "summary": "26 Kinder aus den Kitas Lummerland und Villa Hügel haben eifrig gebastelt und die Tanne vor dem Stadtwerke-Kundenzentrum geschmückt.",
+    "link": "https://www.ksta.de/region/rhein-berg/roesrath/roesrath-kitakinder-schmuecken-tanne-vor-den-stadtwerken-1429554",
+    "published": "Tue, 01 Dec 2026 13:09:46 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-01T17:16:10.105515",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1668c83cece3",
+    "title": "Junior Jazzclub: Nachwuchs improvisiert ohne Netz",
+    "summary": "Beim Junior Jazzclub der Max-Bruch-Musikschule wagt sich der Nachwuchs an Jazz-Standards und Funk-Klassiker – und überzeugt mit Mut.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/junior-jazzclub-der-max-bruch-musikschule-begeistert-mit-impro-1429551",
+    "published": "Tue, 01 Dec 2026 13:06:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T17:16:10.105599",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2f30c0a090ae",
+    "title": "Pflege in Odenthal: Betroffene müssen in Nachbarorte fahren",
+    "summary": "Laut Kreisbericht fehlen in Odenthal bis 2030 mindestens 17 Tagespflegeplätze – schon heute müssen Betroffene in Nachbarorte fahren.",
+    "link": "https://www.ksta.de/region/rhein-berg/odenthal/pflegenotstand-in-odenthal-keine-tagespflegeplaetze-vorhanden-1429543",
+    "published": "Tue, 01 Dec 2026 13:03:06 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-01T17:16:10.105679",
     "feed_kommunen": []
   },
   {
@@ -3073,7 +3153,7 @@
     "published": "Mon, 23 Nov 2026 15:04:23 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "kreisweite-nachrichten"
+      "kuerten"
     ],
     "fetched": "2026-12-01T16:15:40.212811",
     "feed_kommunen": []
