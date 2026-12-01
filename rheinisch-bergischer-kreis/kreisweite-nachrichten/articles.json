@@ -1,5 +1,31 @@
 [
   {
+    "id": "6f80c6737c7d",
+    "title": "St. Severin: Kinder stellen selbst gebastelte Figuren in Krippe",
+    "summary": "Nach der Familienmesse bringen Kinder selbst gebastelte Figuren zur Außenkrippe an St. Severin in Sand, wo Pfarrer Bernards sie segnet.",
+    "link": "https://www.ksta.de/region/rhein-berg/st-severin-in-sand-kinder-schmuecken-die-aussenkrippe-1429432",
+    "published": "Tue, 01 Dec 2026 11:40:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:16:10.192475",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4d610ace1631",
+    "title": "Advents-Weihnachtsgeschäft: Händler erwarten 1,7 Prozent Umsatzplus",
+    "summary": "Weihnachtsmärkte und Rabattaktionen locken am ersten Advent viele Besucher in die Innenstädte, doch an den Kassen bleibt der Umsatz oft aus.",
+    "link": "https://www.ksta.de/region/rhein-berg/weihnachtsgeschaeft-in-nrw-haendler-erwarten-leichtes-umsatzplus-1429427",
+    "published": "Tue, 01 Dec 2026 11:39:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:16:10.192655",
+    "feed_kommunen": []
+  },
+  {
     "id": "4c0cede7755f",
     "title": "CDU fordert Kurswechsel bei Fahrradstraßen und Tempo 30",
     "summary": "Vor der Sitzung des Ausschusses für Mobilität und Verkehrsflächen steckt die CDU ihre Position ab. Sie fordert, Sicherheit, Wirtschaftlichkeit und Emissionen/Klima zum Maßstab aller verkehrspolitischer Entscheidungen zu machen. Und daher auf Fahrradstraßen zu verzichten und weitere Tempo-30-Reglungen zu prüfen.",
@@ -10,6 +36,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-11-30T23:15:39.199623",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a37df3214453",
+    "title": "Erste-Hilfe-Kurse im Dezember",
+    "summary": "Ob für den Führerschein, bei der Arbeit oder im Alltag: Erste-Hilfe-Kenntnisse können in vielen Situationen wichtig werden. Das DRK bietet deshalb im Dezember mehrere eintägige Erste-Hilfe-Kurse an.",
+    "link": "https://in-gl.de/2026/11/30/erste-hilfe-kurse-im-dezember/",
+    "published": "Mon, 30 Nov 2026 18:53:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:15:35.799824",
     "feed_kommunen": []
   },
   {

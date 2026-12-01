@@ -1,5 +1,32 @@
 [
   {
+    "id": "27c2cf6c5294",
+    "title": "Ninja-Bundesliga-Endrunde macht wieder in Gummersbach Station",
+    "summary": "Gummersbach – Der VfL Berghausen-Gimborn ist am kommenden Wochenende erneut Ausrichter des Bundesliga-Finales der Trendsportart.",
+    "link": "http://www.oberberg-aktuell.de/sportmix/ninja-bundesliga-endrunde-macht-wieder-in-gummersbach-station-a-141222",
+    "published": "Tue, 01 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach",
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T12:17:50.234059",
+    "feed_kommunen": []
+  },
+  {
+    "id": "19ff71a41db4",
+    "title": "Jugendliche entreißen Seniorin die Handtasche",
+    "summary": "Wipperfürth - 88-Jährige wurde Opfer von Dieben - Sie war auf Höhe eines Ärztehauses in Richtung Innenstadt unterwegs, als der Vorfall passierte.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/handtasche-beim-spaziergang-entrissen-a-141232",
+    "published": "Tue, 01 Dec 2026 11:19:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-01T12:17:50.234227",
+    "feed_kommunen": []
+  },
+  {
     "id": "1f2438ace2b9",
     "title": "83-Jähriger nach Unfall verstorben",
     "summary": "Radevormwald – Am 19. November zog sich der Senior aus Leichlingen schwere Verletzungen, denen er nun im Krankenhaus erlag (AKTUALISIERT).",
@@ -13,6 +40,123 @@
     "feed_kommunen": []
   },
   {
+    "id": "22da66190d62",
+    "title": "„Miteinander. Füreinander.“: Neues Motto für Marienheide",
+    "summary": "Beim Charity Dinner in der Alten Vogtei stellte die Marienheider Bürgerstiftung mit Heiner Brand als Gast ihr neues Leitmotiv öffentlich vor.",
+    "link": "https://www.ksta.de/region/oberberg/marienheide/marienheide-buergerstiftung-praesentiert-neues-leitmotiv-1429392",
+    "published": "Tue, 01 Dec 2026 11:09:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T12:17:47.913514",
+    "feed_kommunen": []
+  },
+  {
+    "id": "32fca775e811",
+    "title": "Lieberhausen feiert: Bonte Kerke zieht wieder viele Besucher an",
+    "summary": "Das Winterfest „Bonte Kerke“ in Lieberhausen hat auch in diesem Jahr wieder sehr viele Besucherinnen und Besucher angelockt.",
+    "link": "https://www.ksta.de/region/oberberg/bonte-kerke-in-lieberhausen-winterfest-lockt-viele-besucher-an-1429385",
+    "published": "Tue, 01 Dec 2026 11:07:13 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.913679",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a9c18bdff9f3",
+    "title": "111 Kilometer: Derschlager wandern zu Fuß nach Mönchengladbach",
+    "summary": "Fabian Müller, Thomas Hütt und Sven Achenbach wandern im Dezember erneut für den guten Zweck: 111 Kilometer bis nach Mönchengladbach.",
+    "link": "https://www.ksta.de/region/oberberg/derschlager-freunde-wandern-111-kilometer-fuer-den-guten-zweck-1429379",
+    "published": "Tue, 01 Dec 2026 11:04:04 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.913845",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5479c9cf7256",
+    "title": "Osberghausener Culturkirche: Gemeinsam und grenzenlos miteinander singen",
+    "summary": "„Grenzenlos miteinander singen“ lautete das Motto in der Osberghausener Culturkirche, wo sich die Besucher auf den Advent einstimmten.",
+    "link": "https://www.ksta.de/region/oberberg/osberghausener-culturkirche-besucher-singen-gemeinsam-advent-1429373",
+    "published": "Tue, 01 Dec 2026 11:01:10 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.914014",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2100b39730ee",
+    "title": "„Echt statt virtuell“: Initiative warnt vor Millionenrisiko",
+    "summary": "Die Initiative „Echt statt virtuell“ warnt in einem offenen Brief an den Rat vor den finanziellen Risiken des Höhlenerlebniszentrums.",
+    "link": "https://www.ksta.de/region/oberberg/hoehlenerlebniszentrum-engelskirchen-initiative-warnt-vor-risiken-1429367",
+    "published": "Tue, 01 Dec 2026 10:55:41 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.914181",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9460e6aaf692",
+    "title": "Lindlarer Seniorentreff: „Aktive Senioren Lindlar“ feiern Jubiläum",
+    "summary": "Die „Aktiven Senioren Lindlar“ feierten im Severinushaus ihr 20-jähriges Bestehen und freuen sich über neue, auch jüngere Mitstreiter.",
+    "link": "https://www.ksta.de/region/oberberg/lindlar/aktive-senioren-lindlar-feiern-20-jaehriges-bestehen-1429361",
+    "published": "Tue, 01 Dec 2026 10:53:40 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-01T12:17:47.914340",
+    "feed_kommunen": []
+  },
+  {
+    "id": "24583ba6f29c",
+    "title": "Frank Helmenstein: Ex-Bürgermeister aus Gummersbach wechselt zu Beust & Coll.",
+    "summary": "Nach 21 Jahren im Amt und einer Auszeit startet Gummersbachs Ex-Bürgermeister Frank Helmenstein als Executive Consultant bei der Beratungsgesellschaft.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/frank-helmenstein-ehemaliger-buergermeister-startet-neue-karriere-1429357",
+    "published": "Tue, 01 Dec 2026 10:48:49 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T12:17:47.914524",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cf3f7dfff808",
+    "title": "Überfall in Dieringhausen: Zehn Jahre Haft gefordert",
+    "summary": "Im Prozess um den Überfall in Dieringhausen fordert der Staatsanwalt zehn Jahre Gefängnis für den 35 Jahre alten Angeklagten.",
+    "link": "https://www.ksta.de/region/oberberg/ueberfall-in-dieringhausen-staatsanwalt-fordert-zehn-jahre-haft-1429354",
+    "published": "Tue, 01 Dec 2026 10:46:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T12:17:47.914665",
+    "feed_kommunen": []
+  },
+  {
+    "id": "96f19259cf0e",
+    "title": "„Momo“ in Wiehl: Oberberger Bühne begeistert",
+    "summary": "Das „Schau-Spiel-Studio Oberberg“ bringt Michael Endes Romanmärchen „Momo“ in Wiehl mitreißend auf die Bühne und überzeugt das Publikum.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/momo-im-schau-spiel-studio-oberberg-begeistert-das-publikum-1429349",
+    "published": "Tue, 01 Dec 2026 10:43:17 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T12:17:47.914802",
+    "feed_kommunen": []
+  },
+  {
     "id": "2a46a5bf7b61",
     "title": "Englische Woche: Gummersbach empfängt Dormagen",
     "summary": "Gummersbach – Im Mittelrheinderby braucht die U17 dringend Punkte, um die Chancen auf die Meisterrunde zu wahren - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -23,6 +167,32 @@
       "gummersbach"
     ],
     "fetched": "2026-12-01T11:17:58.618322",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a83cc40e6240",
+    "title": "„Canto Ensemble“: Neues Vokalensemble gibt Konzert",
+    "summary": "Das „Canto Ensemble“ gibt am Sonntag in der Evangelischen Kirche am Markt sein erstes Winterkonzert – der Eintritt ist frei.",
+    "link": "https://www.ksta.de/region/oberberg/wipperfuerth/canto-ensemble-erstes-winterkonzert-in-wipperfuerth-am-sonntag-1429346",
+    "published": "Tue, 01 Dec 2026 10:39:57 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.914949",
+    "feed_kommunen": []
+  },
+  {
+    "id": "64ed3ea8d456",
+    "title": "Advent im Oberbergischen: Viele Besucher, kaum Kauflaune",
+    "summary": "Das Weihnachtsgeschäft im Oberbergischen läuft schleppend an, die Innenstädte sind voll, doch gekauft wird gezielt – Nikolaus soll helfen.",
+    "link": "https://www.ksta.de/region/oberberg/weihnachtsgeschaeft-im-oberbergischen-kunden-kaufen-gezielt-1429341",
+    "published": "Tue, 01 Dec 2026 10:37:04 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T12:17:47.915108",
     "feed_kommunen": []
   },
   {
@@ -49,6 +219,19 @@
       "gummersbach"
     ],
     "fetched": "2026-12-01T11:17:58.618644",
+    "feed_kommunen": []
+  },
+  {
+    "id": "aef2e7ee4ebd",
+    "title": "Fünfte Weihnachtstafel: Ein Nachmittag für Kinder und Familien",
+    "summary": "Rotary Clubs, Inner Wheel und Tafel luden 470 Menschen zur vorweihnachtlichen Benefizveranstaltung in die Halle 32 nach Gummersbach ein.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-470-gaeste-bei-der-fuenften-weihnachtstafel-1429325",
+    "published": "Tue, 01 Dec 2026 10:29:43 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T12:17:47.915263",
     "feed_kommunen": []
   },
   {
