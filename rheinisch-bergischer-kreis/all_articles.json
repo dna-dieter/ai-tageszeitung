@@ -1,5 +1,20 @@
 [
   {
+    "id": "973360821c59",
+    "title": "Was ist am Wochenende im Bergischen los? Die Veranstaltungen im Überblick.",
+    "summary": "Das zweite Adventswochenende lädt mit Olaf Bossi und Sybille Bullatschek zum Lachen ein. Das Wodo-Puppenspiel kommt mit „Conni“ in die Klosterkirche, das WTT erzählt die Geschichte von Robin Hood. Und natürlich können Interessierte wieder über kleine, gemütliche Weihnachtsmärkte bummeln.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/was-ist-am-wochenende-im-bergischen-los-die-veranstaltungen-im-ueberblick-TLUS52QD5VHWFF6V7DDQFDIYFU.html",
+    "published": "Tue, 01 Dec 2026 17:30:01 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-01T18:15:56.493533",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
     "id": "9bd3bf814c01",
     "title": "Gewalt gegen Frauen: Darum war der Orange Day in Wermelskirchen ein Erfolg",
     "summary": "Die Gleichstellungsbeauftragte der Stadt freut sich, dass sich so viele an der Aktion beteiligt haben. „Wir konnten ein Zeichen setzen und hoffentlich etwas Mut machen“, sagt sie.",
@@ -13,6 +28,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "e9e65e36b0de",
+    "title": "Leichlingen: Hund vertreibt Einbrecher",
+    "summary": "In Leichlingen haben drei Unbekannte versucht, in ein Haus einzubrechen. Das Bellen eines Hundes vertrieb die Täter, die nun polizeilich gesucht werden.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-hund-vertreibt-einbrecher-1429755",
+    "published": "Tue, 01 Dec 2026 16:23:13 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-01T18:15:59.556550",
+    "feed_kommunen": []
   },
   {
     "id": "e7b69ba78638",
