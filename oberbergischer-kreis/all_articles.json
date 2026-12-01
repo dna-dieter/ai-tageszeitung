@@ -1,5 +1,87 @@
 [
   {
+    "id": "d23fd4e8b2b2",
+    "title": "Weihnachtstreff im Autohaus",
+    "summary": "Am kommenden Samstag lockt wieder ein gemütlicher Weihnachtsmarkt ins Autohaus Kleinschmidt.Was die Besucher dort alles erwartet.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/weihnachtstreff-im-autohaus-CH6ZZP4MYBO5NBVKUTXUQCMVMM.html",
+    "published": "Tue, 01 Dec 2026 14:10:55 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-01T14:17:23.674636",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "6502c548840c",
+    "title": "Oberberg: Wohnungsmarktbericht – Bedarf an barrierefreiem Wohnraum steigt",
+    "summary": "Hohe Baukosten, mehr Bedarf an barrierefreien Wohnungen und steigende Mieten: Der Wohnungsmarktbericht 2026 zeigt, was Fachleute in Oberberg erwarten.",
+    "link": "https://www.news-on-tour.de/347342/oberberg-wohnungsmarktbericht-baukosten/",
+    "published": "Tue, 01 Dec 2026 13:10:39 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T14:17:22.183452",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bbf80dfa839e",
+    "title": "Kleinster Weihnachtsmarkt ist wieder geöffnet",
+    "summary": "Marienheide – Das Ehepaar Haase sammelt in Gogarten bis zum 20. Dezember wieder für das Kinderhospiz in Olpe.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/kleinster-weihnachtsmarkt-ist-wieder-ge--ffnet-----a-141239",
+    "published": "Tue, 01 Dec 2026 14:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T14:17:27.650127",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5acbf8acad38",
+    "title": "Gummersbach: Ninja-Bundesliga-Finale in der Eugen-Haas-Halle – 4.000 Euro Preisgeld",
+    "summary": "Ninja-Bundesliga in Gummersbach: Am 5. und 6. Dezember 2026 fällt in der Eugen-Haas-Halle die Saisonentscheidung in drei Ligen, mit 4.000 Euro Preisgeld und offenem Mitmachtraining am Samstag.",
+    "link": "https://www.news-on-tour.de/347335/gummersbach-ninja-bundesliga-finale/",
+    "published": "Tue, 01 Dec 2026 12:49:08 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T14:17:22.183629",
+    "feed_kommunen": []
+  },
+  {
+    "id": "88de48e8fb74",
+    "title": "Marienheide: Knallkörper beschädigt Briefkasten – dazu drei weitere Polizeimeldungen",
+    "summary": "Vier Polizeimeldungen: In Marienheide beschädigte ein Knallkörper einen Briefkasten. Dazu ein Einbruch in Wiehl, ein Ladendiebstahl in Marienheide und ein Handtaschenraub in Wipperfürth.",
+    "link": "https://www.news-on-tour.de/347330/marienheide-briefkasten-knallkoerper/",
+    "published": "Tue, 01 Dec 2026 12:34:45 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wipperfuerth",
+      "marienheide",
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T14:17:22.183749",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ffee64465128",
+    "title": "Ehepaar narkotisiert und in eigener Wohnung eingesperrt: Zehn Jahre Haft gefordert",
+    "summary": "Gummersbach – Der Staatsanwalt fordert für einen Gummersbacher eine lange Haftstrafe – Die Verteidigung zieht die Glaubwürdigkeit der Zeugen in Zweifel und bittet um ein mildes Urteil.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/ehepaar-narkotisiert-und-in-eigener-wohnung-eingesperrt--zehn-jahre-haft-gefordert-a-141238",
+    "published": "Tue, 01 Dec 2026 13:20:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T14:17:27.650271",
+    "feed_kommunen": []
+  },
+  {
     "id": "f17b72e0be1b",
     "title": "Oberberg: NGG warnt vor Ende des 8-Stunden-Tags – lange Schichten drohen",
     "summary": "Die NGG Köln warnt vor Schichten von bis zu zwölf Stunden und 15 Minuten. Betroffen sein könnten Tausende Beschäftigte in Gastronomie und Lebensmittelproduktion im Oberbergischen Kreis.",
@@ -10,6 +92,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-01T13:17:44.303852",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d81af337869e",
+    "title": "Nach Randale in Flüchtlingsunterkunft: 2.250 Euro Strafe für renitente Angeklagte",
+    "summary": "Waldbröl – Heute sollte am Amtsgericht eigentlich ein Urteil wegen Widerstands und versuchter gefährlicher Körperverletzung fallen - Die Beschuldigte aber fehlte - Strafbefehl erlassen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/nach-randale-in-fl--chtlingsunterkunft--------euro-strafe-f--r-renitente-angeklagte-a-141237",
+    "published": "Tue, 01 Dec 2026 13:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-01T14:17:27.650401",
     "feed_kommunen": []
   },
   {
@@ -58766,6 +58861,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-01T10:17:36.233548",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "c014d70fe4d0",
+    "title": "Dixieland-Time mit der New Orleans Jazz Band",
+    "summary": "„Hey, what‘s the matter now“ schallte es durchs Burghaus und dazu Dixieklänge. Die New Orleans Jazzband of Cologne (NOJB) war im Haus und spielte mal gleich einen „Bogalusa Strut“.",
+    "link": "https://www.wiehl.de/aktuelles/bilderserien/9633-dixieland_time-mit-der-new-orleans-jazz.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T14:17:30.454840",
     "feed_kommunen": [
       "wiehl"
     ]

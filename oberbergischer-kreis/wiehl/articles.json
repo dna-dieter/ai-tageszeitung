@@ -1,5 +1,20 @@
 [
   {
+    "id": "88de48e8fb74",
+    "title": "Marienheide: Knallkörper beschädigt Briefkasten – dazu drei weitere Polizeimeldungen",
+    "summary": "Vier Polizeimeldungen: In Marienheide beschädigte ein Knallkörper einen Briefkasten. Dazu ein Einbruch in Wiehl, ein Ladendiebstahl in Marienheide und ein Handtaschenraub in Wipperfürth.",
+    "link": "https://www.news-on-tour.de/347330/marienheide-briefkasten-knallkoerper/",
+    "published": "Tue, 01 Dec 2026 12:34:45 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wipperfuerth",
+      "marienheide",
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T14:17:22.183749",
+    "feed_kommunen": []
+  },
+  {
     "id": "96f19259cf0e",
     "title": "„Momo“ in Wiehl: Oberberger Bühne begeistert",
     "summary": "Das „Schau-Spiel-Studio Oberberg“ bringt Michael Endes Romanmärchen „Momo“ in Wiehl mitreißend auf die Bühne und überzeugt das Publikum.",
@@ -5728,6 +5743,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-01T10:17:36.233548",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "c014d70fe4d0",
+    "title": "Dixieland-Time mit der New Orleans Jazz Band",
+    "summary": "„Hey, what‘s the matter now“ schallte es durchs Burghaus und dazu Dixieklänge. Die New Orleans Jazzband of Cologne (NOJB) war im Haus und spielte mal gleich einen „Bogalusa Strut“.",
+    "link": "https://www.wiehl.de/aktuelles/bilderserien/9633-dixieland_time-mit-der-new-orleans-jazz.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T14:17:30.454840",
     "feed_kommunen": [
       "wiehl"
     ]
