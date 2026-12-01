@@ -1089,6 +1089,17 @@
     "teaser": "16 bis 18 Uhr · Durch diesen Workshop erhalten Sie die Möglichkeit, den Lasercutter der Stadtbibliothek Porz selbstständig zu nutzen."
   },
   {
+    "titel": "Abgesagt – MINT-Vorlesen",
+    "datum": "11. Dez 2026",
+    "datum_raw": "2026-12-11T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Sülz, Sülz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41565/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Diese Veranstaltung ist abgesagt. · Dieser Termin in der Stadtteilbibliothek Sülz ist abgesagt."
+  },
+  {
     "titel": "Ratoncitos de biblioteca",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T00:00:00",
@@ -1628,17 +1639,6 @@
     "teaser": "16 bis 18 Uhr · Offener Treffpunkt rund ums Lesen in der Stadtteilbibliothek Porz."
   },
   {
-    "titel": "MINT-Vorlesen",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41566/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17 Uhr · Bücher und Experimente für neugierige Kinder – in der Stadtteilbibliothek Sülz."
-  },
-  {
     "titel": "ChatGPT & Co für Neugierige",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T00:00:00",
@@ -1659,6 +1659,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41204/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "3 Termine:, 10:30 bis 11 Uhr, 11 bis 11:30 Uhr, 11:30 bis 12 Uhr · Hilfestellung zu digitalen Themen – eine Veranstaltung aus der Reihe Digitale Werkstatt in der Stadtteilbibliothek Kalk."
+  },
+  {
+    "titel": "Abgesagt – MINT-Vorlesen",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Sülz, Sülz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41566/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Diese Veranstaltung ist abgesagt. · Diese Veranstaltung in der Stadtteilbibliothek Sülz ist abgesagt."
   },
   {
     "titel": "Vocaldente Frohe (V)eihnachten – A-Capella Band",
@@ -2825,6 +2836,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41528/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "13:15 Uhr · 35 Literaturgeschichten – heute mit Simoné Goldschmidt-Lechner (sgl) und dem US-amerikanischen Schriftsteller Stephen Graham Jones. Im Rahmen unseres Kulturprogramms im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Poetica¹² – wer ich bin, wenn ich zwischen den Buchstaben aufschaue",
+    "datum": "27. Jan 2027",
+    "datum_raw": "2027-01-27T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Der Eintritt kostet 12 Euro, ermäßigt 8 Euro.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41820/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "19 Uhr · Lesungen und Gespräche mit Ann Cotten, Hawad und María Negroni. Im Rahmen unseres Kulturprogramms im Interim Zentralbibliothek."
   },
   {
     "titel": "Stricken und Klönen",
