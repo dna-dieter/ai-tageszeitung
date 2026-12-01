@@ -1,5 +1,35 @@
 [
   {
+    "id": "0230e803edc9",
+    "title": "Nach dem Knöllchen-Eklat: Hundefreundlicher Chef zahlt übrig gebliebenen Kuchen",
+    "summary": "Ordnungsamt verteilte Knöllchen zum Weihnachtsmarkt im Tierheim und schlug die Besucher in die Flucht. Der Remscheider Thomas Chudoba gleicht den Schaden aus.",
+    "link": "https://www.rga.de/lokales/remscheid/nach-dem-knoellchen-eklat-hundefreundlicher-chef-zahlt-uebrig-gebliebenen-kuchen-EOUYOIU6BNDDRDHQUSWGEM2QNU.html",
+    "published": "Tue, 01 Dec 2026 09:00:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-01T09:17:18.237224",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "65f0a6359436",
+    "title": "Suchthilfe mit Herz und Erfahrung",
+    "summary": "Nach 18 Jahren übergibt Siegfried Heinrich die Leitung der Blauen-Kreuz-Selbsthilfegruppe in Hückeswagen an Britta Korte-Klein. Beide wissen aus eigener Erfahrung, wie schwer der Weg heraus ist.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/suchthilfe-mit-herz-und-erfahrung-JVN4CKEVQVPAK27P3GRVXP27NY.html",
+    "published": "Tue, 01 Dec 2026 08:20:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-01T09:17:17.664600",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "8ea322d5e5c8",
     "title": "Weißer Klecks",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
@@ -58341,6 +58371,21 @@
       "wiehl"
     ],
     "fetched": "2026-11-30T11:17:24.566632",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "14aa69aedb01",
+    "title": "Adventskalender würdigt Ehrenamt",
+    "summary": "Mit einem digitalen Adventskalender präsentiert der Oberbergische Kreis ehrenamtliches Engagement: An jedem Tag bis Weihnachten motivieren Aktive aus den Orten zum Mitmachen.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9631-adventskalender-wuerdigt-ehrenamt.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T09:17:23.228647",
     "feed_kommunen": [
       "wiehl"
     ]
