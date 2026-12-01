@@ -1,5 +1,70 @@
 [
   {
+    "id": "29054869c8e7",
+    "title": "Ein Werk, eine Stadt: Aufstieg und Niedergang: Wie die Ford-Werke Köln prägten",
+    "summary": "Über Jahrzehnte prägte Ford die Identität Kölns. Ein Rückblick auf die bewegte Historie des Autobauers, der Generationen Arbeit und Brot bot.",
+    "link": "https://www.ksta.de/koeln/nippes/niehl/aufstieg-und-niedergang-wie-die-ford-werke-koeln-praegten-1429452",
+    "published": "Tue, 01 Dec 2026 12:28:55 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:19:24.231295",
+    "feed_kommunen": []
+  },
+  {
+    "id": "369dbd349069",
+    "title": "Flucht ohne Beute: Unbekannte versuchen Geldautomaten an Kölner Tankstelle aufzubrechen",
+    "summary": "Drei Unbekannte scheiterten in Köln-Niehl beim Versuch, einen Geldautomaten aus einer Tankstelle zu reißen. Die Polizei sucht nun nach Zeugen.",
+    "link": "https://www.ksta.de/koeln/nippes/niehl/geldautomat-in-koeln-niehl-unbekannte-scheitern-bei-aufbruch-1429457",
+    "published": "Tue, 01 Dec 2026 12:14:33 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:19:24.231339",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e02dbe0237be",
+    "title": "Kochduell: Kölner Jugendclubs liefern sich kulinarischen Wettstreit",
+    "summary": "Zehn Kölner Jugendzentren traten beim Hit-Kochduell gegeneinander an. Das Projekt fördert Kochkünste sowie soziale Kompetenzen der Jugendlichen.",
+    "link": "https://www.ksta.de/koeln/nippes/nippes-veedel/hit-kochduell-koelner-jugendzentren-im-kulinarischen-wettstreit-1427871",
+    "published": "Tue, 01 Dec 2026 12:05:30 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:19:24.231370",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0cbcabd3e093",
+    "title": "Produktion in Köln wird eingestellt: Autoexperte Bratzel zu Ford-Aus: „Sterben auf Raten“",
+    "summary": "Autoexperte Stefan Bratzel bewertet das Ende der Ford-Produktion in Köln als absehbare Konsequenz einer verfehlten Modellpolitik des Autobauers.",
+    "link": "https://www.ksta.de/wirtschaft/ende-der-ford-autoproduktion-harter-schlag-fuer-koeln-1429442",
+    "published": "Tue, 01 Dec 2026 11:56:40 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:19:24.231388",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d0d9e7fa478f",
+    "title": "Stars im Musical-Dome: Mary Roos überrascht nach Bühnen-Abschied auf Kölner Aidsgala",
+    "summary": "Bei der Gala im Musical Dome kamen 180.000 Euro an Spenden zusammen. Stars wie Mary Roos und Ute Lemper begeisterten das Publikum.",
+    "link": "https://www.ksta.de/koeln/aidsgala-in-koeln-180-000-euro-spenden-und-star-auflauf-1429462",
+    "published": "Tue, 01 Dec 2026 11:52:55 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:19:24.231403",
+    "feed_kommunen": []
+  },
+  {
     "id": "629e49805786",
     "title": "Aus für Autobauer: Ford stellt Autoproduktion in Köln ein",
     "summary": "Der US-Autobauer beendet die Fahrzeugfertigung in Köln. Von der Entscheidung sind rund 2500 Arbeitsplätze in der Produktion betroffen.",

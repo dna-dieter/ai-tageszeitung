@@ -1,5 +1,58 @@
 [
   {
+    "id": "f17b72e0be1b",
+    "title": "Oberberg: NGG warnt vor Ende des 8-Stunden-Tags – lange Schichten drohen",
+    "summary": "Die NGG Köln warnt vor Schichten von bis zu zwölf Stunden und 15 Minuten. Betroffen sein könnten Tausende Beschäftigte in Gastronomie und Lebensmittelproduktion im Oberbergischen Kreis.",
+    "link": "https://www.news-on-tour.de/347314/oberberg-8-stunden-tag-gastgewerbe/",
+    "published": "Tue, 01 Dec 2026 12:15:08 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T13:17:44.303852",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6bd6d3b2e299",
+    "title": "88-Jähriger beim Spaziergang Handtasche entrissen",
+    "summary": "Einer 88 Jahre alten Wipperfürtherin ist am Montag, 30. November, bei einem Spaziergang am Gaulbach die Handtasche entrissen worden. Die Seniorin war nach Angaben der Polizei gegen 14.30 Uhr auf Höhe eines Ärztehauses in Richtung Innenstadt unterwegs, als eine unbekannte Person ihr die Tasche wegnahm. Anschließend sah die Frau zwei Personen mit ihrer Handtasche in Richtung Innenstadt davonlaufen. ",
+    "link": "https://www.rheinische-anzeigenblaetter.de/wipperfuerth/c-blaulicht/88-jaehriger-beim-spaziergang-handtasche-entrissen_a383845",
+    "published": "Tue, 01 Dec 2026 13:09:43 +0100",
+    "source": "Rheinische Anzeigenblätter Oberberg",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-01T13:17:51.441421",
+    "feed_kommunen": []
+  },
+  {
+    "id": "803c8b4b7e30",
+    "title": "Gummersbach: Spatenstich für AGewiS-Neubau mit Simulationsetage – Baukosten rund 15,7 Millionen Euro",
+    "summary": "Spatenstich in Gummersbach: Für rund 15,7 Millionen Euro erhält die AGewiS neue Räume für praxisnahe Ausbildung, Seminare und Fachveranstaltungen.",
+    "link": "https://www.news-on-tour.de/347308/gummersbach-spatenstich-agewis-neubau/",
+    "published": "Tue, 01 Dec 2026 11:55:44 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T13:17:44.304029",
+    "feed_kommunen": []
+  },
+  {
+    "id": "de011b2a1017",
+    "title": "(Update 2) Radevormwald: 83-jähriger Fußgänger nach Unfall gestorben – dazu weitere Polizeimeldungen",
+    "summary": "Update: Der 83-jährige Fußgänger, der an der Hohenfuhrstraße in Radevormwald angefahren wurde, ist im Krankenhaus gestorben. Dazu: 18-Jähriger an der B229 schwer verletzt, Einbruchsversuch in Gummersbach-Becke.",
+    "link": "https://www.news-on-tour.de/346531/radevormwald-fussgaenger-unfaelle/",
+    "published": "Tue, 01 Dec 2026 11:42:50 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "radevormwald",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T13:17:44.304237",
+    "feed_kommunen": []
+  },
+  {
     "id": "27c2cf6c5294",
     "title": "Ninja-Bundesliga-Endrunde macht wieder in Gummersbach Station",
     "summary": "Gummersbach – Der VfL Berghausen-Gimborn ist am kommenden Wochenende erneut Ausrichter des Bundesliga-Finales der Trendsportart.",
@@ -5763,20 +5816,6 @@
       "waldbroel"
     ],
     "fetched": "2026-11-20T13:17:45.686726",
-    "feed_kommunen": []
-  },
-  {
-    "id": "0a96520048ed",
-    "title": "Radevormwald: Zwei Fußgänger angefahren – dazu weitere Polizeimeldungen",
-    "summary": "Zwei Fußgänger in Radevormwald schwer verletzt: Unfälle an der Hohenfuhrstraße und der B229. Dazu ein Einbruchsversuch in Gummersbach-Becke.",
-    "link": "https://www.news-on-tour.de/346531/radevormwald-fussgaenger-unfaelle/",
-    "published": "Fri, 20 Nov 2026 11:00:36 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "gummersbach",
-      "radevormwald"
-    ],
-    "fetched": "2026-11-20T12:17:13.330832",
     "feed_kommunen": []
   },
   {
