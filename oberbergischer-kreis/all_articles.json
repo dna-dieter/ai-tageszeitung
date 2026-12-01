@@ -1,5 +1,18 @@
 [
   {
+    "id": "adf4ae3ecf89",
+    "title": "AGewiS: Spatenstich zum Bau eines neuen Gebäudes",
+    "summary": "Gummersbach - Erweiterungsbau der Akademie Gesundheitswirtschaft und Senioren kann vielfältig genutzt werden – Herzstück ist ein moderner Simulationsbereich.",
+    "link": "http://www.oberberg-aktuell.de/gummersbach/agewis--spatenstich-zum-bau-eines-neuen-geb--udes-a-141223",
+    "published": "Tue, 01 Dec 2026 09:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T10:17:34.222927",
+    "feed_kommunen": []
+  },
+  {
     "id": "0230e803edc9",
     "title": "Nach dem Knöllchen-Eklat: Hundefreundlicher Chef zahlt übrig gebliebenen Kuchen",
     "summary": "Ordnungsamt verteilte Knöllchen zum Weihnachtsmarkt im Tierheim und schlug die Besucher in die Flucht. Der Remscheider Thomas Chudoba gleicht den Schaden aus.",
@@ -58386,6 +58399,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-01T09:17:23.228647",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "b5ad42695d90",
+    "title": "Baum-Geschenk zum 30-Jährigen",
+    "summary": "In diesem Jahr konnte der Heimatverein Oberbantenberg sein 30-jähriges Bestehen feiern. Die Stadt Wiehl hat das Jubiläum mit einem Geschenk gewürdigt: für alle sichtbar nahe des Kreisverkehrs.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9632-baum_geschenk-zum-30_jaehrigen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T10:17:36.233548",
     "feed_kommunen": [
       "wiehl"
     ]
