@@ -1,148 +1,5 @@
 [
   {
-    "titel": "DMP Online: Film ab! Unterrichtsinhalte mit dem Green Screen kreativ in Szene setzen",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Online-Veranstaltung",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41387/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16 Uhr · Für Lehrkräfte und pädagogisches Personal an Kölner Schulen"
-  },
-  {
-    "titel": "Spieletester*innen",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40632/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16:30 Uhr (ab 6 Jahre), 16:30 bis 18 Uhr (ab 12 Jahre) · Kinder und Jugendliche ab 6 und 12 Jahren haben die Möglichkeit aktuelle Spiele auszuprobieren – in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Nippeser Strickmamsellcher",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Nippes, Weidenpesch",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41531/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15:30 bis 17:30 Uhr · Stricken und Klönen in der Stadtteilbibliothek Nippes."
-  },
-  {
-    "titel": "Wir spielen Schach",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Mülheim, Mülheim",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41539/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 18 Uhr · Schach spielen und lernen für Kinder ab 8 Jahren in der Stadtteilbibliothek Mülheim."
-  },
-  {
-    "titel": "LeseWelten am Dienstag",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Die Veranstaltung ist kostenfrei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41484/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17 Uhr · Eine Kinderlesung in Zusammenarbeit mit LeseWelten Köln in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Wind in meinem Kopftuch – Eine Lesung mit Roya Soraya",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Kaiserin-Augusta-Schule, Aula, Altstadt/Süd",
-    "preis": "Die Veranstaltung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41638/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "19 bis 21 Uhr · Im Rahmen der Orange Days gegen geschlechtsspezifische Gewalt stellt Roya Soraya ihre Graphic Novel „Wind in meinem Kopftuch“ vor. Gemeinsam sprechen wir über Selbstbestimmung, Geschlechterrollen und gesellschaftliche Machtverhältnisse – und darüber, wer darüber bestimmt, wie wir leb"
-  },
-  {
-    "titel": "Persönliche Hilfestellung für eMedien",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Rodenkirchen, Rodenkirchen",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41095/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "4 Termine:, 15 bis 15:30 Uhr, 15:30 bis 16 Uhr, 16 bis 16:30 Uhr, 16:30 bis 17 Uhr · Spezifische Problemlösung für Onleihe und Libby (Overdrive). Im Rahmen der Reihe Digitale Werkstatt in der Stadtteilbibliothek Rodenkirchen."
-  },
-  {
-    "titel": "Ausstellung: Fernweh und Heimat vom Kölner Maler-Kreis",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "",
-    "ort": "Bezirksrathaus Nippes, Weidenpesch",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41662/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Ausstellungseröffnung: 2. November, 18 Uhr, Montags und donnerstags: 8 bis 15 Uhr, Dienstags: 9 bis 18 Uhr, Mittwochs und freitags: 8 bis 12 Uhr · Was bedeutet Heimat? Und wohin zieht es uns, wenn wir Fernweh haben?"
-  },
-  {
-    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "5. Dez 2026",
-    "ort": "Rathaussaal Porz, Porz",
-    "preis": "Der Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "6. Dez 2026",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
-    "titel": "Silber für die Goldwerten",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "11. Dez 2026",
-    "ort": "Kunsthalle Lindenthal, Braunsfeld",
-    "preis": "Die Ausstellung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "1. Dez 2026",
-    "datum_raw": "2026-12-01T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
     "titel": "Lunch Lectures",
     "datum": "2. Dez 2026",
     "datum_raw": "2026-12-02T00:00:00",
@@ -229,6 +86,61 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41378/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "Einlass: 14 Uhr, Beginn: 15 Uhr · Weihnachtsliches Beisammensein für ältere Menschen aus Porz und Umgebung, inklusive Kaffee und einem Stück Kuchen"
+  },
+  {
+    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
+    "datum": "2. Dez 2026",
+    "datum_raw": "2026-12-02T00:00:00",
+    "datum_bis": "5. Dez 2026",
+    "ort": "Rathaussaal Porz, Porz",
+    "preis": "Der Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "2. Dez 2026",
+    "datum_raw": "2026-12-02T00:00:00",
+    "datum_bis": "6. Dez 2026",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
+  },
+  {
+    "titel": "Silber für die Goldwerten",
+    "datum": "2. Dez 2026",
+    "datum_raw": "2026-12-02T00:00:00",
+    "datum_bis": "11. Dez 2026",
+    "ort": "Kunsthalle Lindenthal, Braunsfeld",
+    "preis": "Die Ausstellung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "2. Dez 2026",
+    "datum_raw": "2026-12-02T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "2. Dez 2026",
+    "datum_raw": "2026-12-02T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
   },
   {
     "titel": "Stricken und Klönen",
