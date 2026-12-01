@@ -1,5 +1,31 @@
 [
   {
+    "id": "629e49805786",
+    "title": "Aus für Autobauer: Ford stellt Autoproduktion in Köln ein",
+    "summary": "Der US-Autobauer beendet die Fahrzeugfertigung in Köln. Von der Entscheidung sind rund 2500 Arbeitsplätze in der Produktion betroffen.",
+    "link": "https://www.ksta.de/wirtschaft/ford-stellt-autoproduktion-in-koeln-bis-2028-ein-1429274",
+    "published": "Tue, 01 Dec 2026 10:45:09 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T11:19:39.951086",
+    "feed_kommunen": []
+  },
+  {
+    "id": "42b7523b9bd6",
+    "title": "Tickets für Talk im Januar: Heiner Brand diskutiert in Köln über die Handball-WM",
+    "summary": "Einen Tag vor dem Start der Hauptrunde lädt EXPRESS am 19. Januar zum Live Talk ins Neven DuMont Haus. Tickets kosten 10 Euro.",
+    "link": "https://www.ksta.de/sport/handball-wm-2027-heiner-brand-diskutiert-beim-live-talk-in-koeln-1429319",
+    "published": "Tue, 01 Dec 2026 10:30:53 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T11:19:39.951114",
+    "feed_kommunen": []
+  },
+  {
     "id": "242d00263484",
     "title": "Campus Kartause: Evangelische Kirche eröffnet „Haus der Bildung“",
     "summary": "Der Evangelische Kirchenverband Köln hat den Campus Kartause eröffnet. Das neue Bildungszentrum bietet zudem Wohnraum und soziale Angebote.",

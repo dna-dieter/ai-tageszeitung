@@ -1,5 +1,135 @@
 [
   {
+    "id": "1f2438ace2b9",
+    "title": "83-Jähriger nach Unfall verstorben",
+    "summary": "Radevormwald – Am 19. November zog sich der Senior aus Leichlingen schwere Verletzungen, denen er nun im Krankenhaus erlag (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-fu--g--nger-bei-verkehrsunf--llen-schwer-verletzt-a-140723",
+    "published": "Tue, 01 Dec 2026 11:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-01T11:17:58.618053",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2a46a5bf7b61",
+    "title": "Englische Woche: Gummersbach empfängt Dormagen",
+    "summary": "Gummersbach – Im Mittelrheinderby braucht die U17 dringend Punkte, um die Chancen auf die Meisterrunde zu wahren - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbj----------a-141205",
+    "published": "Tue, 01 Dec 2026 10:40:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T11:17:58.618322",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bb935cc05a63",
+    "title": "Briefkasten durch Böller beschädigt",
+    "summary": "Marienheide – Feuerwerkskörper ging an einem Haus in der Straße „Im Kiss“ hoch.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/briefkasten-durch-b--ller-besch--digt-a-141229",
+    "published": "Tue, 01 Dec 2026 10:37:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T11:17:58.618430",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bcf6fdbc1b01",
+    "title": "Gummersbach mit zwei Siegen binnen 24 Stunden",
+    "summary": "Oberberg – In der U17-Regionalliga gewann das Wolf-Team beim Bergischen HC II und gegen die Eagles aus Krefeld – Gummersbachs U15 verliert in Köln – Löwen müssen in der U19-Oberliga nächsten Ausfall verdauen.",
+    "link": "http://www.oberberg-aktuell.de/handball/gummersbach-mit-zwei-siegen-in----stunden-a-141228",
+    "published": "Tue, 01 Dec 2026 10:34:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-01T11:17:58.618644",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c1edf9d0c3ae",
+    "title": "Couragierte Kundin stellt sich Ladendieb in den Weg",
+    "summary": "Marienheide – Zeugin will Täter verfolgen und kommt dabei zu Fall – Polizei fahndet nach Verdächtigem mit Narbe im Gesicht.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/couragierte-kundin-stellt-sich-ladendieb-in-den-weg-a-141226",
+    "published": "Tue, 01 Dec 2026 10:27:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T11:17:58.618793",
+    "feed_kommunen": []
+  },
+  {
+    "id": "95385f3eea99",
+    "title": "POL-GM: Briefkasten durch Knallkörper beschädigt",
+    "summary": "Marienheide (ots) - Am Montagabend (30. November) wurde ein Briefkasten in der Straße \"Im Kiss\" in Marienheide durch Pyrotechnik beschädigt. Gegen 21 Uhr hörte der Bewohner eines Hauses einen lauten Knall. Als er nach draußen ging, stellte er ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401266",
+    "published": "Tue, 01 Dec 2026 10:16:24 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T11:17:56.600928",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6c2cd8fe3cc6",
+    "title": "POL-GM: Einbruch in Wiehler Einfamilienhaus",
+    "summary": "Wiehl (ots) - Unbekannte sind zwischen Dienstag (17. November) und Montag (30. November) in ein Einfamilienhaus in Oberbantenberg (Nähe Oststraße) eingebrochen. Die Einbrecher hebelten die Terrassentür auf, durchwühlten die Räumlichkeiten und ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401264",
+    "published": "Tue, 01 Dec 2026 10:15:30 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-01T11:17:56.601158",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9570a896e7be",
+    "title": "POL-GM: Mann flüchtet nach Diebstahl aus Supermarkt",
+    "summary": "Marienheide (ots) - Ein bislang unbekannter Mann hat am Montag (30. November) in einem Discounter-Markt in der Straße \"Schemmen\" mehrere kleine Schnapsflaschen und eine Leggings gestohlen. Als der Mann den Kassenbereich gegen 17 Uhr passierte, ohne ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401261",
+    "published": "Tue, 01 Dec 2026 10:15:10 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-01T11:17:56.601383",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4b6cd85ef0fd",
+    "title": "POL-GM: Handtasche beim Spaziergang entrissen",
+    "summary": "Wipperfürth (ots) - Einer 88-jährigen Wipperfürtherin ist am Montag (30. November) beim Spaziergang am Gaulbach die Handtasche geraubt worden. Die Seniorin war gegen 14:30 Uhr auf Höhe eines Ärztehauses in Richtung Innenstadt unterwegs, als ihr ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401260",
+    "published": "Tue, 01 Dec 2026 10:15:07 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-01T11:17:56.601602",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ffbf79f55cbd",
+    "title": "POL-GM: Nachtrag: 83-Jähriger im Krankenhaus verstorben",
+    "summary": "Radevormwald (ots) - Nach dem schweren Verkehrsunfall am Donnerstag (19. November) in Radevormwald ist der 83-jährige Fußgänger am 30. November im Krankenhaus verstorben. Der Leichlinger war am 19. November auf der Hohenfuhrstraße von einem Auto ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401259",
+    "published": "Tue, 01 Dec 2026 10:15:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-01T11:17:56.601836",
+    "feed_kommunen": []
+  },
+  {
     "id": "adf4ae3ecf89",
     "title": "AGewiS: Spatenstich zum Bau eines neuen Gebäudes",
     "summary": "Gummersbach - Erweiterungsbau der Akademie Gesundheitswirtschaft und Senioren kann vielfältig genutzt werden – Herzstück ist ein moderner Simulationsbereich.",
