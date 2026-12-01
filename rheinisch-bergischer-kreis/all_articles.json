@@ -1,5 +1,63 @@
 [
   {
+    "id": "e7b69ba78638",
+    "title": "Schwierige Standortsuche: Tierhilfe Leichlingen braucht Fünffaches der Fläche",
+    "summary": "Seit rund zehn Jahren nutzt die Tierhilfe Leichlingen drei Container am Stockberg. Doch der Verein bräuchte nahezu das Fünffache an Fläche. Deswegen sind geeignete Immobilien so schwer zu finden.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/tierhilfe-leichlingen-sucht-nach-neuem-standort_aid-159042295",
+    "published": "Tue, 01 Dec 2026 16:00:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-01T16:16:12.103951",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "47c114a8f2f3",
+    "title": "Katholische Kirchengemeinde: Der Advent wird musikalisch in St. Johannes Baptist und St. Heinrich",
+    "summary": "Musikalische Gottesdienste und Konzerte gibt es im Advent und an Weihnachten in St. Johannes Baptist und St. Heinrich in Leichlingen und Witzhelden.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-witzhelden-gottesdienste-und-konzerte-im-advent_aid-159232029",
+    "published": "Tue, 01 Dec 2026 15:30:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-01T16:16:12.104151",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "095763b4fae7",
+    "title": "Kriminalität in Leichlingen: Zeugen verscheuchen Einbrecher-Trio",
+    "summary": "Zwei Zeugen und ein kläffender Hund haben am Montag einen Einbruch durch drei Männer in Leichlingen verhindert. Die Polizei hat eine Personenbeschreibung veröffentlicht.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-zeugen-verscheuchen-einbrecher-trio_aid-159306325",
+    "published": "Tue, 01 Dec 2026 15:29:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-01T16:16:12.104328",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "bc8494ac1e63",
+    "title": "Bürgerbegehren gegen Schulneubau in Kürten geht in die Vorprüfung",
+    "summary": "Die Initiatoren eines Bürgerbegehrens gegen den Neubau der Gesamtschule Kürten haben einen Antrag auf Vorprüfung der Zulässigkeit eingereicht. Sie wollen eine Sanierung der bestehenden Schulgebäude erreichen. Das würde nach einer Schätzung der Verwaltung 124 Millionen Euro kosten. Bürgermeister Mario Bredow spricht sich dagegen weiterhin für den Neubau aus.",
+    "link": "https://in-gl.de/2026/12/01/buergerbegehren-gegen-schulneubau-in-kuerten-geht-in-die-vorpruefung/",
+    "published": "Tue, 01 Dec 2026 14:18:42 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-01T16:15:40.191131",
+    "feed_kommunen": []
+  },
+  {
     "id": "f9cd77fe24c8",
     "title": "Advents- und Benefiztour in Leverkusen und Leichlingen: Der Lichterzug der Landwirte rollt wieder",
     "summary": "Geschmückte Traktoren auf dem Imbacher Hof schon vor der Abfahrt bestaunen oder den Lichterzug an der Strecke verfolgen – am Samstag starten Landwirte die traditionelle Tour durch Leichlingen und Leverkusen-Opladen am spätern Nachmittag.",
@@ -3006,6 +3064,19 @@
     "feed_kommunen": [
       "burscheid"
     ]
+  },
+  {
+    "id": "10538e73f661",
+    "title": "Gold unterm Weihnachtsbaum – eine glänzende Idee?",
+    "summary": "(Bezahlter Beitrag) Auch wenn der Goldpreis zuletzt nachgegeben hat, stehen Edelmetalle weiterhin im Fokus – und dienen pünktlich zur Adventszeit häufiger als Geschenk. Weshalb Gold als Anlage und als Geschenk unterschiedlich zu bewerten ist, erklärt Ute Bladt, Privatkundenberaterin der Kreissparkasse Köln.",
+    "link": "https://in-gl.de/2026/11/23/gold-unterm-weihnachtsbaum-eine-glanzende-idee-kreissparkasse-koeln-bergisch-gladbach/",
+    "published": "Mon, 23 Nov 2026 15:04:23 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-01T16:15:40.212811",
+    "feed_kommunen": []
   },
   {
     "id": "5d54c2dbcb9f",
