@@ -1,5 +1,73 @@
 [
   {
+    "id": "e832bf7a8ecd",
+    "title": "Oberberg: Straßenverkehrsamt schließt zwei Nebenstellen über Weihnachten",
+    "summary": "Straßenverkehrsamt: Die Standorte Hückeswagen und Waldbröl bleiben vom 23. Dezember bis 8. Januar geschlossen. Termine gibt es weiterhin online.",
+    "link": "https://www.news-on-tour.de/347611/oberberg-strassenverkehrsamt/",
+    "published": "Wed, 02 Dec 2026 17:11:45 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "hueckeswagen",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-02T18:17:31.797325",
+    "feed_kommunen": []
+  },
+  {
+    "id": "637de180bc12",
+    "title": "Waldbröl: WKG feiert Proklamation von drei neuen Tollitäten",
+    "summary": "Proklamation der WKG am 7. November: Layana I. sowie Leon I. und Tine I. regieren die Waldbröler Jecken in der Karnevalssession 2026/27.",
+    "link": "https://www.news-on-tour.de/347605/waldbroel-proklamation-tollitaeten/",
+    "published": "Wed, 02 Dec 2026 16:45:30 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-02T18:17:31.797466",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b86d8092e74b",
+    "title": "Bietigheim: VfL Gummersbach kämpft um den nächsten Auswärtssieg",
+    "summary": "Am Freitag, 4. Dezember 2026, um 19 Uhr tritt der VfL Gummersbach beim Tabellenschlusslicht SG BBM Bietigheim an. Die Oberberger streben den siebten Bundesliga-Sieg in Folge an.",
+    "link": "https://www.news-on-tour.de/347602/gummersbach-bietigheim-auswaertssieg/",
+    "published": "Wed, 02 Dec 2026 16:37:58 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-02T18:17:31.797619",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b1404a0bed99",
+    "title": "Mein Leben als Fußballpapa: Erst die neuen Trikots, dann die Klatsche",
+    "summary": "Gunnar Freudenberg begleitet die Fußballkarriere seines Sohnes Hannes als Co-Trainer in der D-Jugend. Neue Trikots sorgen diesmal für Begeisterung, Verwirrung und Enttäuschung. Denn im Kinderfußball sind sie Identität zum Überziehen.",
+    "link": "https://www.rga.de/lokales/remscheid/mein-leben-als-fussballpapa-erst-die-neuen-trikots-dann-die-klatsche-S2ZXVVCMDJZQSNUL2LRG25AISU.html",
+    "published": "Wed, 02 Dec 2026 17:30:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-02T18:17:33.124571",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "289c0c326fe1",
+    "title": "(Update 2) Reichshof: Verkehrsunfall an der A4-Auffahrt – Beifahrerin wohl schwer verletzt",
+    "summary": "Update: Nach dem Verkehrsunfall an der A4-Auffahrt in Reichshof-Buchen ist Berichten zufolge eine 60-jährige Beifahrerin schwer verletzt, der Fahrer leicht.",
+    "link": "https://www.news-on-tour.de/347598/reichshof-verkehrsunfall-a4-auffahrt/",
+    "published": "Wed, 02 Dec 2026 16:19:22 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-02T18:17:31.797766",
+    "feed_kommunen": []
+  },
+  {
     "id": "aa18f2f55dda",
     "title": "Gummersbach steht beim Schlusslicht in der Pflicht",
     "summary": "Gummersbach – Die VfL-Handballer müssen am Freitagabend zum Tabellenletzten SG BBM Bietigheim - Die Schwaben warten seit der Trainerentlassung Anfang November noch auf ersten Sieg – 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -231,19 +299,6 @@
       "nuembrecht"
     ],
     "fetched": "2026-12-02T12:17:53.492376",
-    "feed_kommunen": []
-  },
-  {
-    "id": "fdbd8103470f",
-    "title": "Reichshof: Verkehrsunfall an der A4-Auffahrt",
-    "summary": "Verkehrsunfall an der A4-Auffahrt in Reichshof-Buchen: Feuerwehr und Rettungsdienst im Einsatz. Meldung um 11:06 Uhr.",
-    "link": "https://www.news-on-tour.de/347598/reichshof-verkehrsunfall-a4-auffahrt/",
-    "published": "Wed, 02 Dec 2026 10:32:14 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "reichshof"
-    ],
-    "fetched": "2026-12-02T12:17:47.699914",
     "feed_kommunen": []
   },
   {
@@ -4804,9 +4859,9 @@
     "feed_kommunen": []
   },
   {
-    "id": "ca45d8c529a9",
-    "title": "(Update 2) Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
-    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können diese Woche nachgeholt werden, Besucher müssen Wartezeit einplanen.",
+    "id": "cd837455e70c",
+    "title": "Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
+    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können bis Ende der Kalenderwoche 48 nachgeholt werden, Besucher müssen Wartezeit einplanen.",
     "link": "https://www.news-on-tour.de/346712/gummersbach-kassenausfall-zulassung/",
     "published": "Tue, 24 Nov 2026 11:26:38 +0000",
     "source": "NEWS-on-Tour Oberberg",
@@ -4814,7 +4869,7 @@
       "waldbroel",
       "gummersbach"
     ],
-    "fetched": "2026-11-24T13:17:19.195156",
+    "fetched": "2026-12-02T18:17:31.816356",
     "feed_kommunen": []
   },
   {

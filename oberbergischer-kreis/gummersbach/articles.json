@@ -1,5 +1,18 @@
 [
   {
+    "id": "b86d8092e74b",
+    "title": "Bietigheim: VfL Gummersbach kämpft um den nächsten Auswärtssieg",
+    "summary": "Am Freitag, 4. Dezember 2026, um 19 Uhr tritt der VfL Gummersbach beim Tabellenschlusslicht SG BBM Bietigheim an. Die Oberberger streben den siebten Bundesliga-Sieg in Folge an.",
+    "link": "https://www.news-on-tour.de/347602/gummersbach-bietigheim-auswaertssieg/",
+    "published": "Wed, 02 Dec 2026 16:37:58 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-02T18:17:31.797619",
+    "feed_kommunen": []
+  },
+  {
     "id": "aa18f2f55dda",
     "title": "Gummersbach steht beim Schlusslicht in der Pflicht",
     "summary": "Gummersbach – Die VfL-Handballer müssen am Freitagabend zum Tabellenletzten SG BBM Bietigheim - Die Schwaben warten seit der Trainerentlassung Anfang November noch auf ersten Sieg – 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -1081,9 +1094,9 @@
     "feed_kommunen": []
   },
   {
-    "id": "ca45d8c529a9",
-    "title": "(Update 2) Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
-    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können diese Woche nachgeholt werden, Besucher müssen Wartezeit einplanen.",
+    "id": "cd837455e70c",
+    "title": "Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
+    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können bis Ende der Kalenderwoche 48 nachgeholt werden, Besucher müssen Wartezeit einplanen.",
     "link": "https://www.news-on-tour.de/346712/gummersbach-kassenausfall-zulassung/",
     "published": "Tue, 24 Nov 2026 11:26:38 +0000",
     "source": "NEWS-on-Tour Oberberg",
@@ -1091,7 +1104,7 @@
       "waldbroel",
       "gummersbach"
     ],
-    "fetched": "2026-11-24T13:17:19.195156",
+    "fetched": "2026-12-02T18:17:31.816356",
     "feed_kommunen": []
   },
   {

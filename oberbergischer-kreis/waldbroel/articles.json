@@ -1,5 +1,32 @@
 [
   {
+    "id": "e832bf7a8ecd",
+    "title": "Oberberg: Straßenverkehrsamt schließt zwei Nebenstellen über Weihnachten",
+    "summary": "Straßenverkehrsamt: Die Standorte Hückeswagen und Waldbröl bleiben vom 23. Dezember bis 8. Januar geschlossen. Termine gibt es weiterhin online.",
+    "link": "https://www.news-on-tour.de/347611/oberberg-strassenverkehrsamt/",
+    "published": "Wed, 02 Dec 2026 17:11:45 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "hueckeswagen",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-02T18:17:31.797325",
+    "feed_kommunen": []
+  },
+  {
+    "id": "637de180bc12",
+    "title": "Waldbröl: WKG feiert Proklamation von drei neuen Tollitäten",
+    "summary": "Proklamation der WKG am 7. November: Layana I. sowie Leon I. und Tine I. regieren die Waldbröler Jecken in der Karnevalssession 2026/27.",
+    "link": "https://www.news-on-tour.de/347605/waldbroel-proklamation-tollitaeten/",
+    "published": "Wed, 02 Dec 2026 16:45:30 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-02T18:17:31.797466",
+    "feed_kommunen": []
+  },
+  {
     "id": "f305014a94be",
     "title": "Straße, Hol- und Bringzone, Wendekreisel: Alles soll angepackt werden",
     "summary": "Waldbröl – Auf 870 Metern soll die Straße Wiedenhof direkt an Grund- und Förderschule ausgebaut werden – Die aktuelle Planung stellte das Büro PlusPlan Ingenieure im Bau- und Verkehrsausschuss vor – Beschluss zur weiteren Umsetzung.",
@@ -281,9 +308,9 @@
     ]
   },
   {
-    "id": "ca45d8c529a9",
-    "title": "(Update 2) Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
-    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können diese Woche nachgeholt werden, Besucher müssen Wartezeit einplanen.",
+    "id": "cd837455e70c",
+    "title": "Gummersbach: Kassenausfall behoben – Wartezeiten im Straßenverkehrsamt",
+    "summary": "Update: Nach dem Kassenausfall läuft das System im Straßenverkehrsamt in Gummersbach und Waldbröl wieder. Ausgefallene Zulassungstermine können bis Ende der Kalenderwoche 48 nachgeholt werden, Besucher müssen Wartezeit einplanen.",
     "link": "https://www.news-on-tour.de/346712/gummersbach-kassenausfall-zulassung/",
     "published": "Tue, 24 Nov 2026 11:26:38 +0000",
     "source": "NEWS-on-Tour Oberberg",
@@ -291,7 +318,7 @@
       "waldbroel",
       "gummersbach"
     ],
-    "fetched": "2026-11-24T13:17:19.195156",
+    "fetched": "2026-12-02T18:17:31.816356",
     "feed_kommunen": []
   },
   {
