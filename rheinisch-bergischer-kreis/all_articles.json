@@ -1,5 +1,18 @@
 [
   {
+    "id": "d56e2c1efdc2",
+    "title": "So verändert der S 11-Ausbau das Bahnhofs-Umfeld",
+    "summary": "Nach dem ersten Aufschlag im Verkehrsausschuss hat die Bahn ihre Pläne für die Abstellanlagen am neuen S-Bahnhof in Bergisch Gladbach den Bürger:innen vorgestellt. Die Visualisierungen machen deutlich, wie viel Fläche die zusätzlichen Gleise, die Unter- und die Überführung brauchen werden. Go.Rheinland-Chef Norbert Reinkober bestätigte, dass die Finanzierung des gesamten S 11-Ausbaus gesichert ist",
+    "link": "https://in-gl.de/2026/12/02/so-veraendert-der-s-11-ausbau-das-bahnhofs-umfeld/",
+    "published": "Wed, 02 Dec 2026 19:07:05 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T20:15:39.024769",
+    "feed_kommunen": []
+  },
+  {
     "id": "8b67cf50829c",
     "title": "Naturschutz: Wieder ein paar Bäume mehr in Burscheid",
     "summary": "Mit Spenden von Bürgern und Unternehmen entstehen neue Lebensräume für Insekten.",
@@ -10,6 +23,32 @@
       "burscheid"
     ],
     "fetched": "2026-12-02T19:16:07.628405",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e9c3c55b46d7",
+    "title": "Kunst zum Anfassen: Neue Ausstellung in den Lux-Hallen",
+    "summary": "Die Lux-Hallen in Heidkamp laden ein, Kunst auf neue Weise zu erleben. In der Ausstellung „Kunst mit allen Sinnen“ zeigt Bruni Hausdorf haptisch erfahrbare Werke die mit unterschiedlichen Sinnen entdeckt werden können. Ergänzt wird die Ausstellung durch eine Informationsveranstaltung des Blinden- und Sehbehindertenvereins.",
+    "link": "https://in-gl.de/2026/12/02/6kunst-zum-anfassen-neue-ausstellung-in-den-lux-hallen/",
+    "published": "Wed, 02 Dec 2026 17:03:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T20:15:39.025792",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b40e71818638",
+    "title": "Beruflich oder Ehrenamt: Kreis sucht Rechtliche Betreuer:innen",
+    "summary": "Der Rheinisch-Bergische Kreis sucht engagierte Menschen, die eine rechtliche Betreuung übernehmen möchten. Gesucht werden berufliche und ehrenamtliche Betreuungspersonen, die Menschen mit Krankheit oder Behinderung dabei unterstützen, ihre Angelegenheiten möglichst selbstbestimmt zu regeln.",
+    "link": "https://in-gl.de/2026/12/02/beruflich-oder-ehrenamt-kreis-sucht-rechtliche-betreuerinnen/",
+    "published": "Wed, 02 Dec 2026 17:01:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T20:15:39.026067",
     "feed_kommunen": []
   },
   {
@@ -359,6 +398,32 @@
       "wermelskirchen",
       "burscheid"
     ]
+  },
+  {
+    "id": "98d81e0353ca",
+    "title": "AWO Jugendberatung gibt Einblick in ihre Arbeit",
+    "summary": "Berufsorientierung ist nur ein Teil der Arbeit der AWO Jugendberatung. Die Einrichtung begleitet junge Menschen auch bei persönlichen und familiären Problemen und informierte beim Tag der offenen Tür über ihre Unterstützungsangebote.",
+    "link": "https://in-gl.de/2026/12/02/awo-jugendberatung-gibt-einblick-in-ihre-arbeit/",
+    "published": "Wed, 02 Dec 2026 06:57:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T20:15:39.027757",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ceb15bb0dd4c",
+    "title": "Altenberger Forum: Junge Menschen fordern mehr Mitsprache",
+    "summary": "Mehr Mitsprache, kostenlose Treffpunkte und verlässliche Unterstützung: Beim 31. Altenberger Forum Kirche und Politik unter der Titel „Uns geht’s gut?! Perspektiven junger Menschen heute“ diskutierten junge Menschen und Fachleute darüber, was sich ändern muss, damit Jugendliche ihre Zukunft stärker mitgestalten können.",
+    "link": "https://in-gl.de/2026/12/02/altenberger-forum-junge-menschen-fordern-mehr-mitsprache/",
+    "published": "Wed, 02 Dec 2026 06:39:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T20:15:39.028119",
+    "feed_kommunen": []
   },
   {
     "id": "58f5ae8c86d0",
