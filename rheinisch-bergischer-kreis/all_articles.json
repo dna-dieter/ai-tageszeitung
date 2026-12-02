@@ -1,5 +1,34 @@
 [
   {
+    "id": "b7c7865fcea5",
+    "title": "FW-GL: Verkehrsunfall auf der A4 - Feuerwehr befreit zwei Personen aus verunfalltem Pkw",
+    "summary": "Bergisch Gladbach (ots) - Die Feuer- und Rettungsleitstelle des Rheinisch-Bergischen Kreises wurde am heutigen Mittwochmorgen gegen 5:50 Uhr durch die Polizei über einen Verkehrsunfall auf der Bundesautobahn 4 in Fahrtrichtung Olpe zwischen der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/116240/6402238",
+    "published": "Wed, 02 Dec 2026 12:31:25 +0100",
+    "source": "Presseportal Feuerwehr Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach",
+      "kuerten"
+    ],
+    "fetched": "2026-12-02T13:16:06.257188",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "bbf460980703",
+    "title": "Untersuchung: Tüv: Park in Burscheid ist sicher",
+    "summary": "Der Tüv bestätigt nach einer erneuten Inaugensscheinnahme die Sicherheit der Spielbereiche.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/burscheid-luchtenberg-richartz-park-bleibt-nach-tuev-pruefung-offen-1429667",
+    "published": "Wed, 02 Dec 2026 11:57:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-02T13:16:07.311046",
+    "feed_kommunen": []
+  },
+  {
     "id": "c12ef2a8c97b",
     "title": "Naturschutz: Leichlingen kümmert sich um Baumriesen im Eicherhofpark",
     "summary": "Die Stadt Leichlingen investiert in die Bodensanierung des Eicherhofparks, um die 160 Jahre alten Baumriesen vor Verdichtung und Pilzbefall zu schützen.",
@@ -69,6 +98,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "d5dbe4a1ed23",
+    "title": "In Kürten droht eine Inflation bei den Stimmzetteln",
+    "summary": "Gegen den Ratsbeschluss, die Kürtener Gesamtschule neu zu bauen statt sie zu sanieren, gibt es weiter Widerstand. Ein Bürgerbegehren will die Entscheidung an die Bürger geben. Damit würden sie im April nicht nur über den Landtag, sondern auch über die Abfallsammlung und die Gesamtschule entscheiden.",
+    "link": "https://in-gl.de/2026/12/02/in-kurten-droht-eine-inflation-bei-den-stimmzetteln-buergerbegehren-neubau-sanierung-gesamtschule/",
+    "published": "Wed, 02 Dec 2026 08:03:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-02T13:15:40.151772",
+    "feed_kommunen": []
   },
   {
     "id": "a03e0aa5a2a1",

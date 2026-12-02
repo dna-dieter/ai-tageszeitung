@@ -1,5 +1,31 @@
 [
   {
+    "id": "67225ffb701f",
+    "title": "Kommunaler Warntag",
+    "summary": "2. Dezember 2026, 12:29Stadt Köln testet am 5. Dezember 2026 ihre Warnsysteme",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/kommunaler-warntag-2",
+    "published": "Wed, 02 Dec 2026 12:29:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T13:19:25.051153",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c58e72d6b243",
+    "title": "20 Jahre Mietvertrag: Das Ecco in der Kölner Südstadt bekommt ein neues Konzept",
+    "summary": "Daniel und Reja Rabe übernehmen das Ecco in der Kölner Südstadt. Die Gastro bekommt einen neuen Namen.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-sued/das-ecco-in-der-koelner-suedstadt-bekommt-ein-neues-konzept-1430501",
+    "published": "Wed, 02 Dec 2026 12:24:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T13:19:25.301021",
+    "feed_kommunen": []
+  },
+  {
     "id": "cd34aab07ed4",
     "title": "Programm mit Musik und Tanz: Musikhochschule Köln lädt zu Winterfest auf neuem Campus ein",
     "summary": "Die Musikhochschule Köln lädt zum Winterfest in den neuen Campus ein. Besucher erwarten Konzerte, Tanzaufführungen und ein Programm für Familien.",
