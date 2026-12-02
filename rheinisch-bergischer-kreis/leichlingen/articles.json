@@ -1,5 +1,20 @@
 [
   {
+    "id": "c6a937d24ac9",
+    "title": "Bis Maria Lichtmess: Krippenausstellung am Johannisberg",
+    "summary": "Wer Krippen in den unterschiedlichsten Größen und Formen mag, kann bis Februar die Ausstellung in der kleinen katholischen Kirche besuchen.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-krippenausstellung-am-johannisberg_aid-159308121",
+    "published": "Wed, 02 Dec 2026 09:47:59 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-02T10:16:10.824951",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
     "id": "e9e65e36b0de",
     "title": "Leichlingen: Hund vertreibt Einbrecher",
     "summary": "In Leichlingen haben drei Unbekannte versucht, in ein Haus einzubrechen. Das Bellen eines Hundes vertrieb die Täter, die nun polizeilich gesucht werden.",
@@ -28,16 +43,16 @@
     ]
   },
   {
-    "id": "47c114a8f2f3",
+    "id": "d2f3053a927c",
     "title": "Katholische Kirchengemeinde: Der Advent wird musikalisch in St. Johannes Baptist und St. Heinrich",
-    "summary": "Musikalische Gottesdienste und Konzerte gibt es im Advent und an Weihnachten in St. Johannes Baptist und St. Heinrich in Leichlingen und Witzhelden.",
-    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-witzhelden-gottesdienste-und-konzerte-im-advent_aid-159232029",
+    "summary": "Musikalische Gottesdienste und Konzerte gibt es im Advent und an Weihnachten in St. Johannes Baptist und St. Heinrich in der Innenstadt und in Witzhelden.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-gottesdienste-und-konzerte-im-advent_aid-159232029",
     "published": "Tue, 01 Dec 2026 15:30:00 +0100",
     "source": "Rheinische Post Leichlingen",
     "kommunen": [
       "leichlingen"
     ],
-    "fetched": "2026-12-01T16:16:12.104151",
+    "fetched": "2026-12-02T10:16:10.825311",
     "feed_kommunen": [
       "leichlingen"
     ]

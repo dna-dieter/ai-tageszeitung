@@ -99,17 +99,6 @@
     "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
   },
   {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "6. Dez 2026",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "Silber für die Goldwerten",
     "datum": "2. Dez 2026",
     "datum_raw": "2026-12-02T00:00:00",
@@ -537,6 +526,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41751/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "ab 15 Uhr · Lindenthaler Tierpark e. V. lädt ein"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "Köln hört zu!",

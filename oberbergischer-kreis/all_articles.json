@@ -1,5 +1,70 @@
 [
   {
+    "id": "c954e55bbe7d",
+    "title": "Drei Einbrüche in Marienheide an einem Tag",
+    "summary": "Marienheide - Unter anderem wurden Bargeld und Schmuck erbeutet - Polizei sucht nach Zeugen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/drei-einbr--che-in-marienheide-an-einem-tag-a-141281",
+    "published": "Wed, 02 Dec 2026 10:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-02T10:17:21.420546",
+    "feed_kommunen": []
+  },
+  {
+    "id": "19efb81ab845",
+    "title": "Eine leichtverletzte Person bei Unfall mit Linienbus",
+    "summary": "Lindlar - Ein 92-jähriger Autofahrer verletzte sich - Alle Insassen des Busses blieben unverletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/eine-leichtverletzte-person-bei-unfall-mit-linienbus-a-141280",
+    "published": "Wed, 02 Dec 2026 10:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-02T10:17:21.420637",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1a4411c629a9",
+    "title": "A4: Diesel tritt unkontrolliert aus beschädigten Lkw-Tank aus",
+    "summary": "Reichshof – Die Feuerwehr ist seit dem Morgen auf der Autobahn im Einsatz - Dort ist eine unbekannte Menge Kraftstoff aus dem Tank eines Lastwagens ausgelaufen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/a---diesel-tritt-unkontrolliert-aus-besch--digten-lkw-tank-aus-a-141279",
+    "published": "Wed, 02 Dec 2026 09:35:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-02T10:17:21.420737",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b777d05c18a1",
+    "title": "POL-GM: Eine leichtverletzte Person bei Unfall mit Linienbus",
+    "summary": "Lindlar (ots) - Ein 92-jähriger Autofahrer aus Köln fuhr am Dienstag (1. Dezember) gegen 13:25 Uhr auf der Kölner Straße in Richtung Lindlarer Innenstadt. An der Einmündung zum Wilhelm-Breidenbacher-Weg kollidierte er mit einem Linienbus, der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401926",
+    "published": "Wed, 02 Dec 2026 09:10:06 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-02T10:17:20.135303",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b71bdba27ae8",
+    "title": "POL-GM: Drei Einbrüche in Marienheide - Zeugen gesucht",
+    "summary": "Marienheide (ots) - Zwischen 18:30 Uhr und 21:15 Uhr am Dienstag (1. Dezember) haben sich Unbekannte Zugang zu einem Einfamilienhaus in der Hüttenbergstraße verschafft. Augenscheinlich hebelten die Unbekannten die Terrassentür auf. Anschließend ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6401925",
+    "published": "Wed, 02 Dec 2026 09:10:04 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-02T10:17:20.135447",
+    "feed_kommunen": []
+  },
+  {
     "id": "6e6e77b5f92a",
     "title": "Prachtfinken-Familie sucht neues Zuhause",
     "summary": "Wiehl - Oberberg-Aktuell präsentiert das „Tier der Woche“ aus dem Tierheim Koppelweide in Wiehl.",
