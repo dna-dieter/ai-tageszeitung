@@ -1,5 +1,18 @@
 [
   {
+    "id": "48d363c11983",
+    "title": "Gummersbach: Bürgermeister wird Botschafter des Nick & Co.-Cups",
+    "summary": "Raoul Halding-Hoppenheit übernimmt die Botschafterrolle für den Nick & Co.-Cup. 2026 kamen 40.000 Euro für schwer kranke Kinder zusammen.",
+    "link": "https://www.news-on-tour.de/347617/gummersbach-botschafter-benefizturnier/",
+    "published": "Wed, 02 Dec 2026 17:26:41 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-02T19:17:32.791321",
+    "feed_kommunen": []
+  },
+  {
     "id": "e832bf7a8ecd",
     "title": "Oberberg: Straßenverkehrsamt schließt zwei Nebenstellen über Weihnachten",
     "summary": "Straßenverkehrsamt: Die Standorte Hückeswagen und Waldbröl bleiben vom 23. Dezember bis 8. Januar geschlossen. Termine gibt es weiterhin online.",
@@ -8,7 +21,8 @@
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
       "hueckeswagen",
-      "waldbroel"
+      "waldbroel",
+      "gummersbach"
     ],
     "fetched": "2026-12-02T18:17:31.797325",
     "feed_kommunen": []
