@@ -1,5 +1,18 @@
 [
   {
+    "id": "892c3b5a680c",
+    "title": "Große Ideen, große Bilder: Die schönsten Bilder der Wirtschaftsnacht",
+    "summary": "Die Wirtschaftsnacht Rheinland 2026 zeichnet in Köln visionäre Unternehmen aus. Unsere Galerie zeigt die Höhepunkte der feierlichen Gala.",
+    "link": "https://www.ksta.de/koeln/wirtschaftsnacht-rheinland-2026-die-schoensten-bilder-der-preisverleihung-1428349",
+    "published": "Wed, 02 Dec 2026 20:45:39 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T21:18:31.474165",
+    "feed_kommunen": []
+  },
+  {
     "id": "acd9f233cdf7",
     "title": "Tag eins nach der Horrornachricht bei Ford: Auf die Wut folgt Resignation",
     "summary": "Nach dem angekündigten Produktionsstopp bei Ford in Köln herrscht bei vielen Beschäftigten Resignation. Der Betriebsrat will weiter um die Zukunft kämpfen.",
@@ -10,6 +23,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-02T20:19:49.104212",
+    "feed_kommunen": []
+  },
+  {
+    "id": "610b09a66200",
+    "title": "Wirtschaftsnacht Rheinland: Kölner Gala ehrt rheinische Zukunfts-Macher",
+    "summary": "Bei der Wirtschaftsnacht Rheinland wurden Awards in vier Kategorien verliehen. Welche spannenden Unternehmen aus der Region die begehrten Preise bekamen.",
+    "link": "https://www.ksta.de/wirtschaft/wirtschaftsnacht-rheinland-diese-unternehmen-sind-fuer-awards-nominiert-1430693",
+    "published": "Wed, 02 Dec 2026 18:20:18 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T21:18:31.474192",
     "feed_kommunen": []
   },
   {
