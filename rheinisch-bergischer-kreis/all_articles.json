@@ -1,5 +1,87 @@
 [
   {
+    "id": "278ca5f8cf28",
+    "title": "DRK Leichlingen: Erste-Hilfe-Kurs – Wissen, das Leben retten kann",
+    "summary": "Der Leichlinger Ortsverein des Deutschen Roten Kreuzes setzt sein neues Kursangebot fort. Der nächste Termin ist am 13. Februar 2027, Anmeldung ab sofort.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-erste-hilfe-kurs-wissen-das-leben-retten-kann_aid-159096375",
+    "published": "Wed, 02 Dec 2026 16:00:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-02T16:16:15.650327",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "eca1ea527078",
+    "title": "Haltestelle „Markt“ soll ab kommender Woche wieder angefahren werden",
+    "summary": "Die Haltestelle „Markt“ in der Bergisch Gladbacher Stadtmitte wird derzeit von den Linienbussen der Verkehrsunternehmen wupsi und Regionalverkehr Köln nicht angefahren. Ausschlaggebend dafür ist nicht die Baustelle im Bereich des Hauses Paffrather Straße 29 mit der dort eingerichteten Baustellenampel, sondern das wiederholte verbotswidrige Abstellen von Fahrzeugen, teilwiese in zweiter Reihe, im n",
+    "link": "http://www.bergischgladbach.de/Newsdetails.aspx?NewsId=52909",
+    "published": "2026-12-02 15:46:59",
+    "source": "Stadt Bergisch Gladbach (offiziell)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T16:16:14.053123",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "947fb7cd22d5",
+    "title": "Ingrid Schaeffer-Rahtgens: Kulturförderin aus Bensberg beendet „Klänge der Stadt“",
+    "summary": "Mit einem Gongschlag beendet Ingrid Schaeffer-Rahtgens in Bensberg ihr Wirken: Das letzte Konzert der „Klänge der Stadt“ endet mit stehendem Applaus.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/ingrid-schaeffer-rahtgens-beendet-reihe-klaenge-der-stadt-1430757",
+    "published": "Wed, 02 Dec 2026 15:21:02 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T16:16:14.403299",
+    "feed_kommunen": []
+  },
+  {
+    "id": "749637d4687a",
+    "title": "Bergischer Abfallwirtschaftsverband: Welcher Spruch bringt Overather zum Müllwegwerfen?",
+    "summary": "Der Bergische Abfallwirtschaftsverband sucht in Overath kurze, witzige Sprüche, die Passanten dazu bringen, ihren Müll im Papierkorb zu entsorgen.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-abfallwirtschaftsverband-sucht-sprueche-fuer-papierkoerbe-1430750",
+    "published": "Wed, 02 Dec 2026 15:17:17 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-02T16:16:14.403409",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4f1764c318d1",
+    "title": "ASB-Tagespflege Bergisch Gladbach: Abwechslungsreicher Alltag für Senioren",
+    "summary": "Die neue ASB-Tagespflege „Gronauer Garten“ in Bergisch Gladbach bietet Seniorinnen und Senioren einen abwechslungsreichen Alltag.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/asb-tagespflege-gronauer-garten-eroeffnet-in-bergisch-gladbach-1430733",
+    "published": "Wed, 02 Dec 2026 15:09:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T16:16:14.403480",
+    "feed_kommunen": []
+  },
+  {
+    "id": "529cecc48092",
+    "title": "Krippe in Biesfeld: Milieukrippe wechselt ihre Szenen bis in den Januar",
+    "summary": "Die Biesfelder Milieukrippe erzählt schon im Advent in acht Bildern die Weihnachtsgeschichte – und ist im Bergischen Land zu sehen.",
+    "link": "https://www.ksta.de/region/rhein-berg/milieukrippe-biesfeld-weihnachtsgeschichte-in-acht-bildern-1430720",
+    "published": "Wed, 02 Dec 2026 15:01:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-02T16:16:14.403570",
+    "feed_kommunen": []
+  },
+  {
     "id": "5e70e61efc70",
     "title": "Bensberger Krippenweg: Rätseln für das Naturfreundehaus",
     "summary": "Der Bensberger Krippenweg lädt an 19 Krippen zur Buchstabensuche ein, und Händler helfen mit einer Spende dem Naturfreundehaus.",
@@ -36,6 +118,19 @@
       "odenthal"
     ],
     "fetched": "2026-12-02T15:16:17.411522",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4eb42711d02f",
+    "title": "Prozess: Beim Zugriff in Burscheid war die Pornoplattform auf dem Bildschirm",
+    "summary": "Polizistin berichtet über Details aus der gigantischen Sammlung des 72 Jahre alten Angeklagten.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/kinderporno-ermittler-hatten-glueck-beim-zugriff-in-burscheid-1430492",
+    "published": "Wed, 02 Dec 2026 14:45:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-02T16:16:14.403885",
     "feed_kommunen": []
   },
   {

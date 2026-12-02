@@ -1,5 +1,44 @@
 [
   {
+    "id": "73896851bab0",
+    "title": "Nach umfangreichen Bauarbeiten: Kölns Uni-Bibliothek öffnet Anfang Dezember wieder",
+    "summary": "Nach einer mehrmonatigen Modernisierung öffnet die Kölner Universitätsbibliothek im Dezember mit neuen Arbeitsplätzen und verbessertem WLAN.",
+    "link": "https://www.ksta.de/koeln/uni-bibliothek-koeln-oeffnet-nach-umbau-wieder-1428816",
+    "published": "Wed, 02 Dec 2026 16:08:32 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T16:18:30.546070",
+    "feed_kommunen": []
+  },
+  {
+    "id": "73a3af93d923",
+    "title": "„Nicht schon wieder Sachsen-Anhalt“: Auch Kölner Bündnis plant Demo gegen Siegmund-Wahl",
+    "summary": "Am Dienstag könnte Ulrich Siegmund der erste AfD-Ministerpräsident Deutschlands werden. Auch in Köln soll Flagge gezeigt werden.",
+    "link": "https://www.ksta.de/koeln/koeln-gegen-rechts-plant-demo-gegen-geplante-siegmund-wahl-1430626",
+    "published": "Wed, 02 Dec 2026 15:32:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T16:18:30.546091",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f3372983a629",
+    "title": "Glühwürmchen-Aktion: Kölner Grundschüler machen sich mit besonderer Aktion im Dunkeln sichtbar",
+    "summary": "Mit der Aktion Glühwürmchen setzen Kölner Grundschulen ein Zeichen für mehr Sichtbarkeit und Sicherheit von Kindern im Straßenverkehr.",
+    "link": "https://www.ksta.de/koeln/rodenkirchen/rodenkirchen-veedel/koelner-grundschueler-machen-sich-mit-gluehwuermchen-aktion-sichtbar-1429387",
+    "published": "Wed, 02 Dec 2026 15:03:16 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T16:18:30.546103",
+    "feed_kommunen": []
+  },
+  {
     "id": "19b573e2e495",
     "title": "Rat soll am 10. Dezember über Zukunft des Depots in Mülheim entscheiden",
     "summary": "2. Dezember 2026, 14:35Verwaltung schlägt Musicalstandort für beide Hallen vor",
@@ -114,6 +153,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-02T14:18:38.995840",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2688b061340c",
+    "title": "Familienrecherche: Kölner NS-Dok startet Online-Tool „SpureNSuche“",
+    "summary": "Das Kölner NS-Dokumentationszentrum startet ein kostenloses Online-Tool, das bei der persönlichen Recherche zur NS-Vergangenheit der Familie hilft.",
+    "link": "https://www.ksta.de/koeln/koelner-ns-dokumentationszentrum-startet-online-tool-spurensuche-1424003",
+    "published": "Wed, 02 Dec 2026 13:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T16:18:30.546145",
     "feed_kommunen": []
   },
   {
