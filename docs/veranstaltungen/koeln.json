@@ -1,137 +1,5 @@
 [
   {
-    "titel": "Lunch Lectures",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41526/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "13:15 Uhr · 35 Literaturgeschichten – heute mit Kathrin Röggla und der österreichischen Schriftstellerin Elfriede Jelinek. Im Rahmen unseres Kulturprogramms im Interim Zentralbibliothek."
-  },
-  {
-    "titel": "Touch Panel Workshop",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "KOMEZ – Kommunales Medienzentrum Köln, Mülheim",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40771/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14 bis 16 Uhr · Für Lehrkräfte und pädagogisches Fachpersonal"
-  },
-  {
-    "titel": "Vorlesezeit mit Bilderbüchern",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41540/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren in der Stadtteilbibliothek Sülz."
-  },
-  {
-    "titel": "MINT-Vorlesen",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Bocklemünd/Mengenich, Bocklemünd/Mengenich",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41756/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:45 bis 17:30 Uhr · Bücher und Experimente für neugierige Kinder – in der Stadtteilbibliothek Bocklemünd/Mengenich."
-  },
-  {
-    "titel": "Wie Heiratsmigrationen mittelalterliche Königinnen mobil machten",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Historisches Archiv mit Rheinischem Bildarchiv, Neustadt/Süd",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41753/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "17 bis 18:30 Uhr · Prof. Dr. Michael Borgolte spricht über Königinnen in der Fremde"
-  },
-  {
-    "titel": "Offene Sprechstunde: Archivierung fotografischer Materialien",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Historisches Archiv mit Rheinischem Bildarchiv, Neustadt/Süd",
-    "preis": "Kostenfrei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40113/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "17 bis 19 Uhr · Sie möchten Ihren fotografischen Schätzen etwas Gutes tun? Dann bringen Sie exemplarisch Materialien mit ins Rheinische Bildarchiv und stellen uns Ihre Fragen zu Klima, Licht, dem richtigen Umgang und zur Archivierung."
-  },
-  {
-    "titel": "Rodenkirchen erinnert sich (65)",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Rodenkirchen, Rodenkirchen",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41546/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "18:30 Uhr · Friedhöfe als Spiegel der Rodenkirchener Historie – eine Geschichtswerkstatt mit Dr. Cornelius Steckner in der Stadtteilbibliothek Rodenkirchen."
-  },
-  {
-    "titel": "Rüümcher, Leedcher un Verzällcher em Advent",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "",
-    "ort": "Rathaussaal Porz, Porz",
-    "preis": "Vorverkauf: 12 Euro  Tageskasse: 14 Euro (eine Stunde vor Beginn, nur Barzahlung",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41378/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Einlass: 14 Uhr, Beginn: 15 Uhr · Weihnachtsliches Beisammensein für ältere Menschen aus Porz und Umgebung, inklusive Kaffee und einem Stück Kuchen"
-  },
-  {
-    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "5. Dez 2026",
-    "ort": "Rathaussaal Porz, Porz",
-    "preis": "Der Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
-  },
-  {
-    "titel": "Silber für die Goldwerten",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "11. Dez 2026",
-    "ort": "Kunsthalle Lindenthal, Braunsfeld",
-    "preis": "Die Ausstellung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
     "titel": "Stricken und Klönen",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T00:00:00",
@@ -273,6 +141,50 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41273/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "19 Uhr · Diese Veranstaltung ist ausgebucht: Ein Benefiz-Krimi-Abend der Extraklasse im Zuge des Krimitags des Syndikats. Im Rahmen unseres Kulturprogramms im Interim der Zentralbibliothek."
+  },
+  {
+    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T00:00:00",
+    "datum_bis": "5. Dez 2026",
+    "ort": "Rathaussaal Porz, Porz",
+    "preis": "Der Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
+  },
+  {
+    "titel": "Silber für die Goldwerten",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T00:00:00",
+    "datum_bis": "11. Dez 2026",
+    "ort": "Kunsthalle Lindenthal, Braunsfeld",
+    "preis": "Die Ausstellung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
   },
   {
     "titel": "Digital Fit",
