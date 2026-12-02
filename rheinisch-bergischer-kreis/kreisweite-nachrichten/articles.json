@@ -13,6 +13,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "2ac989a5fcb6",
+    "title": "Schlader Botze nehmen erste Frau in den aktiven Kreis auf",
+    "summary": "Beim 48. Schlachtfest der KG Schlader Botze im Bergischen Löwen standen neben der traditionellen Übergabe der Dreschflegel an die beiden Karnevalsbauern zwei besondere Ereignisse auf dem Programm: eine Spende für das Hospiz am Quirlsberg und die Ehrung von Antje Schmitz, die als erste Frau in der Geschichte der Gesellschaft aktives Mitglied und erste Vorsitzende ist.",
+    "link": "https://in-gl.de/2026/12/02/schlader-botze-nehmen-erste-frau-in-den-aktiven-kreis-auf/",
+    "published": "Wed, 02 Dec 2026 17:02:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T22:15:49.550889",
+    "feed_kommunen": []
+  },
+  {
     "id": "b40e71818638",
     "title": "Beruflich oder Ehrenamt: Kreis sucht Rechtliche Betreuer:innen",
     "summary": "Der Rheinisch-Bergische Kreis sucht engagierte Menschen, die eine rechtliche Betreuung übernehmen möchten. Gesucht werden berufliche und ehrenamtliche Betreuungspersonen, die Menschen mit Krankheit oder Behinderung dabei unterstützen, ihre Angelegenheiten möglichst selbstbestimmt zu regeln.",
@@ -2528,9 +2541,9 @@
     "published": "Thu, 22 Oct 2026 13:51:00 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
+      "bergisch-gladbach",
       "kuerten",
       "odenthal",
-      "bergisch-gladbach",
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-10-22T23:27:49.435505",

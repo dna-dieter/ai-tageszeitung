@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Weihnachtsbasteln für Kinder",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T14:00:00+01:00",
-    "ort": "Kur- & Touristinfo Reichshof, Reichshofstraße 30, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Am 02. und 03. Dezember, jeweils von 14:00 bis 16:00 Uhr können Kinder ab vier Jahren und ihre Familien in der Kur- & Touristinfo in Reichshof-Eckenhagen festliche Lichtgläser basteln. Beim nachhaltigen Bastelprojekt wer"
-  },
-  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T11:00:00+02:00",
@@ -28,6 +18,16 @@
     "link": "http://www.winterdorf-gummersbach.de/",
     "quelle": "Das Bergische",
     "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
+    "titel": "Weihnachtsbasteln für Kinder",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T14:00:00+01:00",
+    "ort": "Kur- & Touristinfo Reichshof, Reichshofstraße 30, 51580 Reichshof",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Am 02. und 03. Dezember, jeweils von 14:00 bis 16:00 Uhr können Kinder ab vier Jahren und ihre Familien in der Kur- & Touristinfo in Reichshof-Eckenhagen festliche Lichtgläser basteln. Beim nachhaltigen Bastelprojekt wer"
   },
   {
     "titel": "Kunstausstellung Haus der Kunst",

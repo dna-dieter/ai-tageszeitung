@@ -13,6 +13,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "72ff71ae6d14",
+    "title": "Ein Ort für Gemeinschaft: Der Refrather Treff",
+    "summary": "Ein Gespräch bei einer Tasse Kaffee, eine gemeinsame Aktivität oder einfach ein offenes Ohr: Oft sind es die kleinen Begegnungen, die den Alltag bereichern. Der DRK Refrather Treff bietet genau dafür Platz.",
+    "link": "https://in-gl.de/2026/12/02/ein-ort-fuer-gemeinschaft-der-refrather-treff/",
+    "published": "Wed, 02 Dec 2026 17:17:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T22:15:49.549931",
+    "feed_kommunen": []
+  },
+  {
     "id": "eca1ea527078",
     "title": "Haltestelle „Markt“ soll ab kommender Woche wieder angefahren werden",
     "summary": "Die Haltestelle „Markt“ in der Bergisch Gladbacher Stadtmitte wird derzeit von den Linienbussen der Verkehrsunternehmen wupsi und Regionalverkehr Köln nicht angefahren. Ausschlaggebend dafür ist nicht die Baustelle im Bereich des Hauses Paffrather Straße 29 mit der dort eingerichteten Baustellenampel, sondern das wiederholte verbotswidrige Abstellen von Fahrzeugen, teilwiese in zweiter Reihe, im n",
@@ -4034,9 +4047,9 @@
     "published": "Thu, 22 Oct 2026 13:51:00 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
+      "bergisch-gladbach",
       "kuerten",
       "odenthal",
-      "bergisch-gladbach",
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-10-22T23:27:49.435505",
