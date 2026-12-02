@@ -13,6 +13,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "891bad279096",
+    "title": "A4: Diesel tritt unkontrolliert aus beschädigtem Lkw-Tank aus",
+    "summary": "Reichshof – Die Feuerwehr war am Morgen auf der Autobahn im Einsatz - Dort trat eine unbekannte Menge Kraftstoff aus dem Tank eines Lastwagens aus - Feuerwehr setzt Ölsperre an Kanalauslauf (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/a---diesel-tritt-unkontrolliert-aus-besch--digten-lkw-tank-aus-a-141279",
+    "published": "Wed, 02 Dec 2026 12:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-02T15:17:46.536329",
+    "feed_kommunen": []
+  },
+  {
     "id": "fdbd8103470f",
     "title": "Reichshof: Verkehrsunfall an der A4-Auffahrt",
     "summary": "Verkehrsunfall an der A4-Auffahrt in Reichshof-Buchen: Feuerwehr und Rettungsdienst im Einsatz. Meldung um 11:06 Uhr.",
@@ -23,19 +36,6 @@
       "reichshof"
     ],
     "fetched": "2026-12-02T12:17:47.699914",
-    "feed_kommunen": []
-  },
-  {
-    "id": "1a4411c629a9",
-    "title": "A4: Diesel tritt unkontrolliert aus beschädigten Lkw-Tank aus",
-    "summary": "Reichshof – Die Feuerwehr ist seit dem Morgen auf der Autobahn im Einsatz - Dort ist eine unbekannte Menge Kraftstoff aus dem Tank eines Lastwagens ausgelaufen.",
-    "link": "http://www.oberberg-aktuell.de/blaulicht/a---diesel-tritt-unkontrolliert-aus-besch--digten-lkw-tank-aus-a-141279",
-    "published": "Wed, 02 Dec 2026 09:35:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "reichshof"
-    ],
-    "fetched": "2026-12-02T10:17:21.420737",
     "feed_kommunen": []
   },
   {

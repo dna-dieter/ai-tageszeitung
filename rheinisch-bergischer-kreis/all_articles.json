@@ -1,5 +1,85 @@
 [
   {
+    "id": "5e70e61efc70",
+    "title": "Bensberger Krippenweg: Rätseln für das Naturfreundehaus",
+    "summary": "Der Bensberger Krippenweg lädt an 19 Krippen zur Buchstabensuche ein, und Händler helfen mit einer Spende dem Naturfreundehaus.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bensberger-krippenweg-raetselspass-fuer-das-naturfreundehaus-1430715",
+    "published": "Wed, 02 Dec 2026 14:54:07 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T15:16:17.411248",
+    "feed_kommunen": []
+  },
+  {
+    "id": "79a28eb134e3",
+    "title": "Altenberger Adventsmarkt: 60 Stände und der Nikolaus im Dom",
+    "summary": "Rund 60 Aussteller kommen zum Altenberger Adventsmarkt, im Dom singt der Männerchor „Laut aber schief“ beim Domsingen mit dem Publikum.",
+    "link": "https://www.ksta.de/region/rhein-berg/altenberger-adventsmarkt-mit-60-staenden-und-nikolausbesuch-1430707",
+    "published": "Wed, 02 Dec 2026 14:49:54 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-02T15:16:17.411398",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c1f685e866e5",
+    "title": "Märchenwald Altenberg: Weihnachtsmarkt startet im beleuchteten Märchenwald",
+    "summary": "Ab Samstag öffnet in Altenberg der Weihnachtsmarkt, und der beleuchtete Märchenwald lädt noch bis zum 6. Januar zum Spaziergang ein.",
+    "link": "https://www.ksta.de/region/rhein-berg/weihnachtsmarkt-im-maerchenwald-altenberg-startet-am-samstag-1430700",
+    "published": "Wed, 02 Dec 2026 14:45:58 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-02T15:16:17.411522",
+    "feed_kommunen": []
+  },
+  {
+    "id": "53867860ca19",
+    "title": "Bergisch Gladbach: Weniger Kita-Kinder, aber höhere Quote",
+    "summary": "Die Zahl der betreuten Kinder unter sechs Jahren sinkt in Bergisch Gladbach um 59, doch weil es insgesamt weniger Kinder gibt, steigt die Quote.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-betreuungsquote-bei-kita-kindern-steigt-1430694",
+    "published": "Wed, 02 Dec 2026 14:42:57 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-02T15:16:17.411623",
+    "feed_kommunen": []
+  },
+  {
+    "id": "69966d7589f4",
+    "title": "Gesamtschule in Kürten: Streit um Sanierung oder Neubau",
+    "summary": "Eine Initiative will die Kürtener Gesamtschule sanieren statt neu bauen lassen. Bürgermeister Bredow rät davon ab, das Begehren zu unterschreiben.",
+    "link": "https://www.ksta.de/region/rhein-berg/kuerten/gesamtschule-kuerten-streit-um-sanierung-oder-neubau-1430689",
+    "published": "Wed, 02 Dec 2026 14:39:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-02T15:16:17.411745",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0b2f936251a2",
+    "title": "Prozess in Köln: Mann aus Burscheid räumt Vorwürfe zu Kinderpornografie ein",
+    "summary": "Auf seinem Computer fanden Ermittler zehntausende Bilder und tausende Videos mit kinderpornografischem Material. Nun steht ein Mann aus Burscheid in Köln vor Gericht. Was er zu seiner Verteidigung vorbringt.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/prozess-in-koeln-mann-aus-burscheid-raeumt-vorwuerfe-zu-kinderpornografie-ein-IURHF4JSEZEM7J7MAUKZOYN7TM.html",
+    "published": "Wed, 02 Dec 2026 14:33:47 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-02T15:16:14.234468",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
     "id": "5a6e65cfdfa9",
     "title": "Information der Stadt Leichlingen: Kosten für Straßensanierung nahezu verdoppelt",
     "summary": "Der Unterbau von zwei Straßen in Leichlingen hat sich bei der Deckensanierung als nicht tragfähig erwiesen, informiert die Stadt. Das verteuert die Arbeiten erheblich.",
