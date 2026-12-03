@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T15:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T17:00:00+01:00",
@@ -68,6 +58,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am 4. Dezember 2026 wird es närrisch im Golfclub Kürten! Das Dreigestirn aus Bechen rund um Prinz Marcel lädt zum jecken Golfturnier mit anschließender Karnevalsparty im Clubhaus ein. Und der Prinz hat einen besonderen W"
+  },
+  {
+    "titel": "Refrather Weihnachtsdorf",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T15:00:00+01:00",
+    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.refrather-weihnachtsdorf.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
   },
   {
     "titel": "Altenberger Adventsmarkt 2026",
