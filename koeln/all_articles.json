@@ -1,5 +1,18 @@
 [
   {
+    "id": "027e39f0488e",
+    "title": "NRW und Köln betroffen: BKA warnt vor Ausbreitung türkischer Mafia-Gruppen",
+    "summary": "Das Bundeskriminalamt warnt vor einer zunehmenden Gewaltbereitschaft türkischer Mafia-Gruppen, die auch Behörden unterwandern könnten.",
+    "link": "https://www.ksta.de/koeln/bka-warnt-vor-ausbreitung-tuerkischer-mafia-gruppen-in-nrw-1431294",
+    "published": "Thu, 03 Dec 2026 10:09:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T10:20:07.971768",
+    "feed_kommunen": []
+  },
+  {
     "id": "0a4a98cc1f31",
     "title": "Besuch bei Kölner Hersteller Pfeifer und Langen: Burmester sieht fairen Wettbewerb durch Zuckersteuer eingeschränkt",
     "summary": "Kölner Oberbürgermeister und Euskirchener Landrat fordern faire Wettbewerbsbedingungen bei der geplanten Zuckersteuer für die heimische Branche.",
@@ -49,6 +62,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-03T06:19:31.638753",
+    "feed_kommunen": []
+  },
+  {
+    "id": "81635b4f8527",
+    "title": "Museum für Angewandte Kunst Köln: Generalsanierung des MAKK „in absehbarer Zeit nicht realistisch“",
+    "summary": "Die Stadt Köln plant eine Sanierung des MAKK mit geringen Mitteln, um den Museumsbetrieb bis zu einer umfassenden Generalsanierung zu sichern.",
+    "link": "https://www.ksta.de/koeln/museum-fuer-angewandte-kunst-koelngeneralsanierung-des-makk-in-absehbarer-zeit-nicht-realistisch-1430739",
+    "published": "Thu, 03 Dec 2026 06:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T10:20:07.971872",
     "feed_kommunen": []
   },
   {
