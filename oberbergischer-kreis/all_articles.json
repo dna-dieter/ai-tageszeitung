@@ -1,5 +1,75 @@
 [
   {
+    "id": "30c0ef05145a",
+    "title": "Betätigt sich Frielingsdorf auch gegen Weiler-Volkhoven als Favoritenschreck?",
+    "summary": "Oberberg - Nach dem Coup gegen Spitzenreiter DJK Südwest Köln empfängt der SVF den Tabellendritten, das Spiel findet in Berghausen statt - Wipperfürth reist zu heimstarken Leverkusen - Treffen der Reserveteams in Hohkeppel - Lindlar will im nächsten Kellerduell nachlegen.",
+    "link": "http://www.oberberg-aktuell.de/fussball/frielingsdorf-auch-gegen-weiler-volkhoven-als-favoritenschreck--a-141294",
+    "published": "Thu, 03 Dec 2026 13:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth",
+      "lindlar"
+    ],
+    "fetched": "2026-12-03T13:17:22.293978",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9c7db230e875",
+    "title": "„WuffConnect“: Mit „Hunde-Tinder“ Tier und Mensch zusammenbringen",
+    "summary": "Gummersbach – Andreas Rudolph hat eine App zum Gassigehen entwickelt und möchte Mitbewerber vor allem aufgrund des Funktionsumfangs und der Regionalität ausstechen.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/mit----hunde-tinder----tier-und-mensch-zusammenbringen-a-141337",
+    "published": "Thu, 03 Dec 2026 12:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-03T13:17:22.294088",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8fc8672f653a",
+    "title": "Weihnachtswunschbaumaktion in Engelskirchen",
+    "summary": "Auch in diesem Jahr startet die Weihnachtswunschbaumaktion in Engelskirchen in Koopera-tion mit der AOK, der Caritas, der Kreissparkasse Köln, oberberg-aktuell und mit der Unter-stützung der Engelskirchener SPD-Ratsfraktion.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/weihnachtswunschbaumaktion-in-engelskirchen-900002542-23501.html?rubrik=900000002",
+    "published": "Thu, 03 Dec 2026 12:29:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T13:17:24.338459",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
+    "id": "4e4a7df14895",
+    "title": "Blutspende im Oberbergischen Kreis braucht mehr ehrenamtliche Einsatzkräfte",
+    "summary": "Oberberg - Rotes Kreuz sucht Menschen, die sich für die gute Sache engagieren.",
+    "link": "http://www.oberberg-aktuell.de/lokales/blutspende-im-oberbergischen-kreis-braucht-mehr-ehrenamtliche-einsatzkr--fte-a-141231",
+    "published": "Thu, 03 Dec 2026 12:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T13:17:22.294159",
+    "feed_kommunen": []
+  },
+  {
+    "id": "aa48ec52086d",
+    "title": "Geänderte Öffnungszeiten am 09.12.2026",
+    "summary": "Das Rathaus Engelskirchen schließt am Mittwoch, den 09.12.2026, aufgrund einer Personalversammlung bereits um 09:45 Uhr.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/geaenderte-oeffnungszeiten-am-09-12-2026-900002539-23501.html?rubrik=900000002",
+    "published": "Thu, 03 Dec 2026 12:17:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T13:17:24.338536",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
     "id": "2a787bb95a13",
     "title": "Wem gelingt im Derby der Befreiungsschlag?",
     "summary": "Oberberg - In der Regionalliga will Gelpe/Strombach gegen am Hallo Essen den Anschluss an die Spitzengruppe halten - In Derschlag treffen am Freitagabend mit den Löwen Oberberg und Nümbrecht zwei Krisenclubs aufeinander.",
@@ -11,6 +81,21 @@
     ],
     "fetched": "2026-12-03T12:17:55.073951",
     "feed_kommunen": []
+  },
+  {
+    "id": "41a268306efe",
+    "title": "Christkindmarkt 2026",
+    "summary": "Vom 11. Dezember bis 13. Dezember 2026 findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt",
+    "link": "https://www.engelskirchen.de/portal/meldungen/christkindmarkt-2026-900002537-23501.html?rubrik=900000008",
+    "published": "Thu, 03 Dec 2026 12:00:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T13:17:24.338629",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
   },
   {
     "id": "1e8665399156",
@@ -72,6 +157,21 @@
     "feed_kommunen": []
   },
   {
+    "id": "d4d8e1c58776",
+    "title": "„Bündnis Oberbergische Bahn“ tagt zur Stärkung der RB25",
+    "summary": "Das Bündnis Oberbergische Bahn hat sich im Engelskirchener Rathaus zu einem wichtigen Arbeitstreffen zusammengefunden, um die Zukunft der RB 25 gemeinsam zu gestalten. Während kurzfristig die Zuverlässigkeit und Pünktlichkeit der Strecke im Fokus stehen, verfolgt das Bündnis langfristig ambitionierte Ziele wie den Ausbau bis zum Zielnetz 2040 und die Perspektive einer S-Bahn-Verbindung nach Köln. ",
+    "link": "https://www.engelskirchen.de/portal/meldungen/-buendnis-oberbergische-bahn-tagt-zur-staerkung-der-rb25-900002534-23501.html?rubrik=900000007",
+    "published": "Thu, 03 Dec 2026 11:01:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T13:17:24.339038",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
     "id": "b55191381c3c",
     "title": "POL-GM: Unbekannte dringen in zwei Einfamilienhäuser ein",
     "summary": "Marienheide (ots) - In der Scharder Straße verschafften sich Einbrecher im Zeitraum zwischen Freitag (27. November) und Mittwoch (2. Dezember) gewaltsam Zutritt zu einem Einfamilienhaus. Sie schoben zunächst einen Rollladen hoch und hebelten ...",
@@ -118,7 +218,8 @@
     "published": "Thu, 03 Dec 2026 10:00:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "wiehl"
+      "wiehl",
+      "nuembrecht"
     ],
     "fetched": "2026-12-03T10:18:20.926948",
     "feed_kommunen": []
