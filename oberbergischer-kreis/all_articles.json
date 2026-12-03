@@ -1,5 +1,63 @@
 [
   {
+    "id": "2a787bb95a13",
+    "title": "Wem gelingt im Derby der Befreiungsschlag?",
+    "summary": "Oberberg - In der Regionalliga will Gelpe/Strombach gegen am Hallo Essen den Anschluss an die Spitzengruppe halten - In Derschlag treffen am Freitagabend mit den Löwen Oberberg und Nümbrecht zwei Krisenclubs aufeinander.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbrlol---------a-141287",
+    "published": "Thu, 03 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-03T12:17:55.073951",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1e8665399156",
+    "title": "Klimabeirat Engelskirchen lädt zur Exkursion auf :metabolon ein",
+    "summary": "Zum Jahresabschluss lädt der Klimabeirat der Gemeinde Engelskirchen alle Interessierten am Mittwoch, den 16. Dezember 2026, um 18 Uhr zu einer Exkursion auf :metabolon ein.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/klimabeirat-engelskirchen-laedt-zur-exkursion-auf-metabolon-ein-900002536-23501.html?rubrik=900000010",
+    "published": "Thu, 03 Dec 2026 11:49:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T12:17:57.051117",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
+    "id": "0682a1a203ae",
+    "title": "Stellenangebot des TeBEL",
+    "summary": "Gärtner/-in (w/m/d) sowie Mitarbeiter/-in im Straßen- und Wegebau (w/m/d) gesucht!",
+    "link": "https://www.engelskirchen.de/portal/meldungen/stellenangebot-des-tebel-900002535-23501.html?rubrik=900000011",
+    "published": "Thu, 03 Dec 2026 11:29:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T12:17:57.051190",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
+    "id": "685db4de1750",
+    "title": "Kindergarten schmückt Weihnachtsbaum in der Innenstadt",
+    "summary": "Stadtverwaltung sorgt für vorweihnachtliche Atmosphäre im Stadtgebiet",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/kindergarten-schmueckt-weihnachtsbaum-in-der-innenstadt-900000755-37660.html?rubrik=900000004",
+    "published": "Thu, 03 Dec 2026 11:16:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T12:18:02.675907",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "cd11ca528c63",
     "title": "Mehrere Einbrüche in Marienheide und Hückeswagen",
     "summary": "Oberberg – Während Unbekannte in Marienheide in zwei Einfamilienhäuser eindrangen, kam es in Hückeswagen in den vergangenen Tagen zu einer kleinen Einbruchserie.",
@@ -11,6 +69,32 @@
       "hueckeswagen"
     ],
     "fetched": "2026-12-03T11:17:23.720893",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b55191381c3c",
+    "title": "POL-GM: Unbekannte dringen in zwei Einfamilienhäuser ein",
+    "summary": "Marienheide (ots) - In der Scharder Straße verschafften sich Einbrecher im Zeitraum zwischen Freitag (27. November) und Mittwoch (2. Dezember) gewaltsam Zutritt zu einem Einfamilienhaus. Sie schoben zunächst einen Rollladen hoch und hebelten ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6402959",
+    "published": "Thu, 03 Dec 2026 10:55:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-03T12:17:52.918823",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a829f9c40102",
+    "title": "POL-GM: Einbrüche in Hückeswagen",
+    "summary": "Hückeswagen (ots) - Zwischen Dienstag (1. Dezember) und Mittwoch (2. Dezember) kam es in Hückeswagen zu mehreren Einbrüchen. In der Kölner Straße wurde zwischen Dienstagnachmittag und Mittwochmorgen ein Fenster einer Schule beschädigt und ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6402958",
+    "published": "Thu, 03 Dec 2026 10:55:00 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T12:17:52.918989",
     "feed_kommunen": []
   },
   {

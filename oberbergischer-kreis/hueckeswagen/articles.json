@@ -1,5 +1,20 @@
 [
   {
+    "id": "685db4de1750",
+    "title": "Kindergarten schmückt Weihnachtsbaum in der Innenstadt",
+    "summary": "Stadtverwaltung sorgt für vorweihnachtliche Atmosphäre im Stadtgebiet",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/kindergarten-schmueckt-weihnachtsbaum-in-der-innenstadt-900000755-37660.html?rubrik=900000004",
+    "published": "Thu, 03 Dec 2026 11:16:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T12:18:02.675907",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "cd11ca528c63",
     "title": "Mehrere Einbrüche in Marienheide und Hückeswagen",
     "summary": "Oberberg – Während Unbekannte in Marienheide in zwei Einfamilienhäuser eindrangen, kam es in Hückeswagen in den vergangenen Tagen zu einer kleinen Einbruchserie.",
@@ -11,6 +26,19 @@
       "hueckeswagen"
     ],
     "fetched": "2026-12-03T11:17:23.720893",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a829f9c40102",
+    "title": "POL-GM: Einbrüche in Hückeswagen",
+    "summary": "Hückeswagen (ots) - Zwischen Dienstag (1. Dezember) und Mittwoch (2. Dezember) kam es in Hückeswagen zu mehreren Einbrüchen. In der Kölner Straße wurde zwischen Dienstagnachmittag und Mittwochmorgen ein Fenster einer Schule beschädigt und ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6402958",
+    "published": "Thu, 03 Dec 2026 10:55:00 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T12:17:52.918989",
     "feed_kommunen": []
   },
   {

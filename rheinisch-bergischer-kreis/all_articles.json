@@ -1,5 +1,77 @@
 [
   {
+    "id": "333e8f236245",
+    "title": "POL-RBK: Wermelskirchen - Zwei Einbrüche im Stadtgebiet",
+    "summary": "Wermelskirchen (ots) - Am Mittwoch (02.12) beschäftigten zwei Einbruchsdelikte die Polizei in Burscheid. In einem Fall drangen bislang unbekannte Tatverdächtige in eine Wohnung ein. Ob etwas entwendet wurde, konnte derzeit noch nicht genau gesagt ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6403069",
+    "published": "Thu, 03 Dec 2026 11:41:04 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "burscheid",
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-03T12:16:23.570631",
+    "feed_kommunen": []
+  },
+  {
+    "id": "13ab31b35c9b",
+    "title": "Landesweiter Test: Am Samstag gehen die Sirenen los",
+    "summary": "Mit dem Probelauf wird nicht nur die Technik der sogenannten Warnmittel getestet. Auch die Bevölkerung soll wissen, was die Töne zu bedeuten haben.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-probealarm-mit-sirenen-und-warn-apps_aid-158982861",
+    "published": "Thu, 03 Dec 2026 11:37:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-03T12:16:26.718828",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "cfac2eb3eb87",
+    "title": "Einsatz in Leichlingen: Feuerwehr löscht Containerbrand an der Montanusstraße",
+    "summary": "Alle vier Leichlinger Löschzüge waren am Donnerstagmorgen an der Montanusstraße im Einsatz, weil dort ein Containerbrand auf Autos überzugreifen drohte.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-feuerwehr-loescht-containerbrand-an-montanusstrasse_aid-159418777",
+    "published": "Thu, 03 Dec 2026 11:25:11 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-03T12:16:26.718986",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "7aec04f0a3d3",
+    "title": "Gisela Biesenbach erhält die Ehrennadel der Stadt Bergisch Gladbach",
+    "summary": "Seit 2012 engagiert sich Gisela Biesenbach ehrenamtlich in der Begegnungsstätte „Mittendrin“. Mit großem Organisationstalent und viel persönlichem Einsatz gestaltet sie dort in Kooperation mit dem Seniorenbeirat ein vielfältiges Freizeit- und Begegnungsangebot für Seniorinnen und Senioren. Dazu gehören unter anderem Spielkreise, Montagswanderungen, Kegelangebote, Doppelkopfturniere und Boule-Treff",
+    "link": "http://www.bergischgladbach.de/Newsdetails.aspx?NewsId=52910",
+    "published": "2026-12-03 11:19:03",
+    "source": "Stadt Bergisch Gladbach (offiziell)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-03T12:16:25.230888",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "2595d9c9871c",
+    "title": "POL-RBK: Rösrath - Einbruch in Einfamilienhaus",
+    "summary": "Rösrath (ots) - Gestern Nachmittag (02.12.) wurde die Polizei zu einem Einbruch in ein Einfamilienhaus in der Straße Auf der Hürne gerufen. Nach Angaben der dortigen Bewohner brachen bislang unbekannte Täter zwischen Dienstag (01.12.), 16:00 ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6402955",
+    "published": "Thu, 03 Dec 2026 10:54:03 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-03T12:16:23.570788",
+    "feed_kommunen": []
+  },
+  {
     "id": "542859781ba1",
     "title": "Stadt sucht 300 freiwillige Helfer für die Landtagswahl",
     "summary": "Von der Stimmabgabe bis zur Auszählung unterstützen Wahlhelfer am Wahltag. Wermelskirchen braucht dafür 24 Teams in den Wahllokalen und acht Briefwahlvorstände.",
