@@ -241,7 +241,8 @@
     "published": "Mon, 23 Nov 2026 15:04:23 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "kuerten"
+      "kuerten",
+      "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-01T16:15:40.212811",
     "feed_kommunen": []
