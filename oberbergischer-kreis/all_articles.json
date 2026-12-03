@@ -1,5 +1,70 @@
 [
   {
+    "id": "1bc87a932671",
+    "title": "Barrierefreies Wohnen: Oberberg braucht mehr Wohnungen ohne Hürden",
+    "summary": "Im Oberbergischen Kreis wächst der Bedarf an barrierefreiem Wohnen, doch steigende Bau- und Betriebskosten gelten als größtes Risiko für den Markt.",
+    "link": "https://www.ksta.de/region/oberberg/oberbergischer-kreis-bedarf-an-barrierefreiem-wohnen-waechst-1431800",
+    "published": "Thu, 03 Dec 2026 17:04:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T18:17:48.230805",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b4ef8008fa24",
+    "title": "Gummersbach: Externe Berater sollen Personalkosten prüfen",
+    "summary": "CDU und SPD wollen in Gummersbach prüfen lassen, ob externe Berater bei Personalplanung und Haushaltssicherung helfen – bei 35 Millionen Euro Defizit.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-cdu-und-spd-wollen-externe-berater-fuer-personal-pruefen-1431796",
+    "published": "Thu, 03 Dec 2026 17:02:23 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-03T18:17:48.230971",
+    "feed_kommunen": []
+  },
+  {
+    "id": "789c892330a2",
+    "title": "Präsent fürs Haustier: Nicht nur Geschenke für den eigenen Vierbeiner",
+    "summary": "Immer öfter liegt auch für das Haustier ein Präsent unter dem Weihnachtsbaum – das Tier selbst sollte dort aber nicht landen.",
+    "link": "https://www.ksta.de/region/oberberg/umfrage-zeigt-viele-halter-beschenken-ihre-haustiere-zu-weihnachten-1431789",
+    "published": "Thu, 03 Dec 2026 17:00:15 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T18:17:48.231128",
+    "feed_kommunen": []
+  },
+  {
+    "id": "53cf531274b7",
+    "title": "Gelände in Wildbergerhütte: Bundeswehr will Gelände behalten, Forensik fraglich",
+    "summary": "Das Gelände in Wildbergerhütte wird Teil der „Strategischen Liegenschaftsreserve“ – eine Forensik dort ist damit weniger wahrscheinlich.",
+    "link": "https://www.ksta.de/region/oberberg/bundeswehr-will-gelaende-in-wildbergerhuette-behalten-1431782",
+    "published": "Thu, 03 Dec 2026 16:55:47 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-03T18:17:48.231307",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b6e97382e02f",
+    "title": "Oberbergischer Kreis: Notfallsanitäter geben selbst Schmerzmittel",
+    "summary": "Während im Land um die Befugnisse gestritten wird, gelten sie im Oberbergischen Kreis für Notfallsanitäter klar und einheitlich geregelt.",
+    "link": "https://www.ksta.de/region/oberberg/oberbergischer-kreis-notfallsanitaeter-duerfen-schmerzmittel-geben-1431776",
+    "published": "Thu, 03 Dec 2026 16:53:26 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T18:17:48.231454",
+    "feed_kommunen": []
+  },
+  {
     "id": "0419c8a4e5dd",
     "title": "AOK-Kindergesundheitsatlas mit klaren Trends: Zu wenig Bewegung, zu viel Medienkonsum",
     "summary": "Oberberg – Zum zweiten Mal hat die Krankenkasse 5.000 Eltern in Rheinland und in Hamburg befragt – Die Ergebnisse haben auch Einfluss auf die AOK-Programme im Oberbergischen.",
