@@ -1,5 +1,19 @@
 [
   {
+    "id": "f47072e62124",
+    "title": "[Anzeige] Drei Standorte schließen",
+    "summary": "Die Agentur für Arbeit Bergisch Gladbach wird ihre Standorte in Waldbröl, Wermelskirchen und Wipperfürth zum 14. Dezember 2026 schließen. Diese Entscheidung ist Teil einer umfassenden Überprüfung der regionalen Standorte und Strukturen, mit dem Ziel, Arbeitsabläufe zu optimieren und Dienstleistungen noch besser auf die Bedürfnisse der Kunden auszurichten. Keine Änderungen für Kundinnen und Kunden ",
+    "link": "https://www.rheinische-anzeigenblaetter.de/rhein-berg/c-nachrichten/drei-standorte-schliessen_a383998",
+    "published": "Thu, 03 Dec 2026 15:28:30 +0100",
+    "source": "Rheinische Anzeigenblätter Rhein-Berg",
+    "kommunen": [
+      "wermelskirchen",
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-03T16:16:21.892789",
+    "feed_kommunen": []
+  },
+  {
     "id": "7b0fe4dc1cbb",
     "title": "[Anzeige] Hausverkauf zum Jahresende",
     "summary": "Das Jahresende gilt bei vielen als schwieriger Zeitpunkt für einen Immobilienverkauf. Marcel Mancinelli, Immobilienmakler in Bergisch Gladbach, erklärt, warum sich die Planung jetzt lohnt und welches Angebot er bis Ende Januar 2027 macht. Herr Mancinelli, was hat Sie zu diesem Beruf gebracht? Meine Wurzeln liegen in einer Familie, in der ein Versprechen mehr galt als jeder Vertrag. Dort fragte nie",
@@ -41,6 +55,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "fd57dc820ee1",
+    "title": "Das Organisationstalent: Gisela Biesenbach erhält Ehrennadel in Gold",
+    "summary": "Seniorenbegegnungsstätten wie das „Mittendrin“ der Caritas würde es ohne sehr engagierte Ehrenamtler:innen nicht geben. Wie Gisela Biesenbach, die seit 14 Jahren ein vielfältiges Freizeit- und Begegnungsangebot organisiert. Dafür wurde sie jetzt von der Stadt Bergisch Gladbach mit der Ehrennadel in Gold ausgezeichnet.",
+    "link": "https://in-gl.de/2026/12/03/das-organisationstalent-gisela-biesenbach-erhaelt-ehrennadel-in-gold/",
+    "published": "Thu, 03 Dec 2026 07:12:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-03T16:15:39.623368",
+    "feed_kommunen": []
   },
   {
     "id": "78da11f7f814",
