@@ -1,5 +1,32 @@
 [
   {
+    "id": "cd11ca528c63",
+    "title": "Mehrere Einbrüche in Marienheide und Hückeswagen",
+    "summary": "Oberberg – Während Unbekannte in Marienheide in zwei Einfamilienhäuser eindrangen, kam es in Hückeswagen in den vergangenen Tagen zu einer kleinen Einbruchserie.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/mehrere-einbr--che-in-marienheide-und-h--ckeswagen-a-141336",
+    "published": "Thu, 03 Dec 2026 11:03:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide",
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T11:17:23.720893",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c0d082291887",
+    "title": "Niederlage beim ungeschlagenen Tabellenführer",
+    "summary": "Marienheide – Ersatzgeschwächte HSG-Handballerinnen laufen im Spitzenspiel der Regionalliga dauerhaft einem Rückstand hinterher, zeigen nach der Pause aber auch Moral.",
+    "link": "http://www.oberberg-aktuell.de/handball/niederlage-beim-ungeschlagenen-tabellenf--hrer-a-141335",
+    "published": "Thu, 03 Dec 2026 10:44:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-03T11:17:23.720988",
+    "feed_kommunen": []
+  },
+  {
     "id": "8877bd51e33b",
     "title": "Einbrecher durchsuchen drei Häuser in Marienheide",
     "summary": "In drei Einfamilienhäuser in Marienheide sind am Dienstag, 1. Dezember, Unbekannte eingebrochen. In einem Fall wurden Bargeld und Schmuck gestohlen. Ob auch aus den beiden anderen Häusern etwas fehlt, war nach Angaben der Polizei noch offen. In der Hüttenbergstraße verschafften sich Unbekannte zwischen 18.30 und 21.15 Uhr Zugang zu einem Haus. Augenscheinlich hebelten sie die Terrassentür auf und ",
@@ -10,19 +37,6 @@
       "marienheide"
     ],
     "fetched": "2026-12-02T15:17:47.721585",
-    "feed_kommunen": []
-  },
-  {
-    "id": "c954e55bbe7d",
-    "title": "Drei Einbrüche in Marienheide an einem Tag",
-    "summary": "Marienheide - Unter anderem wurden Bargeld und Schmuck erbeutet - Polizei sucht nach Zeugen.",
-    "link": "http://www.oberberg-aktuell.de/blaulicht/drei-einbr--che-in-marienheide-an-einem-tag-a-141281",
-    "published": "Wed, 02 Dec 2026 10:10:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "marienheide"
-    ],
-    "fetched": "2026-12-02T10:17:21.420546",
     "feed_kommunen": []
   },
   {
