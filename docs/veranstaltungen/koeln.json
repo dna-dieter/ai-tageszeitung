@@ -1,192 +1,5 @@
 [
   {
-    "titel": "Stricken und Klönen",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Bocklemünd/Mengenich, Bocklemünd/Mengenich",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41707/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "10 bis 12 Uhr · Gemütlicher Stricktreff in der Stadtteilbibliothek Bocklemünd."
-  },
-  {
-    "titel": "Bücherbabys – die literarische Krabbelgruppe",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Nippes, Weidenpesch",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41552/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 12 Uhr · Im Zentrum steht die Sprach- und Sinnesförderung der Kleinsten – in der Stadtteilbibliothek Nippes."
-  },
-  {
-    "titel": "Chor Kanti",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41547/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 12:30 Uhr · Jeden Donnerstag außerhalb der Ferien trifft sich der Chor Kanti – im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Offene Werkstatt für digitale Mündigkeit und Souveränität",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Ehrenfeld, Ehrenfeld",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41089/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 13 Uhr · Hilfe zur Selbsthilfe: Wie schütze ich meine Daten? Welche Alternativen zu großen IT-Konzernen gibt es? Aus der Reihe Digitale Werkstatt in der Stadtteilbibliothek Ehrenfeld."
-  },
-  {
-    "titel": "Einführung für Schulen in die Anwendung Edumaps",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Online-Veranstaltung",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40280/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16:30 Uhr · Für Lehrkräfte und pädagogisches Fachpersonal an Kölner Schulen"
-  },
-  {
-    "titel": "Storytime at the Library",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos. Attendance is free of charge.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41555/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15:30 bis 16 Uhr · Bilderbuchgeschichten auf Englisch für Kinder ab 3 Jahren in der Stadtteilbibliothek Sülz. Picture Books for children aged 3 and older in the district library Sülz."
-  },
-  {
-    "titel": "Hand in Hand",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Porz, Porz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41550/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 18 Uhr · Offener Handarbeitstreff in der Stadtteilbibliothek Porz."
-  },
-  {
-    "titel": "Nadelspiel",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Chorweiler, Chorweiler",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41554/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 18 Uhr · Stricken und Häkeln in der Stadtteilbibliothek Chorweiler."
-  },
-  {
-    "titel": "Grußkarten-Werkstatt",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Chorweiler, Chorweiler",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40852/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 18 Uhr · Kreativ werden mit der Stanz- und Prägemaschine Sizzix BigShot. Ein Makerspace-Workshop in der Stadtteilbibliothek Chorweiler."
-  },
-  {
-    "titel": "Vorlesen mit dem Kamishibai – Erzähltheater",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Ehrenfeld, Ehrenfeld",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41551/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17 Uhr · Wir öffnen die Türen des Kamishibai und lesen eine Geschichte vor – in der Stadtteilbibliothek Ehrenfeld."
-  },
-  {
-    "titel": "Wir zünden eine Kerze an",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41397/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17:30 Uhr · Mit Geschichten, Kreativität und Spiel verkürzen wir die Wartezeit auf Weihnachten – in der Kinderbibliothek im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Handarbeitstreff",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41608/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 18:30 Uhr · Gemeinsam stricken, sticken und häkeln in der Stadtteilbibliothek Sülz."
-  },
-  {
-    "titel": "Köln im Krimi",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Der Termin ist ausgebucht.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41273/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "19 Uhr · Diese Veranstaltung ist ausgebucht: Ein Benefiz-Krimi-Abend der Extraklasse im Zuge des Krimitags des Syndikats. Im Rahmen unseres Kulturprogramms im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "5. Dez 2026",
-    "ort": "Rathaussaal Porz, Porz",
-    "preis": "Der Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
-  },
-  {
-    "titel": "Silber für die Goldwerten",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "11. Dez 2026",
-    "ort": "Kunsthalle Lindenthal, Braunsfeld",
-    "preis": "Die Ausstellung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
     "titel": "Digital Fit",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T00:00:00",
@@ -317,6 +130,50 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41215/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "Vier Termine:, 10:00 bis 10:30 Uhr, 10:30 bis 11:00 Uhr, 11:00 bis 11:30 Uhr, 11:30 bis 12:00 Uhr · Persönliche Beratung zu Onleihe-Problemen. Im Rahmen der Reihe Digitale Werkstatt in der Stadtteilbibliothek Porz."
+  },
+  {
+    "titel": "Bilderausstellung: Iwona Piek – Figurative Malerei",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T00:00:00",
+    "datum_bis": "5. Dez 2026",
+    "ort": "Rathaussaal Porz, Porz",
+    "preis": "Der Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41599/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Freitag: 10 bis 18 Uhr, Samstag: 10 bis 14 Uhr, sonn- und feiertags geschlossen · Bilderausstellung – figurative Malerei von der Künstlerin Iwona Piek"
+  },
+  {
+    "titel": "Silber für die Goldwerten",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T00:00:00",
+    "datum_bis": "11. Dez 2026",
+    "ort": "Kunsthalle Lindenthal, Braunsfeld",
+    "preis": "Die Ausstellung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
   },
   {
     "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",

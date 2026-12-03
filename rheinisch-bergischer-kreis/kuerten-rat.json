@@ -1,16 +1,8 @@
 {
   "quelle": "https://www.kuerten.de/sitzungen/",
   "portal": "https://sessionnet.owl-it.de/kuerten/bi/info.asp",
-  "aktualisiert": "2026-12-03T19:18:52",
+  "aktualisiert": "2026-12-04T00:20:01",
   "kommende": [
-    {
-      "datum": "2026-12-03",
-      "gremium": "Rechnungsprüfungsausschuss",
-      "uhrzeit": "17:30",
-      "ort": "Sitzungsraum des Rathauses in Kürten",
-      "ist_rat": false,
-      "dokumente": []
-    },
     {
       "datum": "2026-12-07",
       "gremium": "Arbeitskreis Haushalt und Gebühren",
