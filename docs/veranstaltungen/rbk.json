@@ -1,15 +1,5 @@
 [
   {
-    "titel": "„Femme fatale“ mit dem Cirque Buffon",
-    "datum": "2. Dez 2026",
-    "datum_raw": "2026-12-02T19:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T11:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "http://www.wiw-marketing.de/",
     "quelle": "Das Bergische",
     "teaser": "Unter dem größten, beleuchteten Naturweihnachtsbaum Deutschlands findet am zweiten und dritten Adventswochenende der „Kulinarische Weihnachtsmarkt“ statt. Rund um den Platz unter dem Baum genießen die Gäste Köstlichkeite"
+  },
+  {
+    "titel": "„Femme fatale“ mit dem Cirque Buffon",
+    "datum": "3. Dez 2026",
+    "datum_raw": "2026-12-03T19:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
     "titel": "Lesung mit Renate Kaiser: „Ich date, also bin ich“",
