@@ -1,5 +1,85 @@
 [
   {
+    "id": "a4755a2c3f1e",
+    "title": "Vorerst keine zusätzliche Querungshilfe an der B 55",
+    "summary": "Bergneustadt – Die von der FWGB geforderte Querungshilfe kommt nicht – Hohe Kosten und der Verlust vieler Parkplätze führt zu Umdenken.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/vorerst-keine-zus--tzliche-querungshilfe-an-der-b----a-141343",
+    "published": "Thu, 03 Dec 2026 15:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-03T15:17:56.183532",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5c90b6cca0c7",
+    "title": "Punktabzug oder nicht? - Hohkeppel erwartet Sportgerichtsurteil",
+    "summary": "Lindlar - Am Donnerstagabend entscheidet sich, in welche Richtung sich die Saison von Eintracht Hohkeppel bewegt - Bei einem Punktabzug droht der Abstiegskampf.",
+    "link": "http://www.oberberg-aktuell.de/fussball/dfgdfgfg-a-141323",
+    "published": "Thu, 03 Dec 2026 15:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-03T15:17:56.183661",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2a27871e0946",
+    "title": "Engelskirchen: Weihnachtsdeko in Bickenbach – Sternschnuppe auf dem Dach (Foto des Tages)",
+    "summary": "Leserin Andrea Menn zeigt die Weihnachtsdeko ihrer Familie in Engelskirchen-Bickenbach, die meisten Teile hat nach ihren Angaben ihr Mann selbst gebaut. Dazu Tipps des VDE für Lichterketten im Freien.",
+    "link": "https://www.news-on-tour.de/347658/engelskirchen-weihnachtsdeko-bickenbach/",
+    "published": "Thu, 03 Dec 2026 13:56:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-03T15:17:49.611426",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1622664aa67b",
+    "title": "Bergstraße wird über den Winter geöffnet",
+    "summary": "Bergneustadt – Die Kanalbauarbeiten an der K 23 werden bis ins Frühjahr unterbrochen – Auch am Jägerhof gibt es Bewegung.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/bergstra--e-wird---ber-den-winter-ge--ffnet-a-141345",
+    "published": "Thu, 03 Dec 2026 14:56:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-03T15:17:56.183758",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a31787ac51c0",
+    "title": "(Update 2) Bergneustadt: Extra-Markt-Abriss läuft – Rettungswache für rund 9 Millionen Euro soll 2029 in Betrieb gehen",
+    "summary": "Update: Die neue Rettungswache auf dem Gelände des ehemaligen Extra-Markts in Bergneustadt soll rund 9 Millionen Euro kosten und bis Mai 2029 in Betrieb gehen. Der Abriss des Markts an der Othestraße hat begonnen.",
+    "link": "https://www.news-on-tour.de/347262/bergneustadt-extra-markt-abriss/",
+    "published": "Thu, 03 Dec 2026 13:31:25 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-03T15:17:49.611613",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f026ce32cd41",
+    "title": "Polizei meldet mehrereEinbrüche in Hückeswagen",
+    "summary": "Kölner Straße, Fürstenbergstraße, Gerhard-Hauptmann Straße und Industriestraße – das waren die Tatorte, an denen der Polizei Einbrüche und ein Einbruchsversuch gemeldet wurden. Was genau passiert ist.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/polizei-meldet-mehrereeinbrueche-in-hueckeswagen-6Q2ZVFL7KGQ3BPT7DBUMPM6RLI.html",
+    "published": "Thu, 03 Dec 2026 14:30:13 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-03T15:17:50.528641",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "3d79d52705c2",
     "title": "Haupt- und Finanzausschuss am 08.12.2026 im Ratssaal des Alten Seminars",
     "summary": "Der öffentliche Teil der Sitzung beginnt um 17.20 Uhr.",
@@ -1775,19 +1855,6 @@
       "gummersbach"
     ],
     "fetched": "2026-11-30T16:17:11.701684",
-    "feed_kommunen": []
-  },
-  {
-    "id": "b10e6fc2151b",
-    "title": "Bergneustadt: Abriss am ehemaligen Extra-Markt läuft – Platz für Rettungswache und Wohnungen",
-    "summary": "Der ehemalige Extra-Markt an der Othestraße in Bergneustadt wird abgerissen, den Parkplatz hat die Stadt am 18. November bis auf Weiteres gesperrt. Geplant sind eine Rettungswache des Kreises und Wohnungen.",
-    "link": "https://www.news-on-tour.de/347262/bergneustadt-extra-markt-abriss/",
-    "published": "Mon, 30 Nov 2026 14:09:25 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "bergneustadt"
-    ],
-    "fetched": "2026-11-30T15:18:56.976380",
     "feed_kommunen": []
   },
   {
