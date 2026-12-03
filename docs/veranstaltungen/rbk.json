@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T11:00:00+01:00",
-    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
-  },
-  {
     "titel": "Refrather Weihnachtsdorf",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T15:00:00+01:00",
@@ -58,6 +48,16 @@
     "link": "https://korkundkante.de/products/lesung-bei-kork-kante-mit-renate-kaiser",
     "quelle": "Das Bergische",
     "teaser": "Nach 23 Jahren Ehe stürzt sich Renate Kaiser mit 50 ins Online-Dating – und erlebt mehr als 400 Dates. Die Leverkusener Autorin erzählt humorvoll und mit viel Selbstironie von skurrilen Begegnungen und überraschenden Wen"
+  },
+  {
+    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T11:00:00+01:00",
+    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
   },
   {
     "titel": "Fairway Alaaf! jecker Golftag",

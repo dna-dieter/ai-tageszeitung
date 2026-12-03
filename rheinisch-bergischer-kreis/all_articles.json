@@ -1,5 +1,83 @@
 [
   {
+    "id": "6de63882140c",
+    "title": "Schulbau: Leichlingen erhält 40 Millionen Euro Förderung für neue Sekundarschule",
+    "summary": "Die Stadt Leichlingen erhält 40 Millionen Euro an Fördermitteln von EU und Land NRW für den geplanten Neubau ihrer energieeffizienten Sekundarschule",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-erhaelt-40-millionen-euro-foerderung-fuer-sekundarschule-1431882",
+    "published": "Thu, 03 Dec 2026 19:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-03T19:16:01.778169",
+    "feed_kommunen": []
+  },
+  {
+    "id": "389828ae845e",
+    "title": "48. Schlachtfest: 400 Jecken, Grünkohl und ein Abschied",
+    "summary": "Beim 48. Schlachtfest gab es Grünkohl, Dreigestirne, eine Tombola mit über 350 Preisen und einen Vorgeschmack auf die heiße Session.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/schlader-botze-feiern-48-schlachtfest-mit-400-jecken-1431829",
+    "published": "Thu, 03 Dec 2026 17:18:02 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T19:16:01.778267",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f6736ee01ac7",
+    "title": "Laser sortiert Metallschrott: Cleansort gewinnt Umweltpreis",
+    "summary": "Das Rösrather Unternehmen Cleansort gewinnt mit seiner Lasertechnik zur Metallsortierung den ersten Platz beim Umweltwirtschaftspreis NRW.",
+    "link": "https://www.ksta.de/region/rhein-berg/roesrather-firma-cleansort-gewinnt-umweltwirtschaftspreis-nrw-1431822",
+    "published": "Thu, 03 Dec 2026 17:16:14 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-03T19:16:01.778343",
+    "feed_kommunen": []
+  },
+  {
+    "id": "716556b430be",
+    "title": "Bahnhof Gladbach: Radstation weicht Nachtquartier für S-Bahnen",
+    "summary": "Die Deutsche Bahn will am Bahnhof bis zu fünf S-Bahnen über Nacht abstellen und reinigen; dafür muss die Radstation weichen.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-bahn-will-radstation-fuer-s-bahnen-verlegen-1431819",
+    "published": "Thu, 03 Dec 2026 17:12:49 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T19:16:01.778427",
+    "feed_kommunen": []
+  },
+  {
+    "id": "eb78ac124a06",
+    "title": "Feldpost, Fotos, Reden: Heider-Archiv kommt ins Stadtarchiv",
+    "summary": "Mehr als 20 Kartons mit Fotos, Briefen und Akten aus dem Heider-Verlag gehen ans Stadtarchiv und werden öffentlich zugänglich.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/heider-archiv-soll-oeffentlich-im-stadtarchiv-zugaenglich-werden-1431813",
+    "published": "Thu, 03 Dec 2026 17:11:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-03T19:16:01.778511",
+    "feed_kommunen": []
+  },
+  {
+    "id": "88eb09da9617",
+    "title": "Bergisch Gladbach: Ausschuss legt 14 Fahrradstraßen auf Eis",
+    "summary": "CDU und AfD legen im Mobilitätsausschuss in Bergisch Gladbach die Planung von 14 Fahrradstraßen mit 11 zu 10 Stimmen vorerst auf Eis.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-ausschuss-legt-14-fahrradstrassen-auf-eis-1431806",
+    "published": "Thu, 03 Dec 2026 17:08:28 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-03T19:16:01.778577",
+    "feed_kommunen": []
+  },
+  {
     "id": "f47072e62124",
     "title": "[Anzeige] Drei Standorte schließen",
     "summary": "Die Agentur für Arbeit Bergisch Gladbach wird ihre Standorte in Waldbröl, Wermelskirchen und Wipperfürth zum 14. Dezember 2026 schließen. Diese Entscheidung ist Teil einer umfassenden Überprüfung der regionalen Standorte und Strukturen, mit dem Ziel, Arbeitsabläufe zu optimieren und Dienstleistungen noch besser auf die Bedürfnisse der Kunden auszurichten. Keine Änderungen für Kundinnen und Kunden ",
