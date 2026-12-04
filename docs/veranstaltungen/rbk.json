@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T15:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
     "titel": "Altenberger Adventsmarkt 2026",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T16:00:00+01:00",
@@ -108,6 +98,16 @@
     "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
     "quelle": "Das Bergische",
     "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
+  },
+  {
+    "titel": "Refrather Weihnachtsdorf",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T13:00:00+01:00",
+    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.refrather-weihnachtsdorf.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
   },
   {
     "titel": "Märchenwald Winterzauber",
