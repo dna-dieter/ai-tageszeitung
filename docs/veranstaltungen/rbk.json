@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Altenberger Adventsmarkt 2026",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T16:00:00+01:00",
-    "ort": "Altenberger Dom, Eugen-Heinen-Platz 2, 51519 Odenthal",
-    "preis": "",
-    "link": "http://www.odenthal-altenberg.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 4. bis 6. Dezember lädt der Verschönerungs- und Kulturverein Altenberg auch in diesem Jahr zu einem Besuch auf dem Altenberger Adventsmarkt ein. Der Duft von Glühwein und Lebkuchen, weihnachtlich dekorierte Buden und"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T17:00:00+01:00",
@@ -50,26 +40,6 @@
     "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
-    "titel": "Krimidinner: Heiter rieselt der Tod",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T19:30:00+01:00",
-    "ort": "Herzogenhof Odenthal, Altenberger-Dom-Straße 23, 51519 Odenthal",
-    "preis": "ab 89 €",
-    "link": "https://krimilokal-lokalkrimi.de/event/heiter-rieselt-der-tod-52/",
-    "quelle": "Das Bergische",
-    "teaser": "Weihnachtszeit: Glühwein und Plätzchenduft, Tannengrün und leuchtende Kerzen. Alle Jahre wieder steht Weihnachten ins Haus. Das Fest der Liebe. Aber was ist das? Statt Liebe gibt es nur Stress. Die Menschen hetzen schnel"
-  },
-  {
-    "titel": "Andreas Rebers",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T20:00:00+01:00",
-    "ort": "Wirtshaus am Bock GmbH, Konrad-Adenauer-Platz 2, 51465 Bergisch Gladbach",
-    "preis": "ab 25 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Am Freitag, den 04.12.2026, endet die Kabarettreihe der IGP im Exil mit dem Andreas Rebers und seinem Programm „rein geschäftlich - Bilanz“. Was ist das Leben? Zufall? Witz, oder eben doch nur ein Geschäft? Um diese Frag"
-  },
-  {
     "titel": "Schlossweihnacht ",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T10:00:00+01:00",
@@ -98,6 +68,16 @@
     "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
     "quelle": "Das Bergische",
     "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
+  },
+  {
+    "titel": "Altenberger Adventsmarkt 2026",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T11:00:00+01:00",
+    "ort": "Altenberger Dom, Eugen-Heinen-Platz 2, 51519 Odenthal",
+    "preis": "",
+    "link": "http://www.odenthal-altenberg.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 4. bis 6. Dezember lädt der Verschönerungs- und Kulturverein Altenberg auch in diesem Jahr zu einem Besuch auf dem Altenberger Adventsmarkt ein. Der Duft von Glühwein und Lebkuchen, weihnachtlich dekorierte Buden und"
   },
   {
     "titel": "Refrather Weihnachtsdorf",
