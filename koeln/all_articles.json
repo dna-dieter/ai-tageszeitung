@@ -1,5 +1,44 @@
 [
   {
+    "id": "6c0f36ca7031",
+    "title": "Führung durch Kalk: Auf den Spuren der Nazi-Zeit im Rechtsrheinischen",
+    "summary": "Eine Führung durch Kalk beleuchtet die Geschichte des Stadtteils während der NS-Zeit, von Zwangsarbeit in der Industrie bis zum Widerstand.",
+    "link": "https://www.ksta.de/koeln/kalk/kalk-veedel/ns-zeit-in-koeln-kalk-geschichtswerkstatt-bietet-rundgang-an-1432299",
+    "published": "Fri, 04 Dec 2026 11:43:42 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:18:41.619862",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c9006b78bb0f",
+    "title": "Weihnachtsgeschenke für Obdachlose: Kölner Verein Straßenwächter startet Spendenaktion",
+    "summary": "Der Verein Straßenwächter sammelt bis zum 18. Dezember Schuhkartons mit Geschenken für Obdachlose in Köln. Hier erfahren Sie, was hinein darf.",
+    "link": "https://www.ksta.de/koeln/koelner-verein-sammelt-weihnachtsgeschenke-fuer-obdachlose-1-1418485",
+    "published": "Fri, 04 Dec 2026 11:36:30 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:18:41.619886",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4f9b456c4c1e",
+    "title": "Nach Schüssen in Euskirchen: Polizei durchsucht Wohnungen in Köln und Gummersbach",
+    "summary": "Nach Schüssen auf ein Wohnhaus in Euskirchen hat die Polizei Wohnungen in Köln und Gummersbach durchsucht. Es geht um ein versuchtes Tötungsdelikt.",
+    "link": "https://www.ksta.de/region/euskirchen-eifel/stadt-euskirchen/schuesse-in-euskirchen-polizei-durchsucht-wohnungen-in-koeln-1432378",
+    "published": "Fri, 04 Dec 2026 11:15:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:18:41.619898",
+    "feed_kommunen": []
+  },
+  {
     "id": "7a33dc037d81",
     "title": "Stadtautobahn in Köln: Kalker Tunnel nach Unfall gesperrt – Polizei im Einsatz",
     "summary": "Nach einem Verkehrsunfall ist der Kalker Tunnel in Fahrtrichtung stadtauswärts gesperrt. Die Polizei ist vor Ort, Trümmerteile blockieren die Fahrbahn.",
@@ -10,6 +49,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-04T11:19:15.823858",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1a003d32cd84",
+    "title": "Stadtautobahn in Köln: Unfall im Kalker Tunnel – Polizei im Einsatz",
+    "summary": "Nach einem Verkehrsunfall ist der Kalker Tunnel in Fahrtrichtung stadtauswärts teilweise gesperrt. Die Polizei ist vor Ort, Trümmerteile blockieren die Fahrbahn.",
+    "link": "https://www.ksta.de/koeln/kalk/kalk-veedel/koeln-unfall-im-kalker-tunnel-1432322",
+    "published": "Fri, 04 Dec 2026 10:08:03 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:18:41.619915",
     "feed_kommunen": []
   },
   {

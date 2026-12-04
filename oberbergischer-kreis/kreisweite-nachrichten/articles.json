@@ -1,5 +1,31 @@
 [
   {
+    "id": "31227eb5f3a8",
+    "title": "Credential Stuffing: Wenn gestohlene Zugangsdaten zur Waffe gegen Ihr Unternehmen werden",
+    "summary": "Ein Beispiel aus dem Alltag: Ein Mitarbeiter meldet sich bei seinem privaten Streaming-Dienst mit exakt dem Passwort an, das er auch für sein Firmenpostfach nutzt. Der Anbieter wird gehackt, und Millionen Zugangsdaten tauchen in einer Leak-Datenbank auf. Einige Wochen später spielt ein automatisiertes Skript genau diese Kombination bei Ihrem Unternehmens-Login durch – und hat Erfolg. Der Angreifer",
+    "link": "http://www.oberberg-aktuell.de/cyber/credential-stuffing--wenn-gestohlene-zugangsdaten-zur-waffe-gegen-ihr-unternehmen-werden-a-140944",
+    "published": "Fri, 04 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:17:31.040501",
+    "feed_kommunen": []
+  },
+  {
+    "id": "840745512977",
+    "title": "Einbrecher waren nur teilweise erfolgreich",
+    "summary": "Oberberg – Langfinger waren in den vergangenen Tagen vielerorts im Kreisgebiet unterwegs.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/einbrecher-waren-nur-teilweise-erfolgreich-a-141388",
+    "published": "Fri, 04 Dec 2026 11:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T12:17:31.040688",
+    "feed_kommunen": []
+  },
+  {
     "id": "649196389e8a",
     "title": "Tippen Sie besser als die OA-Redaktion?",
     "summary": "Oberberg - Beim Kreisliga A-Tippspiel von OA und Sportsbar Lutter warten Gewinne im Gesamtwert von 700 Euro auf die Tippkönige - Die Redaktion tippt den 14. Spieltag.",
