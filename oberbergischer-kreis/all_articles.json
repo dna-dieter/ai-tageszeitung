@@ -1,5 +1,61 @@
 [
   {
+    "id": "35c6f26866f8",
+    "title": "Sportlerehrung ohne den gewohnten Trubel",
+    "summary": "Reichshof – Im „Eckenhääner Huus“ zeichnete der Gemeindesportverband erfolgreiche Sportler und engagierte Vereinsmitglieder aus - Erstmals waren die Grundschulen nicht dabei und damit fehlte auch die sonst übliche Spannung der Wettbewerbe.",
+    "link": "http://www.oberberg-aktuell.de/reichshof/sportlerehrung-ohne-den-gewohnten-trubel-a-141370",
+    "published": "Fri, 04 Dec 2026 09:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-04T09:17:44.135973",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ad6de01d63fa",
+    "title": "Rocking Xmas in der Papiermühle",
+    "summary": "Nümbrecht – Am 19. Dezember spielt „Die CH22 Band“ ein vorweihnachtliches Rockkonzert – „Loss Jonn“ als Special Guest dabei – Verlosung von 3 x 2 Plätzen auf der Gästeliste.",
+    "link": "http://www.oberberg-aktuell.de/kultur/rocking-xmas-in-der-papierm--hle-a-140952",
+    "published": "Fri, 04 Dec 2026 09:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-04T09:17:44.136136",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bedb9b36d16b",
+    "title": "Aufbau für kleineren Hüttenzauber läuft",
+    "summary": "Bis Sonntag findet der Weihnachts-markt auf der Islandstraße statt. Warum der Auftakt anders verläuft, weniger Hütten dabei sind – und was sich „WsH“ für die Zukunft plant.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/aufbau-fuer-kleineren-huettenzauber-laeuft-DEBN7IJ6YHKHHYWACQXA2UYZN4.html",
+    "published": "Fri, 04 Dec 2026 08:30:01 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-04T09:17:40.242253",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "d3307e68ef1b",
+    "title": "Schiebetür an der Glashalle am Bahnhofsplatz wird eingebaut.",
+    "summary": "Zugang vom Parkplatz „Bürgerbüro“ und Bürgerbushaltestelle während der Umbauarbeiten gesperrt",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/schiebetuer-an-der-glashalle-am-bahnhofsplatz-wird-eingebaut--900000757-37660.html?rubrik=900000002",
+    "published": "Fri, 04 Dec 2026 08:16:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-04T09:17:49.137219",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "31cb31a8886a",
     "title": "Preikestolen",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
@@ -60329,6 +60385,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-03T11:17:26.329502",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3cd96822a4f1",
+    "title": "A 4: Sperrung Richtung Olpe aufgehoben",
+    "summary": "Die Autobahn GmbH des Bundes geht den nächsten Schritt zum Schutz der Wiehltalbrücke: Derzeit wird auf der A 4 eine Schrankenanlage errichtet, um besonders schwere Lkw vor der Brücke zu stoppen.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9592-a-4-sperrung-richtung-olpe-aufgehoben.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T09:17:46.304927",
     "feed_kommunen": [
       "wiehl"
     ]

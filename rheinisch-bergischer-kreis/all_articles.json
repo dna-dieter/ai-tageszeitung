@@ -1,5 +1,48 @@
 [
   {
+    "id": "2ab8c8860713",
+    "title": "Auch Heizung an Schule in Leichlingen defekt: Mensa in Grundschule Büscherhof bleibt bis Ostern kalt",
+    "summary": "Die Pumpe der neuen Pelletheizung ist durchgebrannt, ein Provisorium sorgt vorerst für Wärme. Die Mensa steht vorerst gar nicht mehr zur Verfügung.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/mensa-in-sanierter-grundschule-buescherhof-bleibt-bis-ostern-kalt_aid-159350827",
+    "published": "Fri, 04 Dec 2026 09:06:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-04T09:16:05.489829",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "a7431ebb0b17",
+    "title": "Ins Schloss Haniel kehrt Leben zurück",
+    "summary": "Neue Pächter übernehmen das seit 2021 verwaiste Tagungshaus im Bergischen Land. Neben 80 Hotelzimmern öffnen bald ein Restaurant mit indischer Küche und ein Café.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/ins-schloss-haniel-kehrt-leben-zurueck-KFUKWZR5IDTLFI4WZBY7SZHDUA.html",
+    "published": "Fri, 04 Dec 2026 08:25:00 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-04T09:16:01.515924",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
+    "id": "68a810e50959",
+    "title": "POL-RBK: Bergisch Gladbach - Einbrecher bevorzugen Terrassentüren",
+    "summary": "Bergisch Gladbach (ots) - Die Polizei Rhein-Berg ist gestern (03.12.) zu zwei Einbruchstatorten in die Thomas-Mann-Straße nach Herkenrath gerufen worden. In einem Fall scheiterten die Einbrecher, im anderen Fall waren sie leider erfolgreich. Am ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6403547",
+    "published": "Fri, 04 Dec 2026 07:57:08 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-04T09:16:02.876861",
+    "feed_kommunen": []
+  },
+  {
     "id": "5e18ad92df91",
     "title": "In jeder Weihnachtstanne steckt viel Geduld",
     "summary": "Am Grünenbäumchen werden seit Jahrzehnten Weihnachtsbäume zum Selbstschlagen verkauft. Wie Blaufichte und Nordmanntanne zu ihren Namen kamen und wie viel sie dieses Jahr kosten.",

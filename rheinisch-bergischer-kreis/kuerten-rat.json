@@ -1,21 +1,13 @@
 {
   "quelle": "https://www.kuerten.de/sitzungen/",
   "portal": "https://sessionnet.owl-it.de/kuerten/bi/info.asp",
-  "aktualisiert": "2026-12-04T08:19:36",
+  "aktualisiert": "2026-12-04T09:20:41",
   "kommende": [
     {
       "datum": "2026-12-07",
       "gremium": "Arbeitskreis Haushalt und Gebühren",
       "uhrzeit": "15:30",
       "ort": "Sitzungsraum des Rathauses in Kürten",
-      "ist_rat": false,
-      "dokumente": []
-    },
-    {
-      "datum": "2026-12-10",
-      "gremium": "Sonderausschuss Schulzentrum Kürten",
-      "uhrzeit": "17:30",
-      "ort": "Bürgerhaus Kürten",
       "ist_rat": false,
       "dokumente": []
     },
