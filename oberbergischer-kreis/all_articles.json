@@ -69,6 +69,21 @@
     "feed_kommunen": []
   },
   {
+    "id": "100ca54b3915",
+    "title": "AKTUALISIERT: Vollsperrung BAB 4 Umleitungsverkehr in der Gemeinde Engelskirchen",
+    "summary": "Die Sperrung der A4 in Richtung Olpe wird am Freitag, den 4. Dezember, aufgehoben, während in Fahrtrichtung Köln die Einschränkungen bis Mitte Dezember anhalten.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/aktualisiert-vollsperrung-bab-4-umleitungsverkehr-in-der-gemeinde-engelskirchen-900002524-23501.html?rubrik=900000007",
+    "published": "Fri, 04 Dec 2026 08:00:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-04T10:17:30.390220",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
     "id": "2fb78517e7c4",
     "title": "David gegen Goliath: Gummersbach vor Endspiel gegen Köln",
     "summary": "Gummersbach – Im letzten Vorrundenspiel braucht die VfL-U17 mindestens einen Punkt - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -60400,6 +60415,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-04T09:17:46.304927",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "2dc0a370b8ae",
+    "title": "„Lebensfarben“ erhalten WDR-Kinderrechtepreis",
+    "summary": "Der in Wiehl ansässige Verein „Lebensfarben – Hilfen für Kinder und Jugendliche“ ist mit dem WDR-Kinderrechtepreis ausgezeichnet worden: Das Gruppenangebot „Spotlight“ fand die Kinderjury top.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9635-lebensfarben-erhalten-wdr.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T10:17:30.840719",
     "feed_kommunen": [
       "wiehl"
     ]
