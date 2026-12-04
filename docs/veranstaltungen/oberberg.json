@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T17:30:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T11:00:00+02:00",
@@ -58,6 +48,16 @@
     "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
     "quelle": "Das Bergische",
     "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T17:30:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Weihnachts- und Balladenkonzert mit Werner Weimar & Harald Horn",

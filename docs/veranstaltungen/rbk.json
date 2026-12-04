@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Kulinarischer Weihnachtsmarkt in Wermelskirchen",
-    "datum": "3. Dez 2026",
-    "datum_raw": "2026-12-03T18:00:00+01:00",
-    "ort": "Platz unter dem Weihnachtsbaum, Carl-Leverkusstraße Ecke Obere Remscheiderstr., 42929 Wermelskirchen",
-    "preis": "",
-    "link": "http://www.wiw-marketing.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Unter dem größten, beleuchteten Naturweihnachtsbaum Deutschlands findet am zweiten und dritten Adventswochenende der „Kulinarische Weihnachtsmarkt“ statt. Rund um den Platz unter dem Baum genießen die Gäste Köstlichkeite"
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "3. Dez 2026",
     "datum_raw": "2026-12-03T19:00:00+01:00",
@@ -78,6 +68,16 @@
     "link": "https://www.wolles-eventfahrten.de/planwagenfahrt/planwagenfahrt-wein-tasting",
     "quelle": "Das Bergische",
     "teaser": "Am 4. und 11. Dezember 2026 startet die Planwagentour beim Kork & Kante Weinhandel in Bechen. Für beide Termine sind aktuell noch Plätze verfügbar. Bei diesem gemeinsamen Angebot von Wolle’s Eventfahrten und Kork & Kante"
+  },
+  {
+    "titel": "Kulinarischer Weihnachtsmarkt in Wermelskirchen",
+    "datum": "4. Dez 2026",
+    "datum_raw": "2026-12-04T18:00:00+01:00",
+    "ort": "Platz unter dem Weihnachtsbaum, Carl-Leverkusstraße Ecke Obere Remscheiderstr., 42929 Wermelskirchen",
+    "preis": "",
+    "link": "http://www.wiw-marketing.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Unter dem größten, beleuchteten Naturweihnachtsbaum Deutschlands findet am zweiten und dritten Adventswochenende der „Kulinarische Weihnachtsmarkt“ statt. Rund um den Platz unter dem Baum genießen die Gäste Köstlichkeite"
   },
   {
     "titel": "Krimidinner: Heiter rieselt der Tod",
