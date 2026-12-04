@@ -1,5 +1,98 @@
 [
   {
+    "id": "c18b58b4118b",
+    "title": "„Willkommen in Wermelskirchen“ initiiert Plakataktion für Vielfalt",
+    "summary": "Ein Zeichen setzen für das gute Miteinander in der Stadt. Das wollen die Aktiven mit einer groß angelegten Kampagne im Dezember in der Innenstadt erreichen.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/willkommen-in-wermelskirchen-initiiert-plakataktion-fuer-vielfalt-BPZ4YEUCZBD73BHUTNO5OZ5HHA.html",
+    "published": "Fri, 04 Dec 2026 16:30:00 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-04T17:16:04.018923",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
+    "id": "3b7e21c9a148",
+    "title": "Bechener Dreigestirn: Alle drei heißen Kirch und feiern „FasteLOVEnd“",
+    "summary": "Prinz Marcel I., Bäuerin Miriam und Jungfrau Lisa heißen alle Kirch: Das neue Dreigestirn wurde in der Bechener Sporthalle proklamiert.",
+    "link": "https://www.ksta.de/region/rhein-berg/bechener-dreigestirn-proklamiert-alle-drei-tollitaeten-heissen-kirch-1432716",
+    "published": "Fri, 04 Dec 2026 16:14:25 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-04T17:16:07.145587",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d3f0a3ae26a2",
+    "title": "50 Jahre CBF: Wie ein kleiner Club Rhein-Berg barriereärmer machte",
+    "summary": "Der Club behinderter Menschen und ihrer Freunde Rhein-Berg feiert 50 Jahre Einsatz für Inklusion und blickt auf das Erreichte zurück.",
+    "link": "https://www.ksta.de/region/rhein-berg/50-jahre-cbf-rhein-berg-einsatz-fuer-mehr-inklusion-1432713",
+    "published": "Fri, 04 Dec 2026 16:12:50 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T17:16:07.145756",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e5792ecc9128",
+    "title": "Schulleiterin wird Prinzessin: Marialinden feiert Heidi Marunde",
+    "summary": "Heidi Marunde leitet die Grundschule im Dorf, nun regiert sie mit Ehemann Stefan als Prinzenpaar die Session der Jecken Märjelingener.",
+    "link": "https://www.ksta.de/region/rhein-berg/marialinden-schulleiterin-heidi-marunde-als-prinzessin-proklamiert-1432711",
+    "published": "Fri, 04 Dec 2026 16:10:19 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-04T17:16:07.145915",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8e782cd1f5ce",
+    "title": "Nach 41 Jahren: Neue Chefin für „Bürger für uns Pänz“",
+    "summary": "Nach 41 Jahren gibt Sylvia Zanders den Vorsitz von „Bürger für uns Pänz“ in Bergisch Gladbach an Tanja Urbach ab und bleibt Ehrenvorsitzende.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/buerger-fuer-uns-paenz-tanja-urbach-uebernimmt-den-vorsitz-1432707",
+    "published": "Fri, 04 Dec 2026 16:08:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-04T17:16:07.146054",
+    "feed_kommunen": []
+  },
+  {
+    "id": "981310ab8ec4",
+    "title": "Sterneköche und Manufakturen: 560 Gäste beim Genussfestival",
+    "summary": "Bei den fünften Bergischen Genusstagen kochten Sterneköche mit Zutaten aus der Region, alle 560 Plätze an sieben Terminen waren belegt.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergische-genusstage-560-gaeste-bei-ausverkauftem-festival-1432705",
+    "published": "Fri, 04 Dec 2026 16:04:54 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T17:16:07.146206",
+    "feed_kommunen": []
+  },
+  {
+    "id": "af55af4e1bf4",
+    "title": "Ehrenbürger Karlheinz Stockhausen: Kürten zeigt Vision von „Völkerverständigung“",
+    "summary": "Eine neue Ausstellung im Kürtener Rathaus erinnert an den Ehrenbürger Karlheinz Stockhausen und seine Idee einer Musik für die ganze Welt.",
+    "link": "https://www.ksta.de/region/rhein-berg/kuerten/kuerten-erinnert-mit-neuer-ausstellung-an-karlheinz-stockhausen-1432701",
+    "published": "Fri, 04 Dec 2026 16:03:18 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-04T17:16:07.146357",
+    "feed_kommunen": []
+  },
+  {
     "id": "952694f583a2",
     "title": "Remscheid: Musical „Aladin“ im Teo Otto Theater – RGA verlost Karten",
     "summary": "Über den Mut, das eigene Schicksal zu ändern: Im Musical „Aladin“ taucht das Publikum ein in eine Welt voller Abenteuer und Magie mit eigens komponierten Musicalhits, jeder Menge Spannung und noch mehr Humor. Der RGA verlost 2 x 2 Karten.",
@@ -13,6 +106,45 @@
     "feed_kommunen": [
       "burscheid"
     ]
+  },
+  {
+    "id": "fdcc0add06a4",
+    "title": "Naturfreunde fürchten um Existenz: Containeranlage Am Block in Leichlingen soll kommen",
+    "summary": "Die Stadt Leichlingen plant eine Containeranlage für Geflüchtete am Naturfreunde-Gelände, was der Verein als Bedrohung seiner Existenz fürchtet.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-stadt-plant-containeranlage-fuer-gefluechtete-am-block-1432427",
+    "published": "Fri, 04 Dec 2026 15:58:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-04T17:16:07.146669",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2d5cdbbb00f9",
+    "title": "Radstreifen statt Parkplätze: Halteverbot an der L 136",
+    "summary": "Zwischen Brüderstraße und Vürfelser Kaule bekommen Radfahrer mehr Platz, Anwohner und Besucher dürfen aber vielerorts nicht mehr parken.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach-parkverbot-auf-der-l-136-wegen-radstreifen-1432694",
+    "published": "Fri, 04 Dec 2026 15:57:04 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T17:16:07.146816",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d62f7ef0cec0",
+    "title": "Jugendförderplan Bergisch Gladbach: Weniger Geld für Verbände trotz höherer Kosten",
+    "summary": "Die Stadt will die Jugendarbeit in Bergisch Gladbach für fünf Jahre sichern, doch Jugendverbände warnen vor steigenden Kosten für Familien.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-jugendverbaende-warnen-vor-steigenden-kosten-1432692",
+    "published": "Fri, 04 Dec 2026 15:55:03 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-04T17:16:07.146955",
+    "feed_kommunen": []
   },
   {
     "id": "e5cb59576cb1",

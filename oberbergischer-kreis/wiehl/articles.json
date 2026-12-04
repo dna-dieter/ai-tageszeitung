@@ -1,5 +1,19 @@
 [
   {
+    "id": "728bdeef85f4",
+    "title": "Ulla Preising: Bildhauerin zeigt ihre Kunst in Gummersbach",
+    "summary": "Die Wiehler Bildhauerin Ulla Preising zeigt ab Sonntag unter dem Titel „Glück!“ Skulpturen und Papierbilder im Kunstraum Markt 1 in Gummersbach.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/ulla-preising-zeigt-skulpturen-und-papierbilder-in-gummersbach-1432668",
+    "published": "Fri, 04 Dec 2026 15:39:04 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach",
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T17:17:46.466525",
+    "feed_kommunen": []
+  },
+  {
     "id": "267879d43f0d",
     "title": "Die neuen Wächter der Wiehltalbrücke",
     "summary": "Oberberg – Die ersten Schrankenanlagen der Autobahn GmbH sind im Betrieb – Wenn diese ausgelöst werden, ist mit Rückstaus zu rechnen – In den ersten fünf Stunden senkten sich die Schranken rund 30 Mal.",
@@ -10,6 +24,32 @@
       "wiehl"
     ],
     "fetched": "2026-12-04T16:17:39.037199",
+    "feed_kommunen": []
+  },
+  {
+    "id": "42b0c9dd6e69",
+    "title": "Wildkirsche für Oberbantenberg: Stadt dankt dem Heimatverein",
+    "summary": "Die Stadt Wiehl schenkt dem Heimatverein Oberbantenberg zum 30-jährigen Bestehen eine Wildkirsche, die am Kreisverkehr gepflanzt wurde.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl-stadt-schenkt-heimatverein-oberbantenberg-eine-wildkirsche-1432658",
+    "published": "Fri, 04 Dec 2026 15:30:38 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T17:17:46.466670",
+    "feed_kommunen": []
+  },
+  {
+    "id": "710879f58528",
+    "title": "Sensibler Sensor: So funktioniert die Wiegeanlage auf der Autobahn 4 vor der Wiehltalbrücke",
+    "summary": "Auf der A4 bei Oberberg überwachen neue Sensoren das Gewicht von Lastwagen. Zu schwere Fahrzeuge sollen so von der Wiehltalbrücke fernbleiben.",
+    "link": "https://www.ksta.de/region/oberberg/a4-wiehltalbruecke-neue-wiegeanlage-soll-lkw-gewicht-pruefen-1432453",
+    "published": "Fri, 04 Dec 2026 15:19:32 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T17:17:46.467028",
     "feed_kommunen": []
   },
   {
