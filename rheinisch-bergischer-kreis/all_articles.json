@@ -1,5 +1,31 @@
 [
   {
+    "id": "e5cb59576cb1",
+    "title": "POL-RBK: Wermelskirchen - Polizei bittet um Zeugenhinweise",
+    "summary": "Wermelskirchen (ots) - Nach einem Vorfall in Wermelskirchen am späten Mittwochabend (02.12.), bittet die Polizei um Zeugenhinweise. Am 02.12.2026, gegen 23:10 Uhr, kam es in Wermelskirchen auf Höhe der Anschrift \"Andersen-Weg\" an der B51 zu einem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6404109",
+    "published": "Fri, 04 Dec 2026 14:10:46 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-04T15:16:01.667970",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7320e51c1840",
+    "title": "Wenige Monate nach Eröffnung: Schäden an Leichlinger Grundschule Büscherhof",
+    "summary": "Kurz nach der Eröffnung der Schule gibt es Probleme mit der Heizung und einen Wasserschaden in der Mensa.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-schaeden-an-neuer-grundschule-buescherhof-1432514",
+    "published": "Fri, 04 Dec 2026 14:00:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T15:16:03.179235",
+    "feed_kommunen": []
+  },
+  {
     "id": "a1097cc7256e",
     "title": "POL-RBK: Bergisch Gladbach - Frohe Bilanz der traditionellen Fahrradkontrollen kurz vor Nikolaus",
     "summary": "Bergisch Gladbach (ots) - Die Aktion hat Tradition: Kurz vor Nikolaus kommt die Polizei Rhein-Berg an das Nicolaus-Cusanus-Gymnasium nach Bergisch Gladbach. Am heutigen Freitag (04.12.) hat die Verkehrssicherheitsberatung wieder Zweiräder auf ihre ...",
@@ -97,6 +123,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "7239a41e2ac5",
+    "title": "Ein Buch über Krankheit, Selbstbestimmung und Hoffnung",
+    "summary": "Diagnose: Hirntumor – und auf einmal ist alles anders. Was folgt, sind Klinikalltag, Reha-Aufenthalte und die Herausforderung, den Alltag neu zu gestalten. Die Paffratherin Sabine Baier hat ihre Erfahrungen, Gedanken und Gefühle in Gedichten und persönlichen Texten festgehalten. Ihr Buch „TROTZDEM – Was bleibt, wenn alles fällt“ erzählt aber auch von Liebe, Glauben und dem Wunsch, über das eigene ",
+    "link": "https://in-gl.de/2026/12/04/ein-buch-ueber-krankheit-selbstbestimmung-und-hoffnung/",
+    "published": "Fri, 04 Dec 2026 07:01:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-04T15:15:37.232431",
+    "feed_kommunen": []
   },
   {
     "id": "68a810e50959",

@@ -1,5 +1,31 @@
 [
   {
+    "id": "63eda12a6382",
+    "title": "Benefiz-Börse: Kölner Friseurmeister spendet fantastische 74.307 Euro",
+    "summary": "Mit seiner Benefiz-Schmuckbörse hat der Kölner Friseur Ralph Schwalbach erneut einen Spendenrekord erzielt und über 74.000 Euro für den Verein wir helfen gesammelt",
+    "link": "https://www.ksta.de/wir-helfen/koelner-friseurmeister-erzielt-rekordsumme-bei-benefiz-boerse-1432607",
+    "published": "Fri, 04 Dec 2026 15:09:13 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T15:18:46.587146",
+    "feed_kommunen": []
+  },
+  {
+    "id": "157b6053dd6d",
+    "title": "Wetterexperten geben Einordnung: So stehen die Chancen auf weiße Weihnachten in Köln",
+    "summary": "Weiße Weihnachten in NRW? Der Deutsche Wetterdienst gibt eine Einschätzung zur Schneewahrscheinlichkeit an den Feiertagen und erklärt, warum es im Tiefland so schwierig wird.",
+    "link": "https://www.ksta.de/koeln/weisse-weihnachten-in-koeln-wetterexperten-geben-einordnung-1432604",
+    "published": "Fri, 04 Dec 2026 14:07:55 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T15:18:46.587179",
+    "feed_kommunen": []
+  },
+  {
     "id": "2882a108c54a",
     "title": "Schadenbeseitigung im Kölner Straßennetz",
     "summary": "4. Dezember 2026, 13:12Sanierungsstau soll reduziert und die Verkehrssicherheit erhöht werden",
@@ -13,16 +39,16 @@
     "feed_kommunen": []
   },
   {
-    "id": "44f33f1df89a",
-    "title": "Kölner Adventskalender: Die Wunderkammer – die Tür geht auf bei Monika von Starck",
-    "summary": "Die 87-jährige Malerin Monika von Starck gewährt Einblicke in ihr Rodenkirchener Atelier, das als Wunderkammer voller lebendiger Figuren dient.",
+    "id": "c1b4295c9097",
+    "title": "Kölner Adventskalender: Malerin öffnet Tür zu ihrer Wunderkammer in Rodenkirchen",
+    "summary": "Die 87-jährige Kölner Malerin Monika von Starck öffnet ihr Atelier in Rodenkirchen. Was sich dahinter verbirgt, soll einst ins Stadtarchiv wandern.",
     "link": "https://www.ksta.de/koeln/rodenkirchen/rodenkirchen-veedel/monika-von-starck-ein-besuch-in-ihrer-koelner-wunderkammer-1425989",
     "published": "Fri, 04 Dec 2026 13:00:00 +0100",
     "source": "Kölner Stadt-Anzeiger Köln",
     "kommunen": [
       "kreisweite-nachrichten"
     ],
-    "fetched": "2026-12-04T13:19:36.107029",
+    "fetched": "2026-12-04T15:18:46.587193",
     "feed_kommunen": []
   },
   {
