@@ -1,5 +1,161 @@
 [
   {
+    "id": "649196389e8a",
+    "title": "Tippen Sie besser als die OA-Redaktion?",
+    "summary": "Oberberg - Beim Kreisliga A-Tippspiel von OA und Sportsbar Lutter warten Gewinne im Gesamtwert von 700 Euro auf die Tippkönige - Die Redaktion tippt den 14. Spieltag.",
+    "link": "http://www.oberberg-aktuell.de/fussball/tippen-sie-besser-als-die-oa-redaktion----------a-141387",
+    "published": "Fri, 04 Dec 2026 11:07:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T11:18:02.918808",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f3486133e2bd",
+    "title": "Holzbriketts bestellt, aber nicht geliefert",
+    "summary": "Reichshof – Frau wartet bis heute auf ihre Ware und erstattete Anzeige.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/holzbriketts-bestellt--aber-nicht-geliefert-a-141386",
+    "published": "Fri, 04 Dec 2026 11:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-04T11:18:02.918887",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4c339e99d09d",
+    "title": "Autofahrer weicht Tier aus und landet im Graben",
+    "summary": "Lindlar – Beifahrerin kam nach Ausweichmanöver ins Krankenhaus.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/autofahrer-weicht-tier-aus-und-landet-im-graben-a-141385",
+    "published": "Fri, 04 Dec 2026 10:40:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-04T11:18:02.918950",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8f4585cf09df",
+    "title": "Radlader kippt von Anhänger",
+    "summary": "Gummersbach – 58-Jähriger kam nach missglücktem Manöver leicht verletzt ins Krankenhaus.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/radlader-kippt-von-anh--nger-a-141384",
+    "published": "Fri, 04 Dec 2026 10:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-04T11:18:02.919015",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9c8f48e0bead",
+    "title": "POL-GM: Holzbriketts bestellt, aber nicht geliefert",
+    "summary": "Reichshof (ots) - Eine 45-jährige Reichshoferin ist auf einen Fake-Shop hereingefallen. Ende November bestellte sie in einem vermeintlichen Online-Shop Holzbriketts. Den geforderten Betrag, im unteren dreistelligen Bereich, überwies sie nach ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403743",
+    "published": "Fri, 04 Dec 2026 10:15:24 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-04T11:18:01.517981",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6af333487dbc",
+    "title": "POL-GM: Einbrecher scheitern an Fenster",
+    "summary": "Wipperfürth (ots) - Im Zeitraum von Montag (30. November, 17 Uhr) bis Mittwoch (2. Dezember, 15:30 Uhr) versuchten Einbrecher, ein rückwärtiges Fenster einer Firma in der Hansestraße aufzuhebeln. Das Fenster hielt stand, sodass die Unbekannten ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403742",
+    "published": "Fri, 04 Dec 2026 10:15:21 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-04T11:18:01.518144",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fbf3e79e074f",
+    "title": "POL-GM: Zigaretten aus Supermarkt gestohlen",
+    "summary": "Bergneustadt (ots) - In der Nacht zu Freitag (4. Dezember) sind Unbekannte in einen Supermarkt in der Stadionstraße in Bergneustadt eingebrochen. Gegen 3:00 Uhr informierte die zuständige Sicherheitsfirma einen Mitarbeiter des Marktes über einen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403741",
+    "published": "Fri, 04 Dec 2026 10:15:18 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-04T11:18:01.518295",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f39c55d6b373",
+    "title": "POL-GM: Portemonnaie aus Auto gestohlen",
+    "summary": "Marienheide (ots) - In der Nacht von Mittwoch auf Donnerstag (2./3. Dezember) schlugen Unbekannte die Seitenscheibe eines Ford Transit ein, der auf einem Parkplatz in der Straße \"Zum Wasserturm\" in Marienheide abgestellt war. Aus dem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403740",
+    "published": "Fri, 04 Dec 2026 10:15:16 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-04T11:18:01.518436",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fa9cc5893652",
+    "title": "POL-GM: Einbrecher scheitern an Tür",
+    "summary": "Gummersbach (ots) - Zwischen Mittwoch (2. Dezember, 17 Uhr) und Donnerstag (3. Dezember, 17 Uhr) versuchten Unbekannte, die Tür zum Lager eines Möbelhauses in der Kölner Straße in Gummersbach-Rebbelroth aufzuhebeln. Ohne Erfolg. Die Kriminellen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403739",
+    "published": "Fri, 04 Dec 2026 10:15:15 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-04T11:18:01.518592",
+    "feed_kommunen": []
+  },
+  {
+    "id": "44917758ddb0",
+    "title": "POL-GM: Radlader kippt von Anhänger",
+    "summary": "Gummersbach (ots) - Bei einem Unfall auf einem Parkplatz in Gummersbach-Berghausen ist am Donnerstagmorgen (3. Dezember) ein 58-jähriger Mann leicht verletzt worden. Der Mann aus Bergisch Gladbach wollte gegen 9 Uhr mit einem Radlader auf den ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403738",
+    "published": "Fri, 04 Dec 2026 10:15:10 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-04T11:18:01.518745",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8642ff14c505",
+    "title": "POL-GM: Autofahrer weicht Tier aus und landet im Graben",
+    "summary": "Lindlar (ots) - Einem plötzlich auf die Fahrbahn laufenden Tier wollte ein 34-jähriger Autofahrer am Donnerstagmorgen (3. Dezember) auf der L284 auf Höhe der Ortschaft \"Quabach\" ausweichen. Dabei verlor er die Kontrolle über seinen Audi, kam ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6403737",
+    "published": "Fri, 04 Dec 2026 10:15:06 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-04T11:18:01.518904",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3384dec6250b",
+    "title": "Erstmeldung: A4 Richtung Olpe wieder offen",
+    "summary": "Oberberg – Seit 10 Uhr ist die Schrankenanlage vor der Wiehltalbrücke in Betrieb und der Verkehr rollt wieder in Richtung Olpe.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/erstmeldung--a--wieder-offen-a-141382",
+    "published": "Fri, 04 Dec 2026 10:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T11:18:02.919109",
+    "feed_kommunen": []
+  },
+  {
     "id": "35c6f26866f8",
     "title": "Sportlerehrung ohne den gewohnten Trubel",
     "summary": "Reichshof – Im „Eckenhääner Huus“ zeichnete der Gemeindesportverband erfolgreiche Sportler und engagierte Vereinsmitglieder aus - Erstmals waren die Grundschulen nicht dabei und damit fehlte auch die sonst übliche Spannung der Wettbewerbe.",
@@ -60430,6 +60586,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-04T10:17:30.840719",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3a3754bb2c58",
+    "title": "Weihnachtsspende an die Carl Hans-Stiftung",
+    "summary": "Statt Weihnachtskarten zu verschicken, spendet die Stadt Wiehl auch in diesem Jahr Geld an eine gemeinnützige Organisation. Unterstützung erhält diesmal die Carl Hans-Stiftung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9636-weihnachtsspende-an-die-carl-hans.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T11:18:04.800353",
     "feed_kommunen": [
       "wiehl"
     ]

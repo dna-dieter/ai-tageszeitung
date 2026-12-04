@@ -1,5 +1,18 @@
 [
   {
+    "id": "3384dec6250b",
+    "title": "Erstmeldung: A4 Richtung Olpe wieder offen",
+    "summary": "Oberberg – Seit 10 Uhr ist die Schrankenanlage vor der Wiehltalbrücke in Betrieb und der Verkehr rollt wieder in Richtung Olpe.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/erstmeldung--a--wieder-offen-a-141382",
+    "published": "Fri, 04 Dec 2026 10:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T11:18:02.919109",
+    "feed_kommunen": []
+  },
+  {
     "id": "7935cab31046",
     "title": "Nümbrecht fordert den nächsten Primus heraus",
     "summary": "Oberberg - Regionalliga: Nümbrecht empfängt den Tabellenführer - Löwinnen reagieren auf Verletzungspech - Gelpe/Strombach steckt im Abstiegskampf - Oberliga: Marienheide/Müllenbach muss zum Duell der Krisenclubs - Verbandsliga: Oberwiehls Trainer Tillmann erwartet Reaktion auf Derbyklatsche.",
@@ -5872,6 +5885,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-04T10:17:30.840719",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3a3754bb2c58",
+    "title": "Weihnachtsspende an die Carl Hans-Stiftung",
+    "summary": "Statt Weihnachtskarten zu verschicken, spendet die Stadt Wiehl auch in diesem Jahr Geld an eine gemeinnützige Organisation. Unterstützung erhält diesmal die Carl Hans-Stiftung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9636-weihnachtsspende-an-die-carl-hans.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-04T11:18:04.800353",
     "feed_kommunen": [
       "wiehl"
     ]

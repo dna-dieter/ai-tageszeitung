@@ -1,5 +1,31 @@
 [
   {
+    "id": "7a33dc037d81",
+    "title": "Stadtautobahn in Köln: Kalker Tunnel nach Unfall gesperrt – Polizei im Einsatz",
+    "summary": "Nach einem Verkehrsunfall ist der Kalker Tunnel in Fahrtrichtung stadtauswärts gesperrt. Die Polizei ist vor Ort, Trümmerteile blockieren die Fahrbahn.",
+    "link": "https://www.ksta.de/koeln/kalk/kalk-veedel/koeln-kalker-tunnel-nach-unfall-stadtauswaerts-gesperrt-1432322",
+    "published": "Fri, 04 Dec 2026 10:08:03 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T11:19:15.823858",
+    "feed_kommunen": []
+  },
+  {
+    "id": "79984d582b6a",
+    "title": "Neue Regelung: Aldi Süd ändert in Köln und der Region Öffnungszeiten",
+    "summary": "Aldi Süd vereinheitlicht vor Weihnachten die Öffnungszeiten in Köln und der Region. Am 23. und 24. Dezember öffnen alle Filialen bereits um 7 Uhr.",
+    "link": "https://www.ksta.de/wirtschaft/aldi-sued-aendert-oeffnungszeiten-vor-weihnachten-1432272",
+    "published": "Fri, 04 Dec 2026 09:30:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T11:19:15.823880",
+    "feed_kommunen": []
+  },
+  {
     "id": "7049eb0caf41",
     "title": "Capri, Taunus, Fiesta: Diese ikonischen Ford-Modelle wurden in Köln gebaut",
     "summary": "Von Modell A bis zum Fiesta: Wir blicken auf die fast 100-jährige Geschichte der ikonischen Ford-Modelle zurück, die in Köln produziert wurden.",
@@ -49,6 +75,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-04T01:18:39.377136",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a3b9ea06db17",
+    "title": "Ameer J.: Wie ein mutmaßlicher Anschlagsplaner in Köln bleiben durfte",
+    "summary": "Der festgenommene Ameer J. soll einen Anschlag auf die Kölner Synagoge mitgeplant haben. Das Kölner Ausländeramt duldete ihn – das war rechtswidrig.",
+    "link": "https://www.ksta.de/koeln/mutmasslicher-attentatsplaner-erhielt-in-koeln-eine-duldung-1430608",
+    "published": "Fri, 04 Dec 2026 01:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-04T11:19:15.823909",
     "feed_kommunen": []
   },
   {
