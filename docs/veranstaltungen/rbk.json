@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
-    "preis": "",
-    "link": "https://weihnachtsmarkt-burscheid.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
-  },
-  {
-    "titel": "Kulinarischer Weihnachtsmarkt in Wermelskirchen",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "Platz unter dem Weihnachtsbaum, Carl-Leverkusstraße Ecke Obere Remscheiderstr., 42929 Wermelskirchen",
-    "preis": "",
-    "link": "http://www.wiw-marketing.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Unter dem größten, beleuchteten Naturweihnachtsbaum Deutschlands findet am zweiten und dritten Adventswochenende der „Kulinarische Weihnachtsmarkt“ statt. Rund um den Platz unter dem Baum genießen die Gäste Köstlichkeite"
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T19:00:00+01:00",
@@ -118,6 +98,26 @@
     "link": "https://www.refrather-weihnachtsdorf.de/",
     "quelle": "Das Bergische",
     "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
+  },
+  {
+    "titel": "Weihnachtsmarkt: Ä Tännschen please!",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T13:00:00+01:00",
+    "ort": "Hofladen Birken, Engelrath 1-3, 51399 Burscheid",
+    "preis": "",
+    "link": "https://weihnachtsmarkt-burscheid.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
+  },
+  {
+    "titel": "Kulinarischer Weihnachtsmarkt in Wermelskirchen",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T13:00:00+01:00",
+    "ort": "Platz unter dem Weihnachtsbaum, Carl-Leverkusstraße Ecke Obere Remscheiderstr., 42929 Wermelskirchen",
+    "preis": "",
+    "link": "http://www.wiw-marketing.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Unter dem größten, beleuchteten Naturweihnachtsbaum Deutschlands findet am zweiten und dritten Adventswochenende der „Kulinarische Weihnachtsmarkt“ statt. Rund um den Platz unter dem Baum genießen die Gäste Köstlichkeite"
   },
   {
     "titel": "Drink & Aquarell Weihnachtsspecial",

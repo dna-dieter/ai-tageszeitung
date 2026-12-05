@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
-    "titel": "Nikolausmarkt in Holpe",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "Fritz-Wingen-Platz, 51597 Morsbach",
-    "preis": "",
-    "link": "http://heimatverein-holpe.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Nikolausmarkt in Holpe findet, wie immer, am Fritz-Wingen-Platz/Schulhof und im ev. Gemeindehaus statt. Die Bewirtung erfolgt durch die Holper Vereine (Löschgruppe, SG Holpe-Wallerhausen, Heimatverein), sowie Kaffee "
-  },
-  {
-    "titel": "Kasperle und die verschwundene Nikolaus-Socke",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T15:00:00+01:00",
-    "ort": "Eckenhääner Huus, Reichshofstraße 30, 51580 Reichshof",
-    "preis": "ab 10 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Am Samstag, den 5.12. wird es im Eckenhääner Huus (Reichshofstr. 30, 51580 Reichshof-Eckenhagen) vorweihnachtlich. Zu Gast ist das mobile Puppentheater PuppenSpielZauber mit dem Stück „Kasperle und die verschwundene Niko"
-  },
-  {
     "titel": "Führung durch den historischen Eiskeller am Heinzelmännchen",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T16:00:00+01:00",
@@ -148,6 +118,16 @@
     "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
     "quelle": "Das Bergische",
     "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T12:00:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Winterdorf Gummersbach",
