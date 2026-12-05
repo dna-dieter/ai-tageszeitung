@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Führung durch den historischen Eiskeller am Heinzelmännchen",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T16:00:00+01:00",
-    "ort": "Heimatmuseum Bergneustadt, Wallstraße 1, 51702 Bergneustadt",
-    "preis": "ab 5 €",
-    "link": "http://www.heimatmuseum-bergneustadt.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Im Eiskeller, unterhalb der Altstadt gelegen, wurden früher Eisblöcke, die im Winter aus dem in der Nähe gelegenen, zugefrorenen ‚Oehler-Teich’ gesägt wurden, eingelagert um damit Bierfässer zu kühlen. Im 2. Weltkrieg di"
-  },
-  {
-    "titel": "5. jecker Weihnachtsmarkt in Morsbach",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T16:00:00+01:00",
-    "ort": "Kulturbahnhof, Bahnhofstraße 40, 51597 Morsbach",
-    "preis": "",
-    "link": "https://www.instagram.com/kgmorsbach/?hl=de",
-    "quelle": "Das Bergische",
-    "teaser": "Wie gewohnt erwarten euch weihnachtliche Köstlichkeiten, hübsche Kleinigkeiten und natürlich unsere Tombola. Wir freuen uns schon jetzt auf die weihnachtliche Stimmung am Kulturbahnhof und die besondere Atmosphäre. Muesc"
-  },
-  {
     "titel": "Nachts im Museum",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T17:00:00+01:00",
@@ -30,16 +10,6 @@
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
-    "titel": "Christmas Special mit Konzert",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T17:00:00+01:00",
-    "ort": "3H - Hubertus-Halle-Hülsenbusch, Zur Gummershardt 8, 51647 Gummersbach",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Natürlich findet auch dieses Jahr wieder das traditionelle Christmas Special statt. Auch dieses Jahr wieder wie gewohnt mit dem Dreiklang \"Kunst- und Kunsthandwerkermarkt\", \"Adventsfenster\", \"Konzert\". Ab 17 Uhr lädt dab"
-  },
-  {
     "titel": "SSV Weihnachtsmarkt",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T18:00:00+01:00",
@@ -48,16 +18,6 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Weihnachstmarkt, verschiedene Essensstände sowie Getränkestände mit Glühwein. Auch findet jeweils eine Tombola mit tollen Preisen statt."
-  },
-  {
-    "titel": "„Todsicher“: Komödie von und mit Rita Winter",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T20:00:00+01:00",
-    "ort": "Schauspielhaus Bergneustadt, Kölner Straße 273, 51702 Bergneustadt",
-    "preis": "ab 20 €",
-    "link": "https://www.schauspielhaus-bergneustadt.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Haben Sie auch schon einmal vor dem Umkleidekabinenspiegel über das Leben nachgedacht? Sind Sie followersüchtig? Wenn Sie von einem gutaussehenden Radfahrer, fast über den Haufen gefahren - und anschließend zum Essen ein"
   },
   {
     "titel": "Nikolausfahrt des Bergischen Löwen",
