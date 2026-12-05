@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T17:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
-    "titel": "Planwagentour & Wine – zwei Partner, ein besonderes Erlebnis",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T17:00:00+01:00",
-    "ort": "Weinhandel Kork & Kante, Kölner Str. 382, 51515 Kürten",
-    "preis": "ab 59 €",
-    "link": "https://www.wolles-eventfahrten.de/planwagenfahrt/planwagenfahrt-wein-tasting",
-    "quelle": "Das Bergische",
-    "teaser": "Am 4. und 11. Dezember 2026 startet die Planwagentour beim Kork & Kante Weinhandel in Bechen. Für beide Termine sind aktuell noch Plätze verfügbar. Bei diesem gemeinsamen Angebot von Wolle’s Eventfahrten und Kork & Kante"
-  },
-  {
     "titel": "Kulinarischer Weihnachtsmarkt in Wermelskirchen",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T18:00:00+01:00",
@@ -48,6 +28,16 @@
     "link": "http://www.schloss-haniel.de/",
     "quelle": "Das Bergische",
     "teaser": "Ein Adventstag für die ganze Familie: Weihnachtsmärchen, Kinderprogramm und Weihnachtssingen auf der Bühne, Live-Musik, Kutschfahrt und Gongdusche, Stockbrot und Kinderschminken, dazu feiner Genuss vom Foodtruck bis zur "
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T11:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
@@ -238,6 +228,16 @@
     "link": "http://www.awo-der-sommerberg.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Weihnachtsmarkt am Sommerberg lockt in diesem Jahr wieder mit Angeboten für Groß und Klein. Ein Basar mit kreativen Geschenkideen und jede Menge Leckereien und Musik stimmen auf die Weihnachtszeit ein. Alle Sachen si"
+  },
+  {
+    "titel": "Planwagentour & Wine – zwei Partner, ein besonderes Erlebnis",
+    "datum": "11. Dez 2026",
+    "datum_raw": "2026-12-11T17:00:00+01:00",
+    "ort": "Weinhandel Kork & Kante, Kölner Str. 382, 51515 Kürten",
+    "preis": "ab 59 €",
+    "link": "https://www.wolles-eventfahrten.de/planwagenfahrt/planwagenfahrt-wein-tasting",
+    "quelle": "Das Bergische",
+    "teaser": "Am 4. und 11. Dezember 2026 startet die Planwagentour beim Kork & Kante Weinhandel in Bechen. Für beide Termine sind aktuell noch Plätze verfügbar. Bei diesem gemeinsamen Angebot von Wolle’s Eventfahrten und Kork & Kante"
   },
   {
     "titel": "Trauersafari",

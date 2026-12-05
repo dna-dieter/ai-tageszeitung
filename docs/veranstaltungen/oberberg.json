@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Nachts im Museum",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T17:00:00+01:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
-  },
-  {
-    "titel": "Hückeswagener Hüttenzauber ",
-    "datum": "4. Dez 2026",
-    "datum_raw": "2026-12-04T17:00:00+01:00",
-    "ort": "Bahnhofstraße/Islandstraße, 42499 Hückeswagen",
-    "preis": "",
-    "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "4. Dez 2026",
     "datum_raw": "2026-12-04T17:30:00+01:00",
@@ -100,6 +80,16 @@
     "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
   },
   {
+    "titel": "Hückeswagener Hüttenzauber ",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T13:00:00+01:00",
+    "ort": "Bahnhofstraße/Islandstraße, 42499 Hückeswagen",
+    "preis": "",
+    "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
+    "quelle": "Das Bergische",
+    "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
+  },
+  {
     "titel": "Kunstausstellung Haus der Kunst",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T14:00:00+01:00",
@@ -158,6 +148,16 @@
     "link": "https://www.instagram.com/kgmorsbach/?hl=de",
     "quelle": "Das Bergische",
     "teaser": "Wie gewohnt erwarten euch weihnachtliche Köstlichkeiten, hübsche Kleinigkeiten und natürlich unsere Tombola. Wir freuen uns schon jetzt auf die weihnachtliche Stimmung am Kulturbahnhof und die besondere Atmosphäre. Muesc"
+  },
+  {
+    "titel": "Nachts im Museum",
+    "datum": "5. Dez 2026",
+    "datum_raw": "2026-12-05T17:00:00+01:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
     "titel": "Christmas Special mit Konzert",
