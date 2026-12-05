@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Hückeswagener Hüttenzauber ",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T13:00:00+01:00",
-    "ort": "Bahnhofstraße/Islandstraße, 42499 Hückeswagen",
-    "preis": "",
-    "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
-  },
-  {
-    "titel": "Nikolausfahrt des Bergischen Löwen",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T13:15:00+01:00",
-    "ort": "Eisenbahnmuseum Dieringhausen, Hohler Straße 2, 51645 Gummersbach",
-    "preis": "ab 29 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
-  },
-  {
     "titel": "Kunstausstellung Haus der Kunst",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T14:00:00+01:00",
@@ -128,6 +108,26 @@
     "link": "https://www.schauspielhaus-bergneustadt.de/",
     "quelle": "Das Bergische",
     "teaser": "Haben Sie auch schon einmal vor dem Umkleidekabinenspiegel über das Leben nachgedacht? Sind Sie followersüchtig? Wenn Sie von einem gutaussehenden Radfahrer, fast über den Haufen gefahren - und anschließend zum Essen ein"
+  },
+  {
+    "titel": "Nikolausfahrt des Bergischen Löwen",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T09:15:00+01:00",
+    "ort": "Eisenbahnmuseum Dieringhausen, Hohler Straße 2, 51645 Gummersbach",
+    "preis": "ab 29 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
+  },
+  {
+    "titel": "Hückeswagener Hüttenzauber ",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T11:00:00+01:00",
+    "ort": "Bahnhofstraße/Islandstraße, 42499 Hückeswagen",
+    "preis": "",
+    "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
+    "quelle": "Das Bergische",
+    "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
   },
   {
     "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
