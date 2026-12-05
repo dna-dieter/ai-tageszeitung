@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Kunstausstellung Haus der Kunst",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T14:00:00+01:00",
-    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
-  },
-  {
-    "titel": "Wintermarkt im Dörspetal",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T14:00:00+01:00",
-    "ort": "Waldheim Dörspetal, An der Dörspe 22, 51702 Bergneustadt",
-    "preis": "",
-    "link": "https://www.waldheim-doerspetal.de/veranstaltungen/wintermarkt261205",
-    "quelle": "Das Bergische",
-    "teaser": "Am zweiten Adventswochenende öffnen wir die Türen unseres Wintermarkt im Waldheim Dörspetal. Freuen Sie sich auf Honig, Marmeladen, Schmuck, Keramik, winterliche Dekoration, Holzarbeiten und vieles mehr – liebevoll gefer"
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T15:00:00+01:00",
@@ -140,6 +120,16 @@
     "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
   },
   {
+    "titel": "Wintermarkt im Dörspetal",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T11:00:00+01:00",
+    "ort": "Waldheim Dörspetal, An der Dörspe 22, 51702 Bergneustadt",
+    "preis": "",
+    "link": "https://www.waldheim-doerspetal.de/veranstaltungen/wintermarkt261205",
+    "quelle": "Das Bergische",
+    "teaser": "Am zweiten Adventswochenende öffnen wir die Türen unseres Wintermarkt im Waldheim Dörspetal. Freuen Sie sich auf Honig, Marmeladen, Schmuck, Keramik, winterliche Dekoration, Holzarbeiten und vieles mehr – liebevoll gefer"
+  },
+  {
     "titel": "Kunst- und Kunsthandwerkermarkt in der 3H",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T11:00:00+01:00",
@@ -188,6 +178,16 @@
     "link": "https://www.achseradwagen.de/index.php?id=3",
     "quelle": "Das Bergische",
     "teaser": "Im Museum findet eine Schmiedevorführung statt."
+  },
+  {
+    "titel": "Kunstausstellung Haus der Kunst",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T14:00:00+01:00",
+    "ort": "Haus der Kunst, Jakob-Engels-Strasse 2, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Jeanette de Payebrune Malerei Eröffnung: 08.11.2026, 15:00 Uhr, Haus der Kunst Öffnungszeiten: donnerstags: 16:00-18:00 Uhr samstags und sonntags: 14:00-17:00 Uhr Veranstalter: Kunstverein Nümbrecht e.V. Veranstaltungsor"
   },
   {
     "titel": "Familienkonzert zum Mitsingen in Eckenhagen",

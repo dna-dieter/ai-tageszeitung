@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt auf Gut Hungenbach",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T14:00:00+01:00",
-    "ort": "Gut Hungenbach, Hungenbach 12, 51515 Kürten",
-    "preis": "",
-    "link": "http://www.gut-hungenbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Im romantischen Ambiente des Gut Hungenbach entfaltet sich an zwei Adventswochenenden ein Weihnachtsmarkt voller Magie. Handverlesene Stände, weihnachtliche Kostbarkeiten und liebevoll zubereitete Spezialitäten laden zum"
-  },
-  {
-    "titel": "Winterzauber am Golfplatz Lüderich",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T14:00:00+01:00",
-    "ort": "Golfclub Am Lüderich, Am Golfplatz 1, 51491 Overath",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Es gibt viele unterschiedliche Aussteller damit für jeden was dabei ist. Der Weihnachtsmarkt findet rund um die Panorama Schirmbar statt. Und am 06. Dezember kommt mittags auch der Nikolaus."
-  },
-  {
     "titel": "Weihnachtsmarkt: Ä Tännschen please!",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T15:00:00+01:00",
@@ -88,6 +68,16 @@
     "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
     "quelle": "Das Bergische",
     "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
+  },
+  {
+    "titel": "Weihnachtsmarkt auf Gut Hungenbach",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T11:00:00+01:00",
+    "ort": "Gut Hungenbach, Hungenbach 12, 51515 Kürten",
+    "preis": "",
+    "link": "http://www.gut-hungenbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Im romantischen Ambiente des Gut Hungenbach entfaltet sich an zwei Adventswochenenden ein Weihnachtsmarkt voller Magie. Handverlesene Stände, weihnachtliche Kostbarkeiten und liebevoll zubereitete Spezialitäten laden zum"
   },
   {
     "titel": "Märchenwald Winterzauber",
