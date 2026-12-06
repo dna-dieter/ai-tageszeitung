@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nikolausfahrt des Bergischen Löwen",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T09:15:00+01:00",
-    "ort": "Eisenbahnmuseum Dieringhausen, Hohler Straße 2, 51645 Gummersbach",
-    "preis": "ab 29 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
-  },
-  {
     "titel": "Hückeswagener Hüttenzauber ",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T11:00:00+01:00",
@@ -98,6 +88,16 @@
     "link": "https://www.achseradwagen.de/index.php?id=3",
     "quelle": "Das Bergische",
     "teaser": "Im Museum findet eine Schmiedevorführung statt."
+  },
+  {
+    "titel": "Nikolausfahrt des Bergischen Löwen",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T13:15:00+01:00",
+    "ort": "Eisenbahnmuseum Dieringhausen, Hohler Straße 2, 51645 Gummersbach",
+    "preis": "ab 29 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Sonderfahrt mit der Dampflok \"Waldbröl\" vom Eisenbahnmuseum Dieringhausen nach Engelskirchen und zurück. Buchung nur über www.eisenbahnmuseum-dieringhausen.de. Auf dieser Seite findest Du auch immer die neuesten Informat"
   },
   {
     "titel": "Kunstausstellung Haus der Kunst",
