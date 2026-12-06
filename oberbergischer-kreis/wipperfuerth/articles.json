@@ -1,5 +1,22 @@
 [
   {
+    "id": "ab4f5c686638",
+    "title": "Marienheide: Einbruch in Einfamilienhaus – dazu drei weitere Polizeimeldungen",
+    "summary": "Unbekannte sind in Marienheide in ein Einfamilienhaus, in Wiehl in zwei Mietwohnungen und in Bergneustadt in einen Supermarkt eingebrochen. In Gummersbach wurde einer 80-Jährigen die Geldbörse gestohlen.",
+    "link": "https://www.news-on-tour.de/347855/marienheide-einbruch-heizraum/",
+    "published": "Sun, 06 Dec 2026 10:39:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wiehl",
+      "marienheide",
+      "bergneustadt",
+      "gummersbach",
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-06T12:18:00.930017",
+    "feed_kommunen": []
+  },
+  {
     "id": "8637ecf4016c",
     "title": "Gibt es weiße Weihnachten in Oberberg? Wetterexperten ordnen ein – seit 15 Jahren kein Schnee zum Fest",
     "summary": "Die letzte weiße Weihnacht in Oberberg gab es 2010, seitdem wurde an Weihnachten kein Schnee gemessen. Was DWD-Daten aus Wipperfürth, Lindlar, Eckenhagen und Morsbach zeigen und wie Meteorologen die Chancen für 2026 einschätzen.",
@@ -125,21 +142,6 @@
       "lindlar"
     ],
     "fetched": "2026-12-03T13:17:22.293978",
-    "feed_kommunen": []
-  },
-  {
-    "id": "88de48e8fb74",
-    "title": "Marienheide: Knallkörper beschädigt Briefkasten – dazu drei weitere Polizeimeldungen",
-    "summary": "Vier Polizeimeldungen: In Marienheide beschädigte ein Knallkörper einen Briefkasten. Dazu ein Einbruch in Wiehl, ein Ladendiebstahl in Marienheide und ein Handtaschenraub in Wipperfürth.",
-    "link": "https://www.news-on-tour.de/347330/marienheide-briefkasten-knallkoerper/",
-    "published": "Tue, 01 Dec 2026 12:34:45 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "wipperfuerth",
-      "marienheide",
-      "wiehl"
-    ],
-    "fetched": "2026-12-01T14:17:22.183749",
     "feed_kommunen": []
   },
   {

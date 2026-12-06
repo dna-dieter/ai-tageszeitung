@@ -1,5 +1,88 @@
 [
   {
+    "id": "d7ef78c86603",
+    "title": "Ein Platz für Erinnerung, Liebe und Verbundenheit",
+    "summary": "Morsbach – In diesem Jahr gibt es zum ersten Mal einen Sternenkinder-Weihnachtsbaum am evangelischen Gemeindehaus in Holpe.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/ein-platz-f--r-erinnerung--liebe-und-verbundenheit-a-141460",
+    "published": "Sun, 06 Dec 2026 12:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-06T12:18:07.307514",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b170fea49af6",
+    "title": "Gummersbach: Auslosung – VfL trifft in den Play-offs auf TTH Holstebro",
+    "summary": "Der VfL Gummersbach trifft in den Play-offs der EHF European League auf TTH Holstebro. Als Gruppensieger hat er im Rückspiel Heimrecht.",
+    "link": "https://www.news-on-tour.de/347859/gummersbach-auslosung-holstebro/",
+    "published": "Sun, 06 Dec 2026 11:05:20 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-06T12:18:00.929794",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c670804f9f8b",
+    "title": "Nümbrecht schafft die nächste Sensation: Sieg beim Tabellenführer",
+    "summary": "Oberberg – Die Handballerinnen des SSV Nümbrecht besiegen nach der TSV Bonn rrh. auch den nächsten Tabellenführer der Regionalliga – Der HC Gelpe/Strombach sammelt wichtige Punkte im Kampf um den Klassenerhalt – Die HBD Löwen verlieren nach einer Aufholjagd knapp gegen Weiden.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbfrl---------a-141430",
+    "published": "Sun, 06 Dec 2026 11:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-06T12:18:07.307781",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ab4f5c686638",
+    "title": "Marienheide: Einbruch in Einfamilienhaus – dazu drei weitere Polizeimeldungen",
+    "summary": "Unbekannte sind in Marienheide in ein Einfamilienhaus, in Wiehl in zwei Mietwohnungen und in Bergneustadt in einen Supermarkt eingebrochen. In Gummersbach wurde einer 80-Jährigen die Geldbörse gestohlen.",
+    "link": "https://www.news-on-tour.de/347855/marienheide-einbruch-heizraum/",
+    "published": "Sun, 06 Dec 2026 10:39:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wiehl",
+      "marienheide",
+      "bergneustadt",
+      "gummersbach",
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-06T12:18:00.930017",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4793f9b7ce43",
+    "title": "Was lange währt: Neues LF 10 für die Löschgruppe Bierenbachtal",
+    "summary": "Nümbrecht – Nach mehr als vier Jahren ab der Auftragsvergabe nahm die Löschgruppe Bierenbachtal, als Teil der Freiwilligen Feuerwehr Nümbrecht, gestern das neue Löschgruppenfahrzeug LF10 offiziell in Dienst.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/was-lange-w--hrt--neues-lf----f--r-die-l--schgruppe-bierenbachtal-a-141459",
+    "published": "Sun, 06 Dec 2026 11:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-06T12:18:07.308143",
+    "feed_kommunen": []
+  },
+  {
+    "id": "adbe7a30da7a",
+    "title": "Fußball: Diverse Absagen trudeln ein",
+    "summary": "Oberberg – Aufgrund der niedrigen Temperaturen droht den Fußballligen auch an diesem Sonntag ein reduziertes Programm - Schönenbach und Frielingsdorf spielen nicht - Kreisliga A-Topduell fällt aus (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/die-ersten-absagen-trudeln-einfff-a-141457",
+    "published": "Sun, 06 Dec 2026 11:20:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar",
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-06T12:18:07.308344",
+    "feed_kommunen": []
+  },
+  {
     "id": "f0eb04373518",
     "title": "Eingeklemmtes Pony war binnen Minuten befreit",
     "summary": "Wiehl - In Börnhausen hatte sich ein Pferd zwischen Mauer und geparktem Auto verkeilt und wurde augenscheinlich unverletzt seiner Besitzerin übergeben.",
@@ -10,19 +93,6 @@
       "wiehl"
     ],
     "fetched": "2026-12-06T11:18:01.742586",
-    "feed_kommunen": []
-  },
-  {
-    "id": "c08207063190",
-    "title": "Fußball: Die ersten Absagen trudeln ein",
-    "summary": "Oberberg – Aufgrund der niedrigen Temperaturen droht den Fußballligen auch an diesem Sonntag ein reduziertes Programm.",
-    "link": "http://www.oberberg-aktuell.de/fussball/die-ersten-absagen-trudeln-einfff-a-141457",
-    "published": "Sun, 06 Dec 2026 10:45:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-12-06T11:18:01.742741",
     "feed_kommunen": []
   },
   {
@@ -446,7 +516,8 @@
     "published": "Fri, 04 Dec 2026 17:45:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "gummersbach"
+      "gummersbach",
+      "wiehl"
     ],
     "fetched": "2026-12-04T18:19:58.716519",
     "feed_kommunen": []
@@ -2602,21 +2673,6 @@
       "gummersbach"
     ],
     "fetched": "2026-12-01T14:17:22.183629",
-    "feed_kommunen": []
-  },
-  {
-    "id": "88de48e8fb74",
-    "title": "Marienheide: Knallkörper beschädigt Briefkasten – dazu drei weitere Polizeimeldungen",
-    "summary": "Vier Polizeimeldungen: In Marienheide beschädigte ein Knallkörper einen Briefkasten. Dazu ein Einbruch in Wiehl, ein Ladendiebstahl in Marienheide und ein Handtaschenraub in Wipperfürth.",
-    "link": "https://www.news-on-tour.de/347330/marienheide-briefkasten-knallkoerper/",
-    "published": "Tue, 01 Dec 2026 12:34:45 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "wipperfuerth",
-      "marienheide",
-      "wiehl"
-    ],
-    "fetched": "2026-12-01T14:17:22.183749",
     "feed_kommunen": []
   },
   {
