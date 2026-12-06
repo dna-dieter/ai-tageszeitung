@@ -1,15 +1,5 @@
 [
   {
-    "titel": "„Femme fatale“ mit dem Cirque Buffon",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T19:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
     "titel": "Altenberger Adventsmarkt 2026",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T10:00:00+01:00",
@@ -138,6 +128,16 @@
     "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/8488?date=2026-04-05&date_id=79344",
     "quelle": "Das Bergische",
     "teaser": "Die Papiermacherkinder Gertrud und Johann Berg wohnen und arbeiten in der Papiermühle. Wie leben sie und welche Arbeiten müssen sie in der Mühle verrichten? Im Anschluss an die Führung kann jeder einen Bogen Papier schöp"
+  },
+  {
+    "titel": "„Femme fatale“ mit dem Cirque Buffon",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T18:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
     "titel": "Wandern & Workout",
