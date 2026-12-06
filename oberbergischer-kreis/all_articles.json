@@ -1,5 +1,46 @@
 [
   {
+    "id": "cba9db7562ea",
+    "title": "Klare Sache im Kellerduell: Lindlar nach Kantersieg überm Strich",
+    "summary": "Oberberg - Der TuS Lindlar feiert gegen Schlusslicht Flittard ein Schützenfest - Wipperfürth mit dramatischem Remis in Leverkusen - Hohkeppel II punktet dreifach (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/bezirksliga---------a-141456",
+    "published": "Sun, 06 Dec 2026 19:08:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth",
+      "lindlar"
+    ],
+    "fetched": "2026-12-06T19:17:47.246514",
+    "feed_kommunen": []
+  },
+  {
+    "id": "810917b74f41",
+    "title": "Paschalakis schockt den Primus: Erste Niederlage für Wipperfeld",
+    "summary": "Oberberg – Staffel 2: Der Tabellenführer nutzt gegen Ermis seine Chancen nicht und wird bestraft - Kälte-Sparprogramm in der Staffel 3: Nur zwei Partien werden zu Ende gebracht, dabei sorgt Schnellenbach für die nächste Überraschung und liegt jetzt an der Spitze - 'Sportsbar Lutter' präsentiert die Kreisliga B (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/opak-und-provenzano-retten-svf-reserve-einen-punkt-a-141362",
+    "published": "Sun, 06 Dec 2026 18:55:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten",
+      "lindlar"
+    ],
+    "fetched": "2026-12-06T19:17:47.246947",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b7a77a156e12",
+    "title": "Gummersbach: Einladung zum 25. Neujahrsturnier im Tischtennis",
+    "summary": "Das 25. Dümmlinghauser Neujahrsturnier findet am 2. und 3. Januar 2027 in Gummersbach-Bernberg statt. Gespielt wird in vier Klassen bis 1.800 Q-TTR, Meldeschluss ist am 1. Januar um 18 Uhr.",
+    "link": "https://www.news-on-tour.de/347878/gummersbach-neujahrsturnier-tischtennis/",
+    "published": "Sun, 06 Dec 2026 17:24:35 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-06T19:17:40.655667",
+    "feed_kommunen": []
+  },
+  {
     "id": "ae44a7e103de",
     "title": "Wiehl überwindet Auswärtsfluch und deklassiert dezimierten 1. FC Spich",
     "summary": "Oberberg – Der FV Wiehl hat den ersten Saisonsieg in der Fremde eingefahren - und der fiel am Ende gegen einen durch zwei Platzverweise geschwächten Gegner deutlich aus - Nümbrecht bleibt in der Erfolgsspur - Die Sparkasse Gummersbach präsentiert die Landesliga.",
@@ -35,7 +76,10 @@
     "published": "Sun, 06 Dec 2026 16:40:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "lindlar"
+      "lindlar",
+      "bergneustadt",
+      "marienheide",
+      "wiehl"
     ],
     "fetched": "2026-12-06T17:17:45.629056",
     "feed_kommunen": []
@@ -1301,20 +1345,6 @@
       "gummersbach"
     ],
     "fetched": "2026-12-04T07:17:30.415134",
-    "feed_kommunen": []
-  },
-  {
-    "id": "bac9d24bc5c7",
-    "title": "Opak und Provenzano retten SVF-Reserve einen Punkt",
-    "summary": "Oberberg – Staffel 2: Frielingsdorf II holt in vorverlegter Begegnung gegen Dürscheid einen Zwei-Tore-Rückstand auf - 'Sportsbar Lutter' präsentiert die Kreisliga B.",
-    "link": "http://www.oberberg-aktuell.de/fussball/opak-und-provenzano-retten-svf-reserve-einen-punkt-a-141362",
-    "published": "Thu, 03 Dec 2026 22:24:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "lindlar",
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-12-03T23:17:35.923139",
     "feed_kommunen": []
   },
   {

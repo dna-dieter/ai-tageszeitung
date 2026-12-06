@@ -1,45 +1,5 @@
 [
   {
-    "titel": "Hückeswagener Hüttenzauber ",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+01:00",
-    "ort": "Bahnhofstraße/Islandstraße, 42499 Hückeswagen",
-    "preis": "",
-    "link": "https://www.hueckeswagen.de/regional/veranstaltungen/detail-900000976-37660.html",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr wird der Verein „Wir sind Hückeswagen“ wieder den beliebten Hüttenzauber am zweiten Adventswochenende veranstalten. Leider steht der schöne Schlossplatz mit dem stimmungsvollen Ambiente des Schlosses "
-  },
-  {
-    "titel": "Stimmungsvoller Wiehler Weihnachtsmarkt",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+01:00",
-    "ort": "Rathaus Wiehl, Bahnhofstr. 1, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.wiehl.de/aktuelles/nachrichten/9621-stimmungsvoller-wiehler-weihnachtsmarkt.html",
-    "quelle": "Das Bergische",
-    "teaser": "Auf dem Rathausplatz im Zentrum bilden Holzhütten ein eigenes kleines Weihnachtsdorf. Neben Händlerinnen und Händlern sind auch viele Wiehler Vereine mit von der Partie und laden ein zu weihnachtlichen Leckereien. Ein Ki"
-  },
-  {
-    "titel": "Wintermarkt im Dörspetal",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+01:00",
-    "ort": "Waldheim Dörspetal, An der Dörspe 22, 51702 Bergneustadt",
-    "preis": "",
-    "link": "https://www.waldheim-doerspetal.de/veranstaltungen/wintermarkt261205",
-    "quelle": "Das Bergische",
-    "teaser": "Am zweiten Adventswochenende öffnen wir die Türen unseres Wintermarkt im Waldheim Dörspetal. Freuen Sie sich auf Honig, Marmeladen, Schmuck, Keramik, winterliche Dekoration, Holzarbeiten und vieles mehr – liebevoll gefer"
-  },
-  {
-    "titel": "Kunst- und Kunsthandwerkermarkt in der 3H",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+01:00",
-    "ort": "3H - Hubertus-Halle-Hülsenbusch, Zur Gummershardt 8, 51647 Gummersbach",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Am zweiten Tag des Christmas-Specials starten wir ab 11 Uhr. Der Kunst- und Kunsthandwerkmarkt erweitert sich dann um zusätzliche weitere Aussteller, die am Samstag nicht mehr in die aufgeteilte Halle gepasst hätten. Es "
-  },
-  {
     "titel": "Winterdorf Gummersbach",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T12:00:00+01:00",
@@ -418,5 +378,25 @@
     "link": "https://www.halle32.de/programm/jazzrausch-bigband-euphoria-1338/",
     "quelle": "Das Bergische",
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
+  },
+  {
+    "titel": "Don Quijote nach Miguel de Cervantes",
+    "datum": "17. Feb 2027",
+    "datum_raw": "2027-02-17T20:00:00+01:00",
+    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
+    "preis": "ab 19 €",
+    "link": "https://www.halle32.de/programm/don-quijote-nach-miguel-de-cervantes-1315/",
+    "quelle": "Das Bergische",
+    "teaser": "In dieser furiosen Fantasiekomödie nach Miguel de Cervantes inszeniert Jakob Nolte Don Quijote und Sancho Panza als zwei Schauspieler, die zwischen Dichtung und Wirklichkeit kämpfen. Don Quijote streitet für Ritterehre, "
+  },
+  {
+    "titel": "Max und Moritz: Sie sind wieder da! Frei nach Wilhelm Busch",
+    "datum": "18. Feb 2027",
+    "datum_raw": "2027-02-18T16:00:00+01:00",
+    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
+    "preis": "ab 9 €",
+    "link": "https://www.halle32.de/programm/max-und-moritz-sie-sind-wieder-da-frei-nach-wilhelm-busch-1312/",
+    "quelle": "Das Bergische",
+    "teaser": "Die Lausbuben Max und Moritz – die sich jetzt supermodern M & M nennen – bringen die Welt von Wilhelm Busch in diesem Musiktheater gehörig durcheinander. Das Heilige Huhn regiert, Regeln gibt es für sie kaum, denn M & M "
   }
 ]
