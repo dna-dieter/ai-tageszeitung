@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Winterdorf Gummersbach",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T12:00:00+01:00",
-    "ort": "Steinmüllerallee, 51643 Gummersbach",
-    "preis": "",
-    "link": "http://www.winterdorf-gummersbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
-  },
-  {
-    "titel": "Manufaktur Winterland",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T12:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
-    "titel": "Weihnachtsmarkt der Ev. Kirchengemeinde Gummersbach",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T12:00:00+01:00",
-    "ort": "Evangelische Kirchengemeinde Gummersbach, Von-Steinen-Str. 2, 51643 Gummersbach",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Ein Höhepunkt im Gemeindeleben der Ev. Kirchengemeinde Gummersbach ist der alljährliche Weihnachtsmarkt vor der Kirche und im Gemeindehaus, dieses Jahr vom 4.-6. Dezember, am zweiten Adventswochenende. Neben einem reichh"
-  },
-  {
     "titel": "Schmiedevorführung im Museum Achse, Rad und Wagen",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T13:00:00+01:00",
@@ -70,6 +40,16 @@
     "teaser": "Am 6. Dezember 2026 laden die Kur- & Touristinfo Reichshof, das Kammerorchester des Kulturtreff Waldbröl und die Evangelische Jugend der Kirchengemeinde um 17:00 Uhr in die Evangelische Barockkirche Eckenhagen zum advent"
   },
   {
+    "titel": "Winterdorf Gummersbach",
+    "datum": "7. Dez 2026",
+    "datum_raw": "2026-12-07T12:00:00+01:00",
+    "ort": "Steinmüllerallee, 51643 Gummersbach",
+    "preis": "",
+    "link": "http://www.winterdorf-gummersbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "8. Dez 2026",
     "datum_raw": "2026-12-08T11:00:00+02:00",
@@ -98,6 +78,16 @@
     "link": "https://www.halle32.de/programm/heimsuchung-abiturstueck-nach-jenny-erpenbeck-1311/",
     "quelle": "Das Bergische",
     "teaser": "Nach dem zeitgenössischen Roman von Jenny Erpenbeck: An einem Brandenburger See entfalten sich generationenübergreifende Geschichten von 1906 bis 2002. Die Hausbewohner erleben Krieg, DDR und Wiedervereinigung, jeder mit"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "10. Dez 2026",
+    "datum_raw": "2026-12-10T17:30:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Nümbrechter Budenzauber ",
@@ -398,5 +388,15 @@
     "link": "https://www.halle32.de/programm/max-und-moritz-sie-sind-wieder-da-frei-nach-wilhelm-busch-1312/",
     "quelle": "Das Bergische",
     "teaser": "Die Lausbuben Max und Moritz – die sich jetzt supermodern M & M nennen – bringen die Welt von Wilhelm Busch in diesem Musiktheater gehörig durcheinander. Das Heilige Huhn regiert, Regeln gibt es für sie kaum, denn M & M "
+  },
+  {
+    "titel": "70-90er Rockparty in der PM1, Nümbrecht.",
+    "datum": "27. Feb 2027",
+    "datum_raw": "2027-02-27T19:00:00+01:00",
+    "ort": "Homburger Papiermühle, PM1, Homburger Papiermühle 1, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Nach der tollen Party im Oktober 26 geht es weiter mit Vol.6! Abwechslungsreicher und teils spezieller Mix aus 70s-90s Classicrock (wozu auch Balladen u. Melodicrock gehören), kultigen Songs, ein paar Ausflügen in die 60"
   }
 ]
