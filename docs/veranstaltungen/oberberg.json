@@ -40,16 +40,6 @@
     "teaser": "Am zweiten Tag des Christmas-Specials starten wir ab 11 Uhr. Der Kunst- und Kunsthandwerkmarkt erweitert sich dann um zusätzliche weitere Aussteller, die am Samstag nicht mehr in die aufgeteilte Halle gepasst hätten. Es "
   },
   {
-    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+02:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
-  },
-  {
     "titel": "Winterdorf Gummersbach",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T12:00:00+01:00",
@@ -118,6 +108,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Am 6. Dezember 2026 laden die Kur- & Touristinfo Reichshof, das Kammerorchester des Kulturtreff Waldbröl und die Evangelische Jugend der Kirchengemeinde um 17:00 Uhr in die Evangelische Barockkirche Eckenhagen zum advent"
+  },
+  {
+    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
+    "datum": "8. Dez 2026",
+    "datum_raw": "2026-12-08T11:00:00+02:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
     "titel": "Dorfkino in der 3H",
