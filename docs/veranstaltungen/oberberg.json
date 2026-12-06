@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nachts im Museum",
-    "datum": "5. Dez 2026",
-    "datum_raw": "2026-12-05T17:00:00+01:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
-  },
-  {
     "titel": "SSV Weihnachtsmarkt",
     "datum": "5. Dez 2026",
     "datum_raw": "2026-12-05T18:00:00+01:00",
@@ -80,16 +70,6 @@
     "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T12:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
     "titel": "Winterdorf Gummersbach",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T12:00:00+01:00",
@@ -98,6 +78,16 @@
     "link": "http://www.winterdorf-gummersbach.de/",
     "quelle": "Das Bergische",
     "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T12:00:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Weihnachtsmarkt der Ev. Kirchengemeinde Gummersbach",
@@ -190,16 +180,6 @@
     "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
   },
   {
-    "titel": "Die gemütliche Kurzstrecke",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T14:00:00+01:00",
-    "ort": "Eissporthalle Wiehl, Mühlenstraße 23, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "einfache Wege, ca. 4-5 km Schlusseinkehr: möglich Veranstalter: SGV Abteilung Homburger Land Treffpunkt: 14:00 Uhr Wiehl, Parkplatz Vorderbereich Eissporthalle Wanderführer: Rosemarie Romboy"
-  },
-  {
     "titel": "Christkindmarkt Engelskirchen",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T14:00:00+01:00",
@@ -208,6 +188,16 @@
     "link": "http://www.engelskirchen.de/",
     "quelle": "Das Bergische",
     "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
+  },
+  {
+    "titel": "Die gemütliche Kurzstrecke",
+    "datum": "11. Dez 2026",
+    "datum_raw": "2026-12-11T14:00:00+01:00",
+    "ort": "Eissporthalle Wiehl, Mühlenstraße 23, 51674 Wiehl",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "einfache Wege, ca. 4-5 km Schlusseinkehr: möglich Veranstalter: SGV Abteilung Homburger Land Treffpunkt: 14:00 Uhr Wiehl, Parkplatz Vorderbereich Eissporthalle Wanderführer: Rosemarie Romboy"
   },
   {
     "titel": "Adventstreff Rathausplatz",
@@ -228,6 +218,16 @@
     "link": "http://www.reichshof.de/",
     "quelle": "Das Bergische",
     "teaser": "Die Kinder erwartet eine spannende Fackelwanderung mit Schnitzeljagd. Anschließend wird die Weihnachtsgeschichte gelesen und es gibt wärmenden Punsch und Spekulatius. Wanderführerin: Jasmin Kostrzewa Treffpunkt: Kur- & T"
+  },
+  {
+    "titel": "Nachts im Museum",
+    "datum": "11. Dez 2026",
+    "datum_raw": "2026-12-11T17:00:00+01:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
     "titel": "Lichterwanderung im Schlosswald",

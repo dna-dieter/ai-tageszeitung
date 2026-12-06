@@ -20,16 +20,6 @@
     "teaser": "Vom 4. bis 6. Dezember lädt der Verschönerungs- und Kulturverein Altenberg auch in diesem Jahr zu einem Besuch auf dem Altenberger Adventsmarkt ein. Der Duft von Glühwein und Lebkuchen, weihnachtlich dekorierte Buden und"
   },
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T11:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
     "datum": "6. Dez 2026",
     "datum_raw": "2026-12-06T11:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "https://www.schloss-eulenbroich.de/weihnachtsmarkt",
     "quelle": "Das Bergische",
     "teaser": "Wenn sich Schloss Eulenbroich in festlichen Lichterglanz hüllt und der Duft von Glühwein und frisch gebackenen Waffeln durch den Schlosshof zieht, beginnt eine der stimmungsvollsten Zeiten des Jahres. Am ersten und zweit"
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "6. Dez 2026",
+    "datum_raw": "2026-12-06T11:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "Weihnachtsmarkt auf Gut Hungenbach",
@@ -300,16 +300,6 @@
     "teaser": "Das Eifgenbachtal zählt völlig zu Recht zu den absoluten Glanzstücken im Bergischen Land. Mit seinem verwunschenen Charme und lauschigen Waldpfaden zieht uns das wunderschöne Bachtal nahe Altenberg sofort in seinen Bann."
   },
   {
-    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T14:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 29 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
-    "quelle": "Das Bergische",
-    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
-  },
-  {
     "titel": "Sunday Terrace Club Weihnachtsedition",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T14:00:00+01:00",
@@ -318,6 +308,16 @@
     "link": "http://www.hotel-zur-post.de/",
     "quelle": "Das Bergische",
     "teaser": "Freut euch auf einen gemütlichen Wintertag auf der Terrasse des Hotel Restaurant Zur Post in Odenthal. Mit winterlichen Gerichten und Snacks aus der Post-Küche, hausgemachtem Glühwein und weiteren heißen Getränken laden "
+  },
+  {
+    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T14:00:00+01:00",
+    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
+    "preis": "ab 29 €",
+    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
+    "quelle": "Das Bergische",
+    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
   },
   {
     "titel": "Der kleine Drache Kokosnuss reist um die Welt",
