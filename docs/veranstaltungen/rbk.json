@@ -1,15 +1,5 @@
 [
   {
-    "titel": "„Femme fatale“ mit dem Cirque Buffon",
-    "datum": "6. Dez 2026",
-    "datum_raw": "2026-12-06T18:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
     "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
     "datum": "7. Dez 2026",
     "datum_raw": "2026-12-07T11:00:00+01:00",
@@ -68,6 +58,16 @@
     "link": "https://www.puetz-roth.de/veranstaltung/koelsche-weihnacht-mit-paveier-freunde-3/",
     "quelle": "Das Bergische",
     "teaser": "Wir haben wieder unser “Wohnzimmer” erweitert: Um möglichst vielen von Ihnen den Besuch dieses Weihnachtskonzerts in besonderem Ambiente zu ermöglichen, findet es zum sechsten Mal in dem von uns weihnachtlich geschmückte"
+  },
+  {
+    "titel": "„Femme fatale“ mit dem Cirque Buffon",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T19:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
     "titel": "Kölsche Weihnacht",
