@@ -1,5 +1,88 @@
 [
   {
+    "id": "b69d9549d3a3",
+    "title": "Nostalgie in leerstehenden Ladenlokalen",
+    "summary": "Morsbach – Der Heimatverein stellt ab sofort großformatige historische Fotos aus – Projekt wird vom Land gefördert.",
+    "link": "http://www.oberberg-aktuell.de/morsbach/nostalgie-in-leerstehenden-ladenlokalen-a-141495",
+    "published": "Mon, 07 Dec 2026 15:04:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-07T15:17:51.997740",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d78ad820188e",
+    "title": "Remscheid: Steht die Kräwi jetzt vor dem Aus?",
+    "summary": "Die gemeinnützige Arbeit Remscheid kann Mitarbeiter und Rechnungen nicht mehr bezahlen. Dabei hat sie selbst eine Lösung parat.",
+    "link": "https://www.rga.de/lokales/remscheid/remscheid-steht-die-kraewi-jetzt-vor-dem-aus-BZCWWSKXUZGTRB5AJZSNJNAXBE.html",
+    "published": "Mon, 07 Dec 2026 15:00:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-07T15:17:47.715476",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "792403520e52",
+    "title": "Zusätzliches Schloss hält Einbrecher von Geschäft fern",
+    "summary": "Unbekannte haben in Bergneustadt versucht, in ein Bekleidungsgeschäft an der Kölner Straße einzubrechen. Ein zusätzliches Schloss verhinderte nach Angaben der Polizei, dass sie in die Räume gelangten. Der Vorfall ereignete sich in der Nacht von Sonntag auf Montag, 6. auf 7. Dezember. Die Unbekannten brachen die Seitentür des Geschäfts auf. Das Geschäft liegt gegenüber dem Rathausplatz. Hinweise ni",
+    "link": "https://www.rheinische-anzeigenblaetter.de/bergneustadt/c-blaulicht/zusaetzliches-schloss-haelt-einbrecher-von-geschaeft-fern_a384106",
+    "published": "Mon, 07 Dec 2026 14:59:44 +0100",
+    "source": "Rheinische Anzeigenblätter Oberberg",
+    "kommunen": [
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-07T15:17:52.938059",
+    "feed_kommunen": []
+  },
+  {
+    "id": "15015c89e4cd",
+    "title": "Unbekannte entleeren Feuerlöscher und nehmen sie mit",
+    "summary": "Unbekannte haben in der Turnhalle einer Schule in Reichshof Feuerlöscher entleert und anschließend mitgenommen. Der Reinigungsaufwand wird nach Angaben der Polizei auf einen niedrigen vierstelligen Betrag geschätzt. Die Unbekannten verschafften sich in der Nacht von Donnerstag auf Freitag, 3. auf 4. Dezember, Zugang zu der Halle an der Hahnbucher Straße. Dort nahmen sie die Feuerlöscher von den Wä",
+    "link": "https://www.rheinische-anzeigenblaetter.de/reichshof/c-blaulicht/unbekannte-entleeren-feuerloescher-und-nehmen-sie-mit_a384103",
+    "published": "Mon, 07 Dec 2026 14:51:10 +0100",
+    "source": "Rheinische Anzeigenblätter Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-07T15:17:52.938416",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b9f52b3c62a1",
+    "title": "Pfarrer-Schmitz-Gedenktafel verzögert sich",
+    "summary": "Bergneustadt – Impuls Kirchengemeinde Lieberhausen-Bergneustadt und Historischer Arbeitskreis des Heimatmuseum müssen sich noch auf endgültige Textfassung für die Gedenktafel einigen.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/pfarrer-schmitz-gedenktafel-verz--gert-sich-a-141506",
+    "published": "Mon, 07 Dec 2026 14:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-07T15:17:51.997930",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c6ce1b785895",
+    "title": "Wochenmarkt am 12.12. in der Oststraße",
+    "summary": "Hinweis zum Wochenmarkt: Aufgrund des Weihnachtsmarktes am Wochenende findet der Wochenmarkt am Samstag, 12.12.2026 in der Oststraße statt. Der Beitrag Wochenmarkt am 12.12. in der Oststraße erschien zuerst auf Radevormwald - Stadt auf der Höhe.",
+    "link": "https://www.radevormwald.de/wochenmarkt-am-12-12-in-der-oststrasse/",
+    "published": "Mon, 07 Dec 2026 13:39:21 +0000",
+    "source": "Stadt Radevormwald (offiziell)",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-07T15:18:00.615558",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "02829e80a422",
     "title": "Feuerlöscher in Turnhalle entleert",
     "summary": "Reichshof – Vandalen trieben an der Gesamtschule ihr Unwesen.",
@@ -61940,6 +62023,51 @@
       "wiehl"
     ],
     "fetched": "2026-12-07T12:17:58.271558",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "57b25c592d9d",
+    "title": "Pädagogische Fachkraft der Sozialen Arbeit/Sozialpädagogik gesucht",
+    "summary": "Bei der Stadt Wiehl ist zum nächstmöglichen Zeitpunkt für den Allgemeinen Sozialen Dienst (ASD) des Jugendamtes eine Stelle als pädagogische Fachkraft der Sozialen Arbeit/Sozialpädagogik (m/w/d) zu besetzen. Es handelt sich um eine unbefristete Vollzeitstelle. Eine Ausgestaltung der Stelle in Teilzeit ist möglich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9643-paedagogische-fachkraft-der-sozialen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T15:17:54.254837",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "246f4d2fb64e",
+    "title": "Sachbearbeitung für Wohngeld gesucht",
+    "summary": "Im Fachbereich Jugend & Soziales ist zum nächstmöglichen Zeitpunkt eine Stelle für die Sachbearbeitung Wohngeld (m/w/d) zu besetzen. Es handelt sich um eine unbefristete Teilzeitstelle mit 25,00 Std. wöchentlich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9642-sachbearbeitung-fuer-wohngeld-gesucht.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T15:17:54.255037",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3facab7dfb6c",
+    "title": "Sachbearbeiter/in für die zentrale Vergabestelle gesucht",
+    "summary": "Die Stadt Wiehl hat zum nächstmöglichen Zeitpunkt für den Fachbereich 1 - Innere Verwaltung eine / einen Sachbearbeiterin / Sachbearbeiter (m/w/d) für die zentrale Vergabestelle zu besetzen. Es handelt sich um eine unbefristete Vollzeitstelle. Eine Ausgestaltung der Stelle in Teilzeit ist möglich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9640-sachbearbeiter-in-fuer-die-zentrale.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T15:17:54.255269",
     "feed_kommunen": [
       "wiehl"
     ]
