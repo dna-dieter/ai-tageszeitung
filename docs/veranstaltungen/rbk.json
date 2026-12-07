@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Wandern & Workout",
-    "datum": "7. Dez 2026",
-    "datum_raw": "2026-12-07T12:30:00+02:00",
-    "ort": "Wanderparkplatz Eifgen, Eifgen 8, 42929 Wermelskirchen",
-    "preis": "ab 15 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
-  },
-  {
     "titel": "Refrather Weihnachtsdorf",
     "datum": "7. Dez 2026",
     "datum_raw": "2026-12-07T15:00:00+01:00",
@@ -288,6 +278,16 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=e689ace4-cdec-45c8-bb5a-e4831c019bb2&datum=13.12.2026",
     "quelle": "Das Bergische",
     "teaser": "Mit dem Original-Hörbuch-Sprecher Philipp Schepmann. Das Hörbuch szenisch gelesen und gespielt."
+  },
+  {
+    "titel": "Wandern & Workout",
+    "datum": "14. Dez 2026",
+    "datum_raw": "2026-12-14T12:30:00+02:00",
+    "ort": "Wanderparkplatz Eifgen, Eifgen 8, 42929 Wermelskirchen",
+    "preis": "ab 15 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
   },
   {
     "titel": "Zanders Zauber 2026",
