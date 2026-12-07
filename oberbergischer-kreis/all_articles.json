@@ -1,5 +1,33 @@
 [
   {
+    "id": "faec127b8829",
+    "title": "Einbruch inSporthalle",
+    "summary": "Zwischen Samstag (5. Dezember, 15.45 Uhr) und Sonntag (6. Dezember, 10.20 Uhr) sind Kriminelle in die Sporthalle eines Turn- und Sportvereins an der Hermannstraße eingedrungen.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/einbruch-insporthalle-PYTKQJ66MAKD5WHN5QUSYVKEWI.html",
+    "published": "Mon, 07 Dec 2026 12:02:53 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-07T12:17:50.373738",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "f38ccfc9d500",
+    "title": "Gemeinsam stark für den Nachwuchs",
+    "summary": "Lindlar – Die Town & Country Stiftung und die shs Gesellschaft für schlüsselfertiges Bauen mbH engagieren sich für Vereine und Kinder im Oberbergischen Kreis.",
+    "link": "http://www.oberberg-aktuell.de/hausbau/gemeinsam-stark-f--r-den-nachwuchs-a-141491",
+    "published": "Mon, 07 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-07T12:17:55.805653",
+    "feed_kommunen": []
+  },
+  {
     "id": "114def680330",
     "title": "Einbrecher stehlen Fernseher und Parfüm aus zwei Wohnungen",
     "summary": "Unbekannte sind in zwei Mietwohnungen eines Mehrfamilienhauses an der Bahnhofstraße in Wiehl eingebrochen. Dabei erbeuteten sie unter anderem einen Fernseher und Parfüm. Nach Angaben der Polizei öffneten die Einbrecher die Wohnungstüren gewaltsam. Die Taten ereigneten sich zwischen Samstag, 5. Dezember, 17.30 Uhr, und Sonntag, 3 Uhr. Aus einer Wohnung stahlen die Unbekannten eine Kaffeemaschine, e",
@@ -61798,6 +61826,36 @@
       "wiehl"
     ],
     "fetched": "2026-12-04T11:18:04.800353",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6c5ba318530d",
+    "title": "Live-Übersetzer für Leichte Sprache auf wiehl.de",
+    "summary": "Auf wiehl.de steht seit Kurzem ein KI-gestützter Live-Übersetzer bereit, der Inhalte mit nur einem Klick in Leichte oder Einfache Sprache überträgt – ein weiterer Schritt hin zur barrierefreien Stadt Wiehl.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9637-live_uebersetzer-fuer-leichte-sprache-auf.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T12:17:58.271295",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6b7015bbea53",
+    "title": "Weihnachts-Schaulaufen in der Eissporthalle",
+    "summary": "Zum Abschluss des Jubiläumsjahres „50 Jahre Eissporthalle Wiehl\" gibt es am 20. und 21. Dezember 2026 ein großes Weihnachtsschaulaufen. Präsentiert wird das Eislaufmärchen „Auf der Suche nach dem guten Stern\".",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9638-weihnachts_schaulaufen-in-der.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T12:17:58.271558",
     "feed_kommunen": [
       "wiehl"
     ]

@@ -330,6 +330,16 @@
     "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
   },
   {
+    "titel": "Feuer Zeremonie zur Wintersonnenwende",
+    "datum": "20. Dez 2026",
+    "datum_raw": "2026-12-20T18:00:00+01:00",
+    "ort": "SinnesWald, Wietsche 1, 42799 Leichlingen",
+    "preis": "",
+    "link": "http://www.sinneswald.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Gemeinsam das Licht willkommen heißen Ein Abend voller Wärme, Verbundenheit, Herzenswünsche und gemeinsamer Rituale. mit Lilli von Lilli‘s Coaching Wenn die Natur zur Ruhe kommt und wir uns auf die längste Nacht des Jahr"
+  },
+  {
     "titel": "Natale Italiano - Weihnachten zwischen Dolce Vita und Pop",
     "datum": "25. Dez 2026",
     "datum_raw": "2026-12-25T18:00:00+01:00",
@@ -410,6 +420,16 @@
     "teaser": "Wer Schottland, die schottische Kultur und Geschichte sowie die Schotten kennenlernen will, ist bei Erik Peters genau richtig. Der „Motorradreisende\" versteht es mit viel Humor und eindrucksvollen Bildern von der ersten "
   },
   {
+    "titel": "Zügig ins neue Jahr auf dem Bensberger Schlossweg",
+    "datum": "3. Jan 2027",
+    "datum_raw": "2027-01-03T10:00:00+01:00",
+    "ort": "Wanderparkplatz am Schloss Lerbach, Lerbacher Weg, 51465 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Rundwanderung ab Schloss Lerbach. Die schöne Wanderung führt uns über das Schloss Bensberg und Grube Cox durch den winterlichen Stadtwald.Wanderführer: Marcus AligTreffpunkt: 10:00 Wanderparkplatz Schloss Lerbach, Bergis"
+  },
+  {
     "titel": "Neujahrs-Matinée \"Neujahr im musikalischen Wien\"",
     "datum": "3. Jan 2027",
     "datum_raw": "2027-01-03T11:00:00+01:00",
@@ -428,6 +448,36 @@
     "link": "http://www.flat-creek-roses.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Square Dance Club „Flat Creek Roses“ besteht bereits seit 25 Jahren in Bergisch Gladbach und pflegt mit Begeisterung und viel Spaß die moderne Form des American-Squar-Dance. Square Dance ist ein in den USA entstanden"
+  },
+  {
+    "titel": "Gesundheitswandern im Lerbacher Wald",
+    "datum": "13. Jan 2027",
+    "datum_raw": "2027-01-13T14:00:00+01:00",
+    "ort": "Bushaltestelle Kreishaus, Am Rübezahlwald 7, 51469 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Leichte Rundwanderung ab Bergisch Gladbach-Heidkamp. Wir gehen auf naturnahen Wegen mit wenig Steigung, machen an Haltepunkten Beweglichkeitsübungen und vermitteln Wissenswertes rund um unsere Gesundheit. Wanderführer: B"
+  },
+  {
+    "titel": "Auf der Schwarzpulverroute zur Dhünntalsperre",
+    "datum": "14. Jan 2027",
+    "datum_raw": "2027-01-14T10:00:00+01:00",
+    "ort": "Wanderparkplatz Schöllerhof, Altenberger-Dom-Straße, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Entlang der malerischen Dhünn wandern wir über die spannende Schwarzpulverroute und durch das geheimnisvolle Linnefetal zur beeindruckenden Staumauer der Dhünntalsperre. Dort erwartet uns ein kurzer Stopp für die informa"
+  },
+  {
+    "titel": "Winterwanderung auf der Grenze zum Oberbergischen",
+    "datum": "16. Jan 2027",
+    "datum_raw": "2027-01-16T11:00:00+01:00",
+    "ort": "Haltestelle Olpe, Hauptstraße, 51515 Kürten",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Die kurzen Tage im Winter haben ihren eigenen Charme. Die Sonne steht tief, ihr Licht streift sanft über Hügel und typisch bergische Fachwerkhäuser. Die Bewegung an der frischen Luft tut gut, aktiviert unsere Abwehrkräft"
   },
   {
     "titel": "Bernhard Hatterscheid: True Crime Dinnershow",
@@ -468,6 +518,16 @@
     "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/#termine",
     "quelle": "Das Bergische",
     "teaser": "Zum fünften Mal heißt es: Bühne frei für die SHARPS – und wer sie schon einmal erlebt hat, weiß: Das ist keine normale Band, das ist eine Stimmungsexplosion! Mit ihren genialen Cover-Versionen aus Pop, Rock, Soul und Jaz"
+  },
+  {
+    "titel": "Winter im Linnefetal und an der Dhünntalsperre",
+    "datum": "24. Jan 2027",
+    "datum_raw": "2027-01-24T10:00:00+01:00",
+    "ort": "Wanderparkplatz Eichholzer Weg, Eichholzer Weg 42, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Diese abwechslungsreiche und reizvolle Tour verbindet die stil len, naturbelassenen Bachtäler des Bergischen Landes mit monumentaler Talsperren-Architektur. Im Januar zeigt sich die Natur hier oft von ihrer kargen, aber "
   },
   {
     "titel": "Multivisionsshow Norwegen",

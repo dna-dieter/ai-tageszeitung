@@ -6137,5 +6137,35 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "6c5ba318530d",
+    "title": "Live-Übersetzer für Leichte Sprache auf wiehl.de",
+    "summary": "Auf wiehl.de steht seit Kurzem ein KI-gestützter Live-Übersetzer bereit, der Inhalte mit nur einem Klick in Leichte oder Einfache Sprache überträgt – ein weiterer Schritt hin zur barrierefreien Stadt Wiehl.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9637-live_uebersetzer-fuer-leichte-sprache-auf.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T12:17:58.271295",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6b7015bbea53",
+    "title": "Weihnachts-Schaulaufen in der Eissporthalle",
+    "summary": "Zum Abschluss des Jubiläumsjahres „50 Jahre Eissporthalle Wiehl\" gibt es am 20. und 21. Dezember 2026 ein großes Weihnachtsschaulaufen. Präsentiert wird das Eislaufmärchen „Auf der Suche nach dem guten Stern\".",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9638-weihnachts_schaulaufen-in-der.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T12:17:58.271558",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]
