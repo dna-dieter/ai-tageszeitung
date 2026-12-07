@@ -1,5 +1,31 @@
 [
   {
+    "id": "05739b23e878",
+    "title": "Steuern, Parken, Radwege: Zwischen Sparmoral und Mehreinnahmen",
+    "summary": "Waldbröl – Der Stadtrat verabschiedet den Haushalt einstimmig – Zuvor hatten die Politiker über diverse Anträge diskutiert.",
+    "link": "http://www.oberberg-aktuell.de/politik/steuern-parken-radwege-zwischen-sparmoral-und-mehreinnahmen-a-141507",
+    "published": "Mon, 07 Dec 2026 15:40:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-07T16:19:11.223477",
+    "feed_kommunen": []
+  },
+  {
+    "id": "99187a353f4a",
+    "title": "Ninja-Bundesliga: 150 Athleten zum Saisonfinale in Gummersbach",
+    "summary": "Rund 150 Sportlerinnen und Sportler hangelten und sprangen in der Gummersbacher Eugen-Haas-Halle durch den Parcours der Ninja-Bundesliga.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/ninja-bundesliga-saisonfinale-in-gummersbach-ausgetragen-1434523",
+    "published": "Mon, 07 Dec 2026 15:15:29 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-07T16:19:09.857289",
+    "feed_kommunen": []
+  },
+  {
     "id": "b69d9549d3a3",
     "title": "Nostalgie in leerstehenden Ladenlokalen",
     "summary": "Morsbach – Der Heimatverein stellt ab sofort großformatige historische Fotos aus – Projekt wird vom Land gefördert.",
@@ -62068,6 +62094,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-07T15:17:54.255269",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "8d1b472692e6",
+    "title": "Sachbearbeiter/in für Wohngeld gesucht",
+    "summary": "Im Fachbereich Jugend & Soziales ist zum nächstmöglichen Zeitpunkt eine Stelle für die Sachbearbeitung Wohngeld (m/w/d) zu besetzen. Es handelt sich um eine unbefristete Teilzeitstelle mit 25,00 Std. wöchentlich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9642-sachbearbeiter-in-fuer-wohngeld-gesucht.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T16:19:14.267044",
     "feed_kommunen": [
       "wiehl"
     ]
