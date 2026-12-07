@@ -1,5 +1,45 @@
 [
   {
+    "id": "e4d40d468e03",
+    "title": "Charlotte Quidde glänzt einmal mehr im Wölfinnen-Kasten",
+    "summary": "Oberberg - Gelpe/Strombach II schickt Überruhr III mit einer Klatsche auf die Heimreise - Oberwiehl verliert nach schwacher erster Hälfte in Solingen - Wahlscheid holt gegen Witzhelden II die nächsten Punkte für den Klassenerhalt (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/handball/hbfvl---------a-141438",
+    "published": "Mon, 07 Dec 2026 12:35:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T13:17:43.328118",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c4f78a688b1c",
+    "title": "POL-GM: Feuerlöscher in Turnhalle entleert",
+    "summary": "Reichshof (ots) - In der Nacht von Donnerstag auf Freitag (3./4. Dezember) verschafften sich Unbekannte Zugang zur Turnhalle einer Schule in der Hahnbucher Straße. Dort nahmen sie die Feuerlöscher von den Wänden, entleerten diese auf dem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6405189",
+    "published": "Mon, 07 Dec 2026 12:30:00 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-07T13:17:42.311888",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b18090ee333c",
+    "title": "Nümbrechts Nachwuchs-Handballerinnen mit zwei Niederlagen binnen 24 Stunden",
+    "summary": "Oberberg – Auch der Akademienachwuchs des VfL Gummersbach bleibt am Wochenende punktlos.",
+    "link": "http://www.oberberg-aktuell.de/handball/n--mbrechts-nachwuchs-handballerinnen-mit-zwei-niederlagen-binnen----stunden-a-141500",
+    "published": "Mon, 07 Dec 2026 12:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-07T13:17:43.328244",
+    "feed_kommunen": []
+  },
+  {
     "id": "faec127b8829",
     "title": "Einbruch inSporthalle",
     "summary": "Zwischen Samstag (5. Dezember, 15.45 Uhr) und Sonntag (6. Dezember, 10.20 Uhr) sind Kriminelle in die Sporthalle eines Turn- und Sportvereins an der Hermannstraße eingedrungen.",
@@ -26,6 +66,21 @@
     ],
     "fetched": "2026-12-07T12:17:55.805653",
     "feed_kommunen": []
+  },
+  {
+    "id": "37f496d68876",
+    "title": "Das Rathaus Engelskirchen bleibt über die Feiertage geschlossen",
+    "summary": "Von Donnerstag, 24. Dezember 2026 bis einschließlich Samstag, 02. Januar 2027 bleibt das Rathaus geschlossen.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/das-rathaus-engelskirchen-bleibt-ueber-die-feiertage-geschlossen-900002327-23501.html?rubrik=900000003",
+    "published": "Mon, 07 Dec 2026 11:00:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-07T13:17:44.973515",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
   },
   {
     "id": "114def680330",
@@ -292,19 +347,6 @@
       "marienheide"
     ],
     "fetched": "2026-12-06T14:18:04.045085",
-    "feed_kommunen": []
-  },
-  {
-    "id": "6bf3b26734db",
-    "title": "Nächster Kantersieg für den Tabellenführer",
-    "summary": "Oberberg - Gelpe/Strombach II schickt Überruhr III mit einer Klatsche auf die Heimreise - Oberwiehl verliert nach schwacher erster Hälfte in Solingen.",
-    "link": "http://www.oberberg-aktuell.de/handball/hbfvl---------a-141438",
-    "published": "Sun, 06 Dec 2026 13:35:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "wiehl"
-    ],
-    "fetched": "2026-12-06T14:18:04.045234",
     "feed_kommunen": []
   },
   {
