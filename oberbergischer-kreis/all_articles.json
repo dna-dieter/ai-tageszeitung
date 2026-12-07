@@ -1,5 +1,100 @@
 [
   {
+    "id": "4802312bada9",
+    "title": "L 284: Ausfall einer Ampelanlage in Wipperfürth",
+    "summary": "Wipperfürth - Ampelanlage an der Kreuzung Gaulstraße/Ringstraße/Ostlandstraße aufgrund eines technischen Defekts am Steuergerät gerade vollständig außer Betrieb.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/l------ausfall-einer-ampelanlage-in-wipperf--rth-a-141516",
+    "published": "Mon, 07 Dec 2026 16:33:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-07T17:18:01.361017",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c4bf6f5386da",
+    "title": "Weihnachtsmarkt in Wiehl: Vereine setzen auf Ehrenamt",
+    "summary": "Am Tag des Ehrenamts profitieren Vereine vom Weihnachtsmarkt rund ums Rathaus, wo Eishockeyspieler, DRK und Tierschutz mitmachen.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/weihnachtsmarkt-in-wiehl-vereine-praesentieren-sich-am-rathaus-1434622",
+    "published": "Mon, 07 Dec 2026 16:25:12 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T17:17:59.718388",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ea8e6548a98b",
+    "title": "Gummersbacher Weihnachtsmarkt: Selbstgemachtes für die Abschlussfeier",
+    "summary": "Der Gummersbacher Weihnachtsmarkt lockte mit Lichterketten, Handgemachtem und Konzerten große und kleine Besucher in die Altstadt",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbacher-weihnachtsmarkt-lockt-besucher-in-die-altstadt-1434615",
+    "published": "Mon, 07 Dec 2026 16:23:23 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-07T17:17:59.718496",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ce2924ed957f",
+    "title": "Reichshof: Feuerlöscher in Turnhalle entleert – dazu zwei weitere Polizeimeldungen",
+    "summary": "In Reichshof entleerten Unbekannte nachts die Feuerlöscher einer Schulturnhalle, dazu ein Einbruch in Radevormwald und ein Einbruchsversuch in Bergneustadt.",
+    "link": "https://www.news-on-tour.de/347921/reichshof-feuerloescher-turnhalle/",
+    "published": "Mon, 07 Dec 2026 15:23:19 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "radevormwald",
+      "bergneustadt",
+      "reichshof"
+    ],
+    "fetched": "2026-12-07T17:17:53.587538",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e892413900b9",
+    "title": "Rentenberater Beul: Hilfe bei Erwerbsminderung und Antrag",
+    "summary": "Franz-Josef Beul berät seit 21 Jahren ehrenamtlich für die Deutsche Rentenversicherung und sorgt in Wipperfürth für Durchblick.",
+    "link": "https://www.ksta.de/region/oberberg/wipperfuerth/franz-josef-beul-bietet-rentenberatung-in-wipperfuerth-an-1434613",
+    "published": "Mon, 07 Dec 2026 16:21:21 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-07T17:17:59.718594",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8b58fb50f844",
+    "title": "Fotopoints, Mitsingkonzert und 44 Stände beim Weihnachtsmarkt",
+    "summary": "Er öffnet vom 11. bis 13. Dezember. Neben 44 Ständen, Musikprogramm und verkaufsoffenem Sonntag gibt es neue Fotopoints und eine Erweiterung entlang der Kaiserstraße.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/fotopoints-mitsingkonzert-und-44-staende-beim-weihnachtsmarkt-RLE3G6ATYAKD3DRI5EYAFRUTJI.html",
+    "published": "Mon, 07 Dec 2026 16:20:32 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-07T17:17:55.988205",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "1690ce3ff4ac",
+    "title": "Eingeklemmtes Pony: Feuerwehr befreit Pony in Börnhausen",
+    "summary": "Ein eingeklemmtes Pony wurde am Sonntag von Einsatzkräften aus Bielstein und Bomig in Börnhausen aus seiner misslichen Lage gerettet.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/boernhausen-feuerwehr-rettet-eingeklemmtes-pony-1434611",
+    "published": "Mon, 07 Dec 2026 16:19:12 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-07T17:17:59.718693",
+    "feed_kommunen": []
+  },
+  {
     "id": "05739b23e878",
     "title": "Steuern, Parken, Radwege: Zwischen Sparmoral und Mehreinnahmen",
     "summary": "Waldbröl – Der Stadtrat verabschiedet den Haushalt einstimmig – Zuvor hatten die Politiker über diverse Anträge diskutiert.",

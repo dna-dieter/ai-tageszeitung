@@ -1,5 +1,70 @@
 [
   {
+    "id": "697d1463c114",
+    "title": "Kürtener Ehrenamtsabend: Sportlerwahl feiert Premiere",
+    "summary": "Beim Kürtener Ehrenamtsabend gibt es eine Premiere: Erstmals zeichnet die Gemeinde auch ihre Sportler des Jahres aus.",
+    "link": "https://www.ksta.de/region/rhein-berg/kuerten/kuerten-ehrt-erstmals-sportler-des-jahres-beim-ehrenamtsabend-1434642",
+    "published": "Mon, 07 Dec 2026 16:35:42 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-07T17:16:30.760173",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6a3b41196b9f",
+    "title": "Plüschlöwen für Butscha: Bilderbuch macht Kindern Mut",
+    "summary": "Die Lions finanzieren 250 der Plüschtiere, die Overather Firma IDH das passende Bilderbuch, das Nikolaus Habers geschaffen hat.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach-verein-bringt-plueschloewen-nach-butscha-1434638",
+    "published": "Mon, 07 Dec 2026 16:34:08 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-07T17:16:30.760279",
+    "feed_kommunen": []
+  },
+  {
+    "id": "213c48909f30",
+    "title": "Wilde Debatte: Oberstufenkurs will Parkplatz-Chaos lösen",
+    "summary": "Aus einer Debatte über 45er-Autos entstand ein Plan für einen sicheren Schulweg, den Oberstufenschüler in Overath der Politik vorstellen.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-schueler-planen-sichereren-schulweg-am-cyriax-1434636",
+    "published": "Mon, 07 Dec 2026 16:32:01 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-07T17:16:30.760377",
+    "feed_kommunen": []
+  },
+  {
+    "id": "77c454c7ef9b",
+    "title": "Staus und Strahlen: Tausende strömen zum Altenberger Advent",
+    "summary": "Knapp 50 Stände und festlich illuminierte Bäume locken Tausende nach Altenberg – der große Ansturm sorgt für lange Staus auf den Zufahrten.",
+    "link": "https://www.ksta.de/region/rhein-berg/altenberger-advent-lockt-tausende-besucher-an-1434629",
+    "published": "Mon, 07 Dec 2026 16:29:29 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-07T17:16:30.760490",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2a3b098318f7",
+    "title": "Drohnen-Startplatz Hebborn: Anwohner wollen Tests stoppen",
+    "summary": "Anwohner kritisieren den Drohnen-Startplatz am Hebborner Kreuz scharf und fordern ein Ende der Testflüge – auch der CDU-Vorstoß stößt auf Kritik.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-anwohner-fordern-ende-der-drohnen-tests-1434624",
+    "published": "Mon, 07 Dec 2026 16:27:57 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-07T17:16:30.760607",
+    "feed_kommunen": []
+  },
+  {
     "id": "d4e61ce9ecb9",
     "title": "Betriebliche Nachhaltigkeitslotsen: Mitarbeitende für nachhaltiges Wirtschaften qualifizieren",
     "summary": "Nachhaltigkeit im Unternehmen voranbringen, Potenziale erkennen und konkrete Maßnahmen anstoßen – dabei unterstützt die Rheinisch-Bergische Wirtschaftsförderungsgesellschaft mbH (RBW) Unternehmen mit ihrer Weiterbildungsreihe „Betriebliche Nachhaltigkeitslotsen“ bereits seit November 2023. In fünf praxisorientierten Workshops erhalten Mitarbeitende das nötige Wissen, um Nachhaltigkeit im eigenen B",
@@ -38,6 +103,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-07T15:15:40.903859",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cf84215c3177",
+    "title": "„Sternenzauber in Witzhelden“: Vier Tage Weihnachtsstimmung für den guten Zweck",
+    "summary": "Vier Tage lang bot der Witzheldener Sternenzauber ein vielfältiges Programm. Im Fokus stand dabei das Engagement der zahlreichen Ehrenamtlichen.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/sternenzauber-in-witzhelden-weihnachtsmarkt-fuer-den-guten-zweck-1433657",
+    "published": "Mon, 07 Dec 2026 14:29:32 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-07T17:16:30.760726",
     "feed_kommunen": []
   },
   {
@@ -181,6 +259,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "413a0e58b923",
+    "title": "Bensberger Kita ZAK für Deutschen Lesepreis 2027 nominiert",
+    "summary": "Der Fröbel-Kindergarten und das Familienzentrum ZAK in Bensberg gehören zu den zehn bundesweit nominierten Einrichtungen für den Deutschen Lesepreis 2027. Mit einer eigenen Bücherei, mehrsprachigen Vorleseangeboten und kreativen Leseprojekten fördert die Kita die Sprachentwicklung und Beteiligung der Kinder. Zum Bundesweiten Vorlesetag besuchte Bürgermeister Marcel Kreutz die Einrichtung.",
+    "link": "https://in-gl.de/2026/12/06/bensberger-kita-zak-fuer-deutschen-lesepreis-2027-nominiert/",
+    "published": "Sun, 06 Dec 2026 17:01:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-07T17:15:52.488043",
+    "feed_kommunen": []
   },
   {
     "id": "2c274cc22b7d",
