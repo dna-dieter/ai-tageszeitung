@@ -1,5 +1,31 @@
 [
   {
+    "id": "4352ce83350e",
+    "title": "Aktion gegen Einsamkeit: In Esch muss an Heiligabend niemand allein bleiben",
+    "summary": "In Esch organisieren engagierte Bürger zum dritten Mal eine Weihnachtsfeier für Menschen, die das Fest sonst alleine verbringen müssten.",
+    "link": "https://www.ksta.de/koeln/chorweiler/esch-auweiler/esch-aktion-gemeinsam-statt-einsam-laedt-an-heiligabend-ein-1418100",
+    "published": "Mon, 07 Dec 2026 11:06:23 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-07T11:18:14.715741",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bbfb7122c679",
+    "title": "Stadt Köln erhält Richeza-Preis",
+    "summary": "7. Dezember 2026, 10:22Land NRW prämiert das Projekt \"Europe of Trust. Jugend für ein starkes Europa“",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/stadt-koeln-erhaelt-richeza-preis-1",
+    "published": "Mon, 07 Dec 2026 10:22:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-07T11:18:14.545882",
+    "feed_kommunen": []
+  },
+  {
     "id": "0980d92a1c04",
     "title": "Ohne Angst und Schrecken: Ruhepol Flughafen – Böllerfreie Zonen für Haustiere auch in Köln/Bonn",
     "summary": "Wo sonst Koffer entlang rollen und Reisende anstehen, ist zu Silvester viel Platz für Hunde. Damit schlägt zu Silvester gerade für kleine Flughäfen die Stunde.",
@@ -75,6 +101,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-07T05:18:48.495311",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3983a76cdb13",
+    "title": "Zwangsräumung: 91-Jährige soll ihre Wohnung in Köln-Lindenthal verlassen",
+    "summary": "Die 91-jährige Katharina Bolte muss laut Gerichtsbeschluss aus ihrer Wohnung ausziehen. Am Dienstag soll die Gerichtsvollzieherin kommen.",
+    "link": "https://www.ksta.de/koeln/lindenthal/lindenthal-veedel/91-jaehrige-soll-ihre-wohnung-in-koeln-lindenthal-verlassen-1434207",
+    "published": "Sun, 06 Dec 2026 18:30:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-07T11:18:14.715816",
     "feed_kommunen": []
   },
   {
