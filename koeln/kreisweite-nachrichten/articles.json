@@ -1,5 +1,57 @@
 [
   {
+    "id": "9edcdc519bbd",
+    "title": "Veedelsmarkt in Köln: Eine kleine Weihnachtsgeschichte aus Sürth",
+    "summary": "Ein ehemaliger Obdachloser hat auf dem Sürther Weihnachtsmarkt einen eigenen Stand erhalten, um seine Rückkehr in ein geregeltes Leben zu zeigen.",
+    "link": "https://www.ksta.de/koeln/rodenkirchen/suerth/suerther-weihnachtsmarkt-ermoeglicht-hans-baars-standplatz-1433650",
+    "published": "Tue, 08 Dec 2026 16:02:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:19:48.890543",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2c6ef22edc13",
+    "title": "An der Uni Köln: Hochleistungsrechner für 18 NRW-Hochschulen in Betrieb genommen",
+    "summary": "18 Hochschulen in NRW nutzen nun gemeinsam einen neuen Hochleistungsrechner in Köln, der die Forschung mittels KI stärken soll.",
+    "link": "https://www.ksta.de/koeln/universitaet-zu-koeln-nimmt-hochleistungsrechner-in-betrieb-1435351",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:19:48.890570",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6e5c23fe53d1",
+    "title": "Baustellen in den Stadtteilen",
+    "summary": "8. Dezember 2026, 15:22",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/baustellen-den-stadtteilen-139",
+    "published": "Tue, 08 Dec 2026 15:22:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:19:48.613186",
+    "feed_kommunen": []
+  },
+  {
+    "id": "159e50142e97",
+    "title": "Neu gewählt: Diese Kölner vertreten die Interessen der Senioren der Stadt",
+    "summary": "Die Wahl zur Kölner Seniorenvertretung ist abgeschlossen. Die 45 gewählten Mitglieder sollen künftig die Interessen älterer Menschen vertreten.",
+    "link": "https://www.ksta.de/koeln/koeln-45-vertreter-fuer-die-seniorenvertretung-gewaehlt-1434735",
+    "published": "Tue, 08 Dec 2026 15:14:44 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:19:48.890586",
+    "feed_kommunen": []
+  },
+  {
     "id": "b701f71ca559",
     "title": "Merz sieht „tiefe Zäsur“: AfD bejubelt Siegmunds Wahlsieg – Sorge und Entsetzen in Köln",
     "summary": "Zum ersten Mal seit 1945 wird ein Politiker einer in Teilen rechtsextremen Partei zum Ministerpräsidenten gewählt. Die Reaktionen.",

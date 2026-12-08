@@ -1,5 +1,96 @@
 [
   {
+    "id": "8a5514562e7b",
+    "title": "Hundert Jahre Orgel: Seifen erfindet Konzert aus dem Moment",
+    "summary": "In der Kirche Heilige Drei Könige in Hebborn wird der runde Geburtstag der Orgel mit einem feierlichen Konzert begangen.",
+    "link": "https://www.ksta.de/region/rhein-berg/wolfgang-seifen-gibt-konzert-in-hebborn-zum-orgeljubilaeum-1435498",
+    "published": "Tue, 08 Dec 2026 15:42:22 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.811953",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1fcfba2eb72d",
+    "title": "Rache für Tochter: 18-Jähriger stoppt Messerangreiferin",
+    "summary": "Ein 18-jähriger Gladbacher schildert vor dem Kölner Landgericht, wie er seiner Mutter gegen eine messerbewaffnete Frau zu Hilfe kam.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/prozess-vor-landgericht-koeln-18-jaehriger-stoppt-angreiferin-1435489",
+    "published": "Tue, 08 Dec 2026 15:36:40 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.812254",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1584a16d3320",
+    "title": "Landtagswahl: Rhein-Berg bereitet sich auf Erstwähler ab 16 vor",
+    "summary": "Am 25. April dürfen in Rhein-Berg erstmals 16- und 17-Jährige den Landtag mitwählen – die Kommunen bereiten sich vor und suchen Wahlhelfer.",
+    "link": "https://www.ksta.de/region/rhein-berg/landtagswahl-in-rhein-berg-erstwaehler-ab-16-jahren-1435479",
+    "published": "Tue, 08 Dec 2026 15:31:21 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.812546",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3f80a5cb52af",
+    "title": "Heimatklänge Nussbaum: Advent zwischen Jodler und Streichquartett",
+    "summary": "Die Heimatklänge Nussbaum gaben in der Gnadenkirche ihr Adventskonzert: mit Dynamik von zartem Jodler bis Fortissimo und einem Streichquartett.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/heimatklaenge-nussbaum-geben-adventskonzert-in-bergisch-gladbach-1435477",
+    "published": "Tue, 08 Dec 2026 15:28:53 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.812691",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4b5253fe94c3",
+    "title": "Genehmigung erteilt: Leichlinger Karnevalszelt steht noch eine Session im Stadtpark",
+    "summary": "Das Leichlinger Karnevalszelt darf in der Session 2026/2027 noch einmal im Stadtpark stehen, da eine Ausnahmegenehmigung für die Balker Aue fehlt",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-karnevalszelt-darf-2027-im-stadtpark-stehen-1434510",
+    "published": "Tue, 08 Dec 2026 15:28:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.812850",
+    "feed_kommunen": []
+  },
+  {
+    "id": "412b2f6bfd23",
+    "title": "Kabarett an der IGP: 158. Abend endet mit Widerhaken",
+    "summary": "Andreas Rebers beendet die Reihe „Kabarett an der IGP“ mit einem Frontalangriff am Keyboard und einem Abschied auf dem Akkordeon.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/kabarett-an-der-igp-in-bergisch-gladbach-endet-vorerst-1435473",
+    "published": "Tue, 08 Dec 2026 15:27:10 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.812992",
+    "feed_kommunen": []
+  },
+  {
+    "id": "91877ff0fab9",
+    "title": "Weihnachtsmärkte Rhein-Berg: Handel hofft auf Endspurt",
+    "summary": "Weihnachtsmärkte locken Besucher in die Innenstädte von Rhein-Berg, doch der Einzelhandel hofft auf die letzten Tage vor dem Fest.",
+    "link": "https://www.ksta.de/region/rhein-berg/handel-in-rhein-berg-hofft-auf-endspurt-im-weihnachtsgeschaeft-1435462",
+    "published": "Tue, 08 Dec 2026 15:25:16 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T16:16:20.813120",
+    "feed_kommunen": []
+  },
+  {
     "id": "f954f5fe1193",
     "title": "Vom Reden zum Handeln: Von „GL spricht“ zu StadtGLanz",
     "summary": "Mit einer Aktion in der Fußgängerzone zum Auftakt der Reihe „GL spricht“ hat das Bürgerportal einen Impuls gesetzt: Beim Thema Sauberkeit nicht auf die Stadtverwaltung zu warten, sondern selbst aktiv zu werden. Daraus ist eine stadtweite Initiative entstanden, die sich organisiert, mit anderen Akteuren vernetzt und bereits mehr als zehn Kubikmeter Müll gesammelt hat.",
