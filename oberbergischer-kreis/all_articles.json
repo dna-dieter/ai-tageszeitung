@@ -1,5 +1,22 @@
 [
   {
+    "id": "35a4a6172757",
+    "title": "Bergisches Land: Hier ist am Wochenende was los",
+    "summary": "Am 3. Adventswochenende wird es in Lennep, Radevormwald und rund um die Remscheider Stadtkirche weihnachtlich. In der Klosterkirche und im Rotationstheater wird gelacht. Und mit „Der kleine Lord“ und „Ebenezer Scrooge“ gibt es zwei Weihnachtsklassiker für die ganze Familie.",
+    "link": "https://www.rga.de/lokales/remscheid/bergisches-land-hier-ist-am-wochenende-was-los-XEQ2TEMEO5D7ZHZVDUU4VZYMWE.html",
+    "published": "Tue, 08 Dec 2026 17:30:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "radevormwald",
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-08T18:17:36.250918",
+    "feed_kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ]
+  },
+  {
     "id": "7d3a1f22c493",
     "title": "Oberberg: 3.578 Jobs im Autobau – wen das Ford-Aus trifft, bleibt offen",
     "summary": "Ford-Aus: Eine exklusive Auswertung zählt 3.578 Beschäftigte im Oberberger Autobau, die Zahl der Auspendler im Kölner Autobau bleibt gesperrt.",
@@ -7,7 +24,7 @@
     "published": "Tue, 08 Dec 2026 16:12:30 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
-      "kreisweite-nachrichten"
+      "gummersbach"
     ],
     "fetched": "2026-12-08T17:17:17.259605",
     "feed_kommunen": []
