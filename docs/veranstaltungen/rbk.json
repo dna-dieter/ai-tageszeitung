@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T11:00:00+01:00",
-    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
-  },
-  {
     "titel": "Refrather Weihnachtsdorf",
     "datum": "8. Dez 2026",
     "datum_raw": "2026-12-08T15:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "https://www.puetz-roth.de/veranstaltung/koelsche-weihnacht-mit-paveier-freunde-3/",
     "quelle": "Das Bergische",
     "teaser": "Wir haben wieder unser “Wohnzimmer” erweitert: Um möglichst vielen von Ihnen den Besuch dieses Weihnachtskonzerts in besonderem Ambiente zu ermöglichen, findet es zum sechsten Mal in dem von uns weihnachtlich geschmückte"
+  },
+  {
+    "titel": "Traditions-Weihnachtsmarkt Bergisch Gladbach Stadtmitte",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T11:00:00+01:00",
+    "ort": "Konrad-Adenauer Platz, Konrad-Adenauer Platz 1, 51465 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
   },
   {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
