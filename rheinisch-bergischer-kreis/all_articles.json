@@ -1,5 +1,34 @@
 [
   {
+    "id": "e34a5c9a9941",
+    "title": "POL-RBK: Bergisch Gladbach - Führerschein eines Seniors sichergestellt",
+    "summary": "Bergisch Gladbach (ots) - Ein 86-jähriger Pkw-Fahrer ist gestern (07.12.) im Straßenverkehr aufgefallen. Eine Zeugin rief die Polizei. Diese stellte später den Führerschein des Seniors sicher. Gegen 14:30 Uhr rief eine Frau die Polizei. Sie war ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6405998",
+    "published": "Tue, 08 Dec 2026 11:35:17 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-08T12:16:09.587100",
+    "feed_kommunen": []
+  },
+  {
+    "id": "35c6696632b4",
+    "title": "Burscheid: SPD lädt zu Bürgergespräch über Lidl-Pläne und Innenstadt ein",
+    "summary": "Der Bebauungsplan für den geplanten Lidl an der Ecke Kölner Straße und Witzheldener Straße nimmt Gestalt an. Bei einem Bürgergespräch am 16. Dezember können Interessierte ihre Fragen stellen – etwa zur geplanten Tiefgaragenzufahrt an der Rosendelle.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/burscheid-spd-laedt-zu-buergergespraech-ueber-lidl-plaene-und-innenstadt-ein-2UUAAOVLRBCCXLHM7SDY24MPJA.html",
+    "published": "Tue, 08 Dec 2026 11:30:00 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid",
+      "leichlingen"
+    ],
+    "fetched": "2026-12-08T12:16:08.955445",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
     "id": "72abcbc2ce02",
     "title": "Straßensperrung in Leichlingen: L359 bei Wersbach ab Donnerstag voll gesperrt",
     "summary": "Straßen NRW saniert ab Donnerstag, 10. Dezember, die L359 bei Wersbach. Die Strecke bleibt gesperrt, Umleitungen sind mit U1 und U2 ausgeschildert.",
@@ -41,6 +70,21 @@
     ],
     "fetched": "2026-12-08T11:16:09.676522",
     "feed_kommunen": []
+  },
+  {
+    "id": "e24346fc16ec",
+    "title": "Adventliches Seniorencafé zum Jahresausklang",
+    "summary": "am 14. Dezember im katholischen Pfarrheim St. Laurentius",
+    "link": "https://www.burscheid.de/portal/meldungen/adventliches-seniorencaf-zum-jahresausklang-900000659-40230.html?rubrik=900000001",
+    "published": "Tue, 08 Dec 2026 10:17:00 +0100",
+    "source": "Stadt Burscheid (offiziell)",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-08T12:16:12.159808",
+    "feed_kommunen": [
+      "burscheid"
+    ]
   },
   {
     "id": "646551135eaa",

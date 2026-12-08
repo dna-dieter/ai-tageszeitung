@@ -6324,5 +6324,20 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "8bc72d6ee7d6",
+    "title": "IT-Administrator/in gesucht",
+    "summary": "Bei der Stadt Wiehl ist zum nächstmöglichen Zeitpunkt eine Stelle als IT-Administratorin / IT-Administrator (m/w/d) zu besetzen. Es handelt sich um eine unbefristete Teilzeitstelle mit 25,00 Std. wöchentlich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9646-it_administrator-in-gesucht.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-08T12:17:32.526751",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]
