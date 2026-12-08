@@ -1,5 +1,44 @@
 [
   {
+    "id": "349809acc756",
+    "title": "Wir öffnen ein Türchen: Die schillernde Kostümwelt des Kölner Divertissementchen",
+    "summary": "Ein Blick in das Kostümlager der Bühnenspielgemeinschaft Cäcilia Wolkenburg zeigt die aufwendige Vorbereitung für das kölsche Musical.",
+    "link": "https://www.ksta.de/koeln/koeln-die-schillernde-kostuemwelt-des-divertissementchen-1432747",
+    "published": "Tue, 08 Dec 2026 09:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T09:19:51.741703",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e81d9b3103fe",
+    "title": "Überwachung rund um die Uhr: Hauptverdächtiger im Fall Maddie zeltet in Köln",
+    "summary": "Christian B. wird verdächtigt, Maddie McCann getötet zu haben. In Köln wird er von 40 Polizisten rund um die Uhr observiert, während er in einem Zelt lebt.",
+    "link": "https://www.ksta.de/koeln/christian-b-polizei-ueberwacht-hauptverdaechtigen-in-koeln-fall-maddie-1434887",
+    "published": "Tue, 08 Dec 2026 08:50:22 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T09:19:51.741733",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3e4dceb1713c",
+    "title": "Kölner Politiker warnen vor Siegmund: Bekommt Sachsen-Anhalt einen rechtsextremen Regierungschef?",
+    "summary": "In Magdeburg könnte erstmals ein AfD-Politiker zum Regierungschef gewählt werden. Kölner Politiker und Bündnisse warnen – und rufen zum Protest auf.",
+    "link": "https://www.ksta.de/politik/siegmund-will-ministerpraesident-werden-warnungen-und-demo-in-koeln-1435018",
+    "published": "Tue, 08 Dec 2026 07:32:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T09:19:51.741757",
+    "feed_kommunen": []
+  },
+  {
     "id": "cc34c31210c0",
     "title": "Feinstaub-Belastung: Warum die Luft in Köln derzeit oft schlecht ist",
     "summary": "Die Wetterlage sorgt dafür, dass sich Feinstaub und andere Schadstoffe festsetzen. Besonders in Wohngebieten macht sich dies bemerkbar.",
@@ -62,19 +101,6 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-08T05:20:01.555154",
-    "feed_kommunen": []
-  },
-  {
-    "id": "9a6f2ae3ceaf",
-    "title": "Überwachung rund um die Uhr: Hauptverdächtiger im Fall Maddie zeltet in Köln",
-    "summary": "Der Hauptverdächtige im Fall Maddie, Christian B., wird in Köln von über 40 Polizisten rund um die Uhr observiert, während er in einem Zelt lebt.",
-    "link": "https://www.ksta.de/koeln/christian-b-polizei-ueberwacht-hauptverdaechtigen-in-koeln-1434887",
-    "published": "Tue, 08 Dec 2026 05:00:00 +0100",
-    "source": "Kölner Stadt-Anzeiger Köln",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-12-08T05:20:01.555174",
     "feed_kommunen": []
   },
   {

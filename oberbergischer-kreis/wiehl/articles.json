@@ -6253,5 +6253,20 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "0a0d214310ce",
+    "title": "Kein Mordfall in der Stadtbücherei",
+    "summary": "Die für den 9. Dezember 2026 geplante Lesung „Tod in der Postkutsche“ mit der Autorin Christine Thomas muss leider ausfallen.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9618-kein-mordfall-in-der-stadtbuecherei.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-08T09:18:02.042325",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]

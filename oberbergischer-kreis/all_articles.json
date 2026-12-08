@@ -1,5 +1,63 @@
 [
   {
+    "id": "2a4fe9062747",
+    "title": "Vorgezogene Nikolausgeschenke für die Feuerwehr Nümbrecht",
+    "summary": "Neues Löschfahrzeug für die Löschgruppe Bierenbachtal und neue Helme dank Spende von der Provinzial Versicherung Groß & Burbach",
+    "link": "https://www.nuembrecht.de/buergerinfo/?tx_news_pi1%5Bnews%5D=2025&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=c2cc0d08452e67f330a61c1f55c18210",
+    "published": "Tue, 08 Dec 2026 08:30:41 +0100",
+    "source": "Gemeinde Nümbrecht (offiziell)",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-08T09:18:06.550538",
+    "feed_kommunen": [
+      "nuembrecht"
+    ]
+  },
+  {
+    "id": "27484c7098ce",
+    "title": "Ein Abschiedsgeschenk an die Kitas",
+    "summary": "Am Hüttenzauber-Sonntag beteiligte sich das Ehepaar Christiane und Uwe Heinhaus nicht nur am verkaufsoffenen Sonntag, sondern bot den Kitas der Stadt auch eine besondere Bühne.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/ein-abschiedsgeschenk-an-die-kitas-BNN7S3Q7S3KQFWHIGVA5WY3OEM.html",
+    "published": "Tue, 08 Dec 2026 08:30:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-08T09:17:55.049733",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "4a61f10c7c6b",
+    "title": "Köln am Horizont",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/k--ln-am-horizont-a-141258",
+    "published": "Tue, 08 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T09:17:59.471166",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ed9ed0005901",
+    "title": "Rat soll Bürgerbudget beschließen",
+    "summary": "Damit sollen gemeinwohlorientierte Projekte umgesetzt werden. Begleitet wird das Projekt von der Stabsstelle fürs Ehrenamt. Heute soll abgestimmt werden.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/rat-soll-buergerbudget-beschliessen-B6TUD7MBZ6F2JB6S3M5DUCMHJA.html",
+    "published": "Tue, 08 Dec 2026 07:30:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-08T09:17:55.541968",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "ee929e336223",
     "title": "Moderne Energietechnik braucht Erfahrung und Weitblick",
     "summary": "Reichshof – Climavolt verbindet Elektro- und Klimatechnik zu intelligenten Lösungen für Gebäude.",
@@ -62243,6 +62301,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-07T16:19:14.267044",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "0a0d214310ce",
+    "title": "Kein Mordfall in der Stadtbücherei",
+    "summary": "Die für den 9. Dezember 2026 geplante Lesung „Tod in der Postkutsche“ mit der Autorin Christine Thomas muss leider ausfallen.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9618-kein-mordfall-in-der-stadtbuecherei.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-08T09:18:02.042325",
     "feed_kommunen": [
       "wiehl"
     ]
