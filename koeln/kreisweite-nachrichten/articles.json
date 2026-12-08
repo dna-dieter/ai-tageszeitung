@@ -1,5 +1,44 @@
 [
   {
+    "id": "cc34c31210c0",
+    "title": "Feinstaub-Belastung: Warum die Luft in Köln derzeit oft schlecht ist",
+    "summary": "Die Wetterlage sorgt dafür, dass sich Feinstaub und andere Schadstoffe festsetzen. Besonders in Wohngebieten macht sich dies bemerkbar.",
+    "link": "https://www.ksta.de/koeln/koeln-kaminoefen-warum-die-luftqualitaet-aktuell-schlecht-ist-1434350",
+    "published": "Tue, 08 Dec 2026 07:03:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T07:18:41.317996",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9e3e148d9f65",
+    "title": "Am Kölner Stadtwald: Sohn sticht mit Dolch auf seinen Vater ein – Gericht spricht Urteil",
+    "summary": "Das Kölner Landgericht ordnet die Unterbringung eines 26-Jährigen in der Psychiatrie an, der im Wahn mit einem Dolch auf seinen Vater einstach.",
+    "link": "https://www.ksta.de/koeln/koeln-sohn-sticht-mit-dolch-auf-seinen-vater-ein-1432616",
+    "published": "Tue, 08 Dec 2026 06:45:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T07:18:41.318032",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c721464e695c",
+    "title": "12.000 neue Mitglieder: Kölner Dombau-Verein bewältigt „Stau im Computer“",
+    "summary": "Zwischenzeitlich konnte der Zentral-Dombau-Verein die vielen Mitgliedsanträge gar nicht mehr stemmen. Nun ist alles abgearbeitet.",
+    "link": "https://www.ksta.de/koeln/12-000-neue-mitglieder-koelner-dombau-verein-bewaeltigt-stau-im-computer-1434991",
+    "published": "Tue, 08 Dec 2026 06:32:54 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-08T07:18:41.318045",
+    "feed_kommunen": []
+  },
+  {
     "id": "2af3ca69a734",
     "title": "„Nacht-und-Nebel-Aktion“: Polizei und Ordnungsamt stoppen Zaunbau am Kölner Suchthilfezentrum",
     "summary": "Im Kölner Pantaleonsviertel stoppten Polizei und Ordnungsamt die ungenehmigte nächtliche Errichtung eines Bauzauns am geplanten Suchthilfezentrum.",
