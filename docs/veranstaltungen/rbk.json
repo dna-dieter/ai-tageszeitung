@@ -307,7 +307,7 @@
     "preis": "",
     "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
     "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr gibt es im Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
+    "teaser": "Auch in diesem Jahr gibt es im überdachten Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
   },
   {
     "titel": "Öffentliche Führung \"Papier – vom Handwerk zum Massenprodukt\"",
@@ -315,7 +315,7 @@
     "datum_raw": "2026-12-20T14:00:00+01:00",
     "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
     "preis": "ab 6 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "link": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/programm/veranstaltungskalender/",
     "quelle": "Das Bergische",
     "teaser": "Bei dieser Führung geht es um die Herstellung und den Gebrauch von Papier früher und heute. Highlight des Rundgangs ist die Vorführung der Labor-Papiermaschine. Die Teilnehmenden erfahren, wie Papier in Vergangenheit und"
   },
@@ -440,6 +440,16 @@
     "teaser": "Freue Dich auf ein feierliches Kammerkonzert mit Werken von Ludwig van Beethoven, Johannes Brahms, Johann Strauß und Richard Strauss. Mit schwungvollen Walzern, eindrucksvollen Kompositionen und berührenden Melodien ents"
   },
   {
+    "titel": "Kinderführung: Kindheit in der Alten Dombach um 1850",
+    "datum": "3. Jan 2027",
+    "datum_raw": "2027-01-03T14:00:00+01:00",
+    "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
+    "preis": "ab 6 €",
+    "link": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/programm/veranstaltungskalender/",
+    "quelle": "Das Bergische",
+    "teaser": "Die Papiermacherkinder Gertrud und Johann Berg wohnen und arbeiten in der Papiermühle. Wie leben sie und welche Arbeiten müssen sie in der Mühle verrichten? Im Anschluss an die Führung kann jeder einen Bogen Papier schöp"
+  },
+  {
     "titel": "Schnupperabend Square Dance",
     "datum": "7. Jan 2027",
     "datum_raw": "2027-01-07T19:30:00+01:00",
@@ -448,6 +458,16 @@
     "link": "http://www.flat-creek-roses.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Square Dance Club „Flat Creek Roses“ besteht bereits seit 25 Jahren in Bergisch Gladbach und pflegt mit Begeisterung und viel Spaß die moderne Form des American-Squar-Dance. Square Dance ist ein in den USA entstanden"
+  },
+  {
+    "titel": "Ausstellungseröffnung: Probiert? Kapiert!",
+    "datum": "8. Jan 2027",
+    "datum_raw": "2027-01-08T11:00:00+01:00",
+    "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Der Landschaftsverband Rheinland lädt herzlich ein zur Eröffnung der Ausstellung Probiert? Kapiert! mit moderiertem Gespräch. Es werden auch Schüler*innen einer Schulklasse vom Otto-Hahn-Gymnasium da sein, die am Tag zuv"
   },
   {
     "titel": "Gesundheitswandern im Lerbacher Wald",
@@ -568,6 +588,16 @@
     "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/#termine",
     "quelle": "Das Bergische",
     "teaser": "Musikalischer Genuss im Spiegelzelt: Was passt besser zum entspannten Brunch im nostalgischen Ambiente im Spiegelzelt Altenberg als handgemachte Musik mit Seele? Als kleine Duo-Besetzung der 7-köpfigen Band SHARPS schlag"
+  },
+  {
+    "titel": "Öffentliche Führung: Baugeschichte der Alten Dombach - die Gebäude als Quelle",
+    "datum": "31. Jan 2027",
+    "datum_raw": "2027-01-31T14:00:00+01:00",
+    "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
+    "preis": "ab 6 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "In dieser Spezialführung wirst Du einen besonderen Blick in die industrielle Bauwelt von gestern und erfährst spannende Hintergrundinformationen zur damit verbundenen, regionalen Papiergeschichte. Kosten: Erwachsene 5,50"
   },
   {
     "titel": "Weltklassik am Klavier - Der Nussknacker - Winterträume am Klavier!",
