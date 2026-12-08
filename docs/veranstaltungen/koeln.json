@@ -1,159 +1,5 @@
 [
   {
-    "titel": "ID Broker und aktuell genutzte Schulorganisationssoftware",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Online-Veranstaltung",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41239/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "10 bis 15 Uhr · Erfahren Sie hier alles zu Schulorganisationsprogrammen"
-  },
-  {
-    "titel": "Protecting Human Rights: The Role of Human Rights Defenders in a changing World",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Lorenz-Wielenga-Bibliothek, Akademie für europäischen Menschenrechtsschutz, Universität zu Köln, Lindenthal",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41659/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14 bis 18 Uhr · Acht Menschenrechtsverteidiger*innen zu Gast in Köln"
-  },
-  {
-    "titel": "Let's celebrate: Tag der Bildung – Die Bildungsmediathek NRW clever einsetzen",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Online-Veranstaltung",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41651/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16 Uhr · Für Lehrkräfte und pädagogisches Personal an Kölner Schulen"
-  },
-  {
-    "titel": "Spieletester*innen",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40633/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16:30 Uhr (ab 6 Jahre), 16:30 bis 18 Uhr (ab 12 Jahre) · Kinder und Jugendliche ab 6 und 12 Jahren haben die Möglichkeit aktuelle Spiele auszuprobieren – in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Nippeser Strickmamsellcher",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Nippes, Weidenpesch",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41532/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15:30 bis 17:30 Uhr · Stricken und Klönen in der Stadtteilbibliothek Nippes."
-  },
-  {
-    "titel": "SchachXperten",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Chorweiler, Chorweiler",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41584/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 17:30 Uhr · Schach spielen und lernen ab 8 Jahren in der Stadtteilbibliothek Chorweiler."
-  },
-  {
-    "titel": "LeseWelten am Dienstag",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Die Veranstaltung ist kostenfrei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41485/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17 Uhr · Eine Kinderlesung in Zusammenarbeit mit LeseWelten Köln in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Nikolauskonzert der Regionalschule Weiden",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Georg-Büchner-Gymnasium, Weiden",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41523/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "17 Uhr · Die Grundstufengruppen und ein Instrumentalensemble präsentieren ein Nikolauskonzert für Groß und Klein."
-  },
-  {
-    "titel": "Bücherbabys – die literarische Krabbelgruppe",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Haus Balchem, Altstadt/Süd",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41536/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "9:30 bis 10:30 Uhr · Im Zentrum der Bücherbabys steht die Sprach- und Sinnesförderung der Kleinsten – in der Stadtteilbibliothek Haus Balchem."
-  },
-  {
-    "titel": "Silber für die Goldwerten",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "11. Dez 2026",
-    "ort": "Kunsthalle Lindenthal, Braunsfeld",
-    "preis": "Die Ausstellung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
-    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "6. Jan 2027",
-    "ort": "Sankt Gertrud, Neustadt/Nord",
-    "preis": "Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "8. Dez 2026",
-    "datum_raw": "2026-12-08T00:00:00",
-    "datum_bis": "4. Apr 2027",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
     "datum": "9. Dez 2026",
     "datum_raw": "2026-12-09T00:00:00",
@@ -240,6 +86,61 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41601/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "19:30 Uhr · Stimmen Sie sich mit der Band in Begleitung der Sängerin Natalie Noll auf die Weihnachtszeit ein. Eine Veranstaltung des Fördervereins Literamus e. V. in der Stadtteilbibliothek Rodenkirchen."
+  },
+  {
+    "titel": "Silber für die Goldwerten",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T00:00:00",
+    "datum_bis": "11. Dez 2026",
+    "ort": "Kunsthalle Lindenthal, Braunsfeld",
+    "preis": "Die Ausstellung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41654/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag, 7:30 bis 15 Uhr, Dienstag, 9:30 bis 18 Uhr, Mittwoch und Freitag, 7:30 bis 12 Uhr, Donnerstag, 7:30 bis 16 Uhr · Jubiläumsausstellung zum 25. Kölner Ehrenamtstag"
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
+  },
+  {
+    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T00:00:00",
+    "datum_bis": "6. Jan 2027",
+    "ort": "Sankt Gertrud, Neustadt/Nord",
+    "preis": "Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "9. Dez 2026",
+    "datum_raw": "2026-12-09T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "Stricken und Klönen",
