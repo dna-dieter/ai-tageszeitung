@@ -1,5 +1,87 @@
 [
   {
+    "id": "8e603e7299f0",
+    "title": "Wipperfürth: Überholvorgang endet im Graben – dazu zwei weitere Polizeimeldungen",
+    "summary": "Überholvorgang in Wipperfürth: Ein alkoholisierter 61-Jähriger landete im Graben; in Gummersbach und Waldbröl sucht die Polizei Diebe.",
+    "link": "https://www.news-on-tour.de/347990/wipperfuerth-ueberholvorgang-unfall/",
+    "published": "Wed, 09 Dec 2026 10:13:10 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach",
+      "wipperfuerth",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-09T11:17:33.786491",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f81aa689dbba",
+    "title": "Fünf Podestplätze für Wiehler Eiskunstlauftalente",
+    "summary": "Wiehl – Beim Nikolauspokal in Soest überzeugten die Eiskunstläufer des TuS Wiehl Eissportclubs mit schwungvollen Kürvorträgen und mehreren vorderen Platzierungen.",
+    "link": "http://www.oberberg-aktuell.de/sportmix/f--nf-podestpl--tze-f--r-wiehler-eiskunstlauftalente-a-141584",
+    "published": "Wed, 09 Dec 2026 11:07:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-09T11:17:38.983530",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6f2b4a15062e",
+    "title": "Verwaltung am Montag, den 14.12.2026 ab mittags geschlossen",
+    "summary": "Schließung an den Feiertagen",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/verwaltung-am-montag-den-14-12-2026-ab-mittags-geschlossen-900000765-37660.html?rubrik=900000002",
+    "published": "Wed, 09 Dec 2026 11:05:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-09T11:17:45.640120",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "e612638971f6",
+    "title": "Starke Leistungen beim 4. Internationalen Jugend Cup in Eschweiler",
+    "summary": "Gummersbach – Emma Rieger und Clara Ammann holen Gold – Auch weitere Taekwondo-Kämpfer des TV Becketal landen auf dem Treppchen.",
+    "link": "http://www.oberberg-aktuell.de/sportmix/starke-leistungen-beim----internationalen-jugend-cup-in-eschweiler-a-141583",
+    "published": "Wed, 09 Dec 2026 10:49:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-09T11:17:38.983670",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fc3db1c74b00",
+    "title": "Zigarettenautomat aufgebrochen und ausgeräumt",
+    "summary": "Waldbröl - Unbekannte machten sich an dem Automaten in der Straße Stiegelswiese zu schaffen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zigarettenautomat-aufgebrochen-und-ausger--umt-a-141582",
+    "published": "Wed, 09 Dec 2026 10:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-09T11:17:38.983765",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1499ff94f613",
+    "title": "Schwarzer Ford Focus gestohlen",
+    "summary": "Gummersbach - Unbekannte entwendeten das Fahrzeug von dem Parkplatz eines Supermarktes in der Kölner Straße.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/schwarzer-ford-focus-gestohlen-a-141581",
+    "published": "Wed, 09 Dec 2026 10:22:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-09T11:17:38.983854",
+    "feed_kommunen": []
+  },
+  {
     "id": "08e2c35365d2",
     "title": "Aus purer Pizzaleidenschaft eine Lawine ins Rollen gebracht",
     "summary": "Nümbrecht – Christian Noss ist Pizza-Influencer, begeistert die Massen weltweit und bringt in Kürze sein eigenes Buch heraus.",
@@ -62935,6 +63017,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-09T10:18:08.761996",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "cfc22552e961",
+    "title": "Klimaschulhof: detaillierte Planung gestartet",
+    "summary": "Das Projekt Klimaschulhof am Schulzentrum Bielstein kommt Schritt für Schritt voran. Jetzt hat sich erstmals die Steuerungsgruppe getroffen – ein vielfältig besetztes Gremium inklusive Schülerbeteiligung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9648-klimaschulhof-detaillierte-planung.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-09T11:17:41.477317",
     "feed_kommunen": [
       "wiehl"
     ]
