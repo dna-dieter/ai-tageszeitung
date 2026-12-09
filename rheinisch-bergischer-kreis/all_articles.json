@@ -1,5 +1,33 @@
 [
   {
+    "id": "110d9c4a7b35",
+    "title": "RBW-PresseTreff: Handwerker für ein paar Minuten",
+    "summary": "Die Heizung läuft, das Dach ist dicht, die Lampe leuchtet und das Auto schnurrt über Asphalt – alles scheinbar wie von selbst. Doch beim jüngsten PresseTreff der Rheinisch-Bergischen Wirtschaftsförderungsgesellschaft (RBW) kamen die wortaffinen Gäste aus Marketing- und Presseabteilungen der Region durchaus ins Grübeln, als sie mal selbst zum Werkzeug greifen durften. Die Kreishandwerkerschaft Berg",
+    "link": "https://rbw.de/rbw-pressetreff-kreishandwerkerschaft/",
+    "published": "Wed, 09 Dec 2026 12:56:29 +0000",
+    "source": "Rheinisch-Bergische Wirtschaftsförderung (RBW)",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-09T14:16:12.799469",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f4af38371c57",
+    "title": "Stadt Leichlingen weist Kritik zurück: Zeitpunkt der Fällungen Am Block „unglücklicher Zufall“",
+    "summary": "Eine Hecke und keine Bäume seien gefällt worden – die Stadt Leichlingen betont, die Hainbuchenhecke Am Block sei wegen Verkehrsgefahr entfernt worden, nicht für die Containermodule.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-diskussion-um-faellungen-in-strasse-am-block_aid-159621015",
+    "published": "Wed, 09 Dec 2026 13:27:09 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-09T14:16:09.419247",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
     "id": "d6a5d708d16b",
     "title": "„Unglücklicher Zufall“: Grünpflegearbeiten Am Block alarmieren Leichlinger",
     "summary": "Grünschnittarbeiten am geplanten Standort für eine Flüchtlingsunterkunft in Leichlingen sorgen bei Kritikern für Sorge vor vollendeten Tatsachen",
@@ -65,6 +93,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "0e36706b78be",
+    "title": "„Die Weihnachtsgeschichte – mal ganz ehrlich“",
+    "summary": "Claudia Timpner, die ehemalige Intendantin des THEAS, und Kornelia Eng-Huniar, die neue Intendantin haben sich zusammen mit Frank Albrecht die Weihnachtsgeschichte vorgenommen - erzählen sie aus einem neuen Blickwinkel.",
+    "link": "https://in-gl.de/2026/12/09/die-weihnachtsgeschichte-mal-ganz-ehrlich/",
+    "published": "Wed, 09 Dec 2026 06:22:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-09T14:15:38.507978",
+    "feed_kommunen": []
   },
   {
     "id": "01912574289e",
@@ -138,6 +179,19 @@
     "feed_kommunen": [
       "burscheid"
     ]
+  },
+  {
+    "id": "8c42db1de236",
+    "title": "Küchenhof: Moderne Küche in historischen Gemäuern",
+    "summary": "Der Küchenhof am Altenberger Dom bietet längst nicht nur Kaffee und Kuchen für Wanderer, sondern auch hochkarätige warme Speisen – von ganzjährigen Klassikern bis hin zu saisonalen Angeboten wie der winterlichen Gans. Die Küche hat unsere Autorin ebenso überzeugt wie das minimalistische, aber gemütliche Ambiente im einstigen Zisterzienser-Hof.",
+    "link": "https://in-gl.de/2026/12/09/kuchenhof-moderne-kuche-in-historischen-gemauern-odenthal-altenberg-restaurant-tipp/",
+    "published": "Tue, 08 Dec 2026 23:07:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-09T14:15:38.508312",
+    "feed_kommunen": []
   },
   {
     "id": "894707895202",
