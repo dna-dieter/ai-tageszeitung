@@ -1,5 +1,34 @@
 [
   {
+    "id": "6e00651f1211",
+    "title": "Auto landete im Straßengraben",
+    "summary": "Ein 61-jähriger Autofahrer aus Radevormwald fuhr am Dienstag gegen 18.30 Uhr auf der Straße „Großhöhfeld“ in Wipperfürth in Fahrtrichtung Egen. Das teilte die Polizei gestern mit.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/auto-landete-im-strassengraben-72U7U5YGPEOVXNTAON6FXLT2DI.html",
+    "published": "Wed, 09 Dec 2026 12:21:35 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald",
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-09T13:18:06.910220",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "35ef4a54d3d3",
+    "title": "Das dritte Adventswochenende im Oberbergischen",
+    "summary": "Oberberg - Ein Überblick über einige Angebote in der Region.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/das-dritte-adventswochenende-im-oberbergischen-a-140859",
+    "published": "Wed, 09 Dec 2026 12:17:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-09T13:18:11.624473",
+    "feed_kommunen": []
+  },
+  {
     "id": "b4775c22011b",
     "title": "Finanzbildungsbus mit Premiere am Gymnasium",
     "summary": "Lindlar - Kreissparkasse Köln machte mit dem neuen Angebot \"FLiP2Go\" am Gymnasium Lindlar Station.",
