@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Heimsuchung (Abiturstück) nach Jenny Erpenbeck",
-    "datum": "9. Dez 2026",
-    "datum_raw": "2026-12-09T20:00:00+01:00",
-    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
-    "preis": "ab 22 €",
-    "link": "https://www.halle32.de/programm/heimsuchung-abiturstueck-nach-jenny-erpenbeck-1311/",
-    "quelle": "Das Bergische",
-    "teaser": "Nach dem zeitgenössischen Roman von Jenny Erpenbeck: An einem Brandenburger See entfalten sich generationenübergreifende Geschichten von 1906 bis 2002. Die Hausbewohner erleben Krieg, DDR und Wiedervereinigung, jeder mit"
-  },
-  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "10. Dez 2026",
     "datum_raw": "2026-12-10T11:00:00+02:00",
@@ -398,5 +388,15 @@
     "link": "https://www.halle32.de/programm/jazzrausch-bigband-euphoria-1338/",
     "quelle": "Das Bergische",
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
+  },
+  {
+    "titel": "Don Quijote nach Miguel de Cervantes",
+    "datum": "17. Feb 2027",
+    "datum_raw": "2027-02-17T20:00:00+01:00",
+    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
+    "preis": "ab 19 €",
+    "link": "https://www.halle32.de/programm/don-quijote-nach-miguel-de-cervantes-1315/",
+    "quelle": "Das Bergische",
+    "teaser": "In dieser furiosen Fantasiekomödie nach Miguel de Cervantes inszeniert Jakob Nolte Don Quijote und Sancho Panza als zwei Schauspieler, die zwischen Dichtung und Wirklichkeit kämpfen. Don Quijote streitet für Ritterehre, "
   }
 ]
