@@ -1,5 +1,71 @@
 [
   {
+    "id": "08e2c35365d2",
+    "title": "Aus purer Pizzaleidenschaft eine Lawine ins Rollen gebracht",
+    "summary": "Nümbrecht – Christian Noss ist Pizza-Influencer, begeistert die Massen weltweit und bringt in Kürze sein eigenes Buch heraus.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/aus-purer-pizzaleidenschaft-eine-lawine-ins-rollen-gebracht-a-141505",
+    "published": "Wed, 09 Dec 2026 10:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-09T10:18:06.159456",
+    "feed_kommunen": []
+  },
+  {
+    "id": "391fd45dc371",
+    "title": "Betrunkener landet bei Überholvorgang im Straßengraben",
+    "summary": "Wipperfürth - 61-Jähriger verletzte sich leicht - Laut Polizei war er alkoholisiert.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/beim-ueberholvorgang-von-der-strasse-abgekommen-a-141580",
+    "published": "Wed, 09 Dec 2026 10:14:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-09T10:18:06.159543",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f0ddd0f75e5a",
+    "title": "POL-GM: Beim Überholvorgang von der Straße abgekommen",
+    "summary": "Wipperfürth (ots) - Ein 61-jähriger Autofahrer aus Radevormwald fuhr am Dienstag (8. Dezember) gegen 18:30 Uhr auf der Straße \"Großhöhfeld\" in Fahrtrichtung Egen. Er beabsichtigte, mehrere vor ihm fahrende Autos zu überholen. Dabei kam er nach ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6406506",
+    "published": "Wed, 09 Dec 2026 09:00:46 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wipperfuerth",
+      "radevormwald"
+    ],
+    "fetched": "2026-12-09T10:18:04.564823",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f16789ed1b5a",
+    "title": "POL-GM: Schwarzer Ford Focus gestohlen",
+    "summary": "Gummersbach (ots) - Zwischen Donnerstag (3. Dezember, 18 Uhr) und Dienstag (8. Dezember, 12 Uhr) entwendeten Unbekannte einen Ford Focus von dem Parkplatz eines Supermarktes in der Kölner Straße (in der Nähe der Fährstraße). Der Ford mit dem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6406505",
+    "published": "Wed, 09 Dec 2026 09:00:43 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-09T10:18:04.564980",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6552c0a39fe4",
+    "title": "POL-GM: Zigarettenautomat aufgebrochen",
+    "summary": "Waldbröl (ots) - Unbekannte brachen in der Nacht von Montag auf Dienstag (8. Dezember) einen Zigarettenautomaten in der Straße Stiegelswiese auf. Die Kriminellen stahlen Zigaretten. Hinweise nimmt das Kriminalkommissariat Waldbröl unter der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6406504",
+    "published": "Wed, 09 Dec 2026 09:00:40 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-09T10:18:04.565122",
+    "feed_kommunen": []
+  },
+  {
     "id": "ac61e8483e3f",
     "title": "Bürgermeister backt Plätzchen für Frauentreff",
     "summary": "Beim letzten Internationalen Frauentreff war Dejan Vujinovic der Gast. Neben Gebäck aus eigener Herstellung bot er auch Einblicke in den Alltag eines Bürgermeisters.",
@@ -62854,6 +62920,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-08T12:17:32.526751",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "ad5a0f9a01ba",
+    "title": "Christmas-Party-Stimmung mit der „Ernie Wirth Band“",
+    "summary": "Wie jedes Jahr im Dezember: die „Christmas Party“ im Burghaus Bielstein.",
+    "link": "https://www.wiehl.de/aktuelles/bilderserien/9647-christmas_party_stimmung-mit-der-ernie.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-09T10:18:08.761996",
     "feed_kommunen": [
       "wiehl"
     ]

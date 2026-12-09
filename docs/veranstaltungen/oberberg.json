@@ -150,6 +150,16 @@
     "teaser": "Holzkunstwerke, Bastelarbeiten, Alpakaprodukte, Honig und Wachsprodukte, Bratwurst und Reibekuchen, Waffeln, Weihnachtsbäume, Tannengrün und mehr Grundstück und WC sind barrierefrei. Eintritt frei."
   },
   {
+    "titel": "Winterbrunch im Panarbora",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T10:00:00+01:00",
+    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
+    "preis": "ab 30 €",
+    "link": "https://panarbora.de/feiern-in-panarbora",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
+  },
+  {
     "titel": "Weihnachtsmarkt auf dem Biohof Klein",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T11:00:00+01:00",
@@ -270,6 +280,16 @@
     "teaser": "Am Dienstag, dem 22. Dezember 2026, um 18 Uhr ist der Lesedi Kids Choir aus Ratanda, Südafrika, zu Gast in der Kulturkapelle in Nümbrecht-Bierenbachtal. Zehn Kinder und Jugendliche im Alter von 9 bis 16 Jahren bringen di"
   },
   {
+    "titel": "Warten aufs Christkind Nümbrecht Part 2",
+    "datum": "23. Dez 2026",
+    "datum_raw": "2026-12-23T20:30:00+01:00",
+    "ort": "Eventlocation Nümbrecht, Hauptstraße 60, 51588 Nümbrecht",
+    "preis": "ab 12 €",
+    "link": "http://eventfrog.de/de/p/partys/mottoparty/warten-aufs-christkind-2026-part-2-nuembrecht-7467861125167605489.html",
+    "quelle": "Das Bergische",
+    "teaser": "Wir feiern Weihnachten mit DJ, Cocktails, Longdrinks und kühlem Bier."
+  },
+  {
     "titel": "Weihnachtsgottesdienst",
     "datum": "24. Dez 2026",
     "datum_raw": "2026-12-24T16:00:00+01:00",
@@ -378,25 +398,5 @@
     "link": "https://www.halle32.de/programm/jazzrausch-bigband-euphoria-1338/",
     "quelle": "Das Bergische",
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
-  },
-  {
-    "titel": "Don Quijote nach Miguel de Cervantes",
-    "datum": "17. Feb 2027",
-    "datum_raw": "2027-02-17T20:00:00+01:00",
-    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
-    "preis": "ab 19 €",
-    "link": "https://www.halle32.de/programm/don-quijote-nach-miguel-de-cervantes-1315/",
-    "quelle": "Das Bergische",
-    "teaser": "In dieser furiosen Fantasiekomödie nach Miguel de Cervantes inszeniert Jakob Nolte Don Quijote und Sancho Panza als zwei Schauspieler, die zwischen Dichtung und Wirklichkeit kämpfen. Don Quijote streitet für Ritterehre, "
-  },
-  {
-    "titel": "Max und Moritz: Sie sind wieder da! Frei nach Wilhelm Busch",
-    "datum": "18. Feb 2027",
-    "datum_raw": "2027-02-18T16:00:00+01:00",
-    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
-    "preis": "ab 9 €",
-    "link": "https://www.halle32.de/programm/max-und-moritz-sie-sind-wieder-da-frei-nach-wilhelm-busch-1312/",
-    "quelle": "Das Bergische",
-    "teaser": "Die Lausbuben Max und Moritz – die sich jetzt supermodern M & M nennen – bringen die Welt von Wilhelm Busch in diesem Musiktheater gehörig durcheinander. Das Heilige Huhn regiert, Regeln gibt es für sie kaum, denn M & M "
   }
 ]
