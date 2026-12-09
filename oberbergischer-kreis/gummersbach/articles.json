@@ -1,5 +1,18 @@
 [
   {
+    "id": "40c95b92fcc3",
+    "title": "(Update 2) Gummersbach-Flaberg: BMW auf Gegenfahrbahn – zwei Leichtverletzte",
+    "summary": "Update: Auf der Gelpestraße in Gummersbach-Flaberg stießen am 26. August 2026 ein BMW und ein Dacia zusammen, beide Fahrer wurden leicht verletzt.",
+    "link": "https://www.news-on-tour.de/241044/gummersbach-verkehrsunfall-flaberg/",
+    "published": "Wed, 09 Dec 2026 01:22:15 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-09T03:17:50.361915",
+    "feed_kommunen": []
+  },
+  {
     "id": "7d3a1f22c493",
     "title": "Oberberg: 3.578 Jobs im Autobau – wen das Ford-Aus trifft, bleibt offen",
     "summary": "Ford-Aus: Eine exklusive Auswertung zählt 3.578 Beschäftigte im Oberberger Autobau, die Zahl der Auspendler im Kölner Autobau bleibt gesperrt.",
@@ -7188,18 +7201,6 @@
       "gummersbach"
     ],
     "fetched": "2026-08-26T19:15:26.622451"
-  },
-  {
-    "id": "d47b887baf99",
-    "title": "Gummersbach: Verkehrsunfall auf Gelpestraße – zwei Verletzte, Straße gesperrt",
-    "summary": "Zwei Pkw sind auf der Gelpestraße in Höhe Flaberg zusammengestoßen. Zwei Menschen verletzt, RTW und NEF vor Ort. Straße aktuell gesperrt.",
-    "link": "https://www.news-on-tour.de/241044/gummersbach-verkehrsunfall-flaberg/",
-    "published": "Wed, 26 Aug 2026 16:24:56 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "gummersbach"
-    ],
-    "fetched": "2026-08-26T16:26:03.612691"
   },
   {
     "id": "74ba75ee61e0",
