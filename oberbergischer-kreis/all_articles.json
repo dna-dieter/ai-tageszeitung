@@ -1,5 +1,96 @@
 [
   {
+    "id": "33a0a5d5ecbc",
+    "title": "Im Vergleich zu Nachbarn, wie Persil am Himmel",
+    "summary": "Engelskirchen – Haushalt wurde einstimmig verabschiedet – Investitionen müssen bedachter getätigt werden – Wasserschaden in der Sekundarschule – Nach 48 Jahren in den Ruheststand.",
+    "link": "http://www.oberberg-aktuell.de/politik/im-vergleich-zu-nachbarn--wie-persil-am-himmel-a-141608",
+    "published": "Wed, 09 Dec 2026 17:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-09T17:17:47.810784",
+    "feed_kommunen": []
+  },
+  {
+    "id": "57cfc4a794a8",
+    "title": "„Wir müssen miteinander sprechen!“",
+    "summary": "Gummersbach – Die „Omas gegen Rechts“ haben anlässlich der Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gestern eine Mahnwache auf dem Lindenplatz gehalten.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/---wir-m--ssen-miteinander-sprechen-----a-141606",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-09T17:17:47.810956",
+    "feed_kommunen": []
+  },
+  {
+    "id": "51dab5e98268",
+    "title": "„FLiP2Go“: Finanzbus der Sparkasse hält erstmals am Gymnasium Lindlar",
+    "summary": "Der Finanzbildungsbus „FLiP2Go“ der Kreissparkasse Köln hat am Gymnasium Lindlar sein erstes Mal im Oberbergischen Kreis haltgemacht.",
+    "link": "https://www.ksta.de/region/oberberg/lindlar/gymnasium-lindlar-finanzbildungsbus-flip2go-macht-station-1436443",
+    "published": "Wed, 09 Dec 2026 16:44:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-09T17:17:46.812114",
+    "feed_kommunen": []
+  },
+  {
+    "id": "898b25511f42",
+    "title": "Linie SB 56: Direkt von Much zum ICE-Bahnhof",
+    "summary": "Die Linie SB 56 verbindet Much über Drabenderhöhe künftig im täglichen Stundentakt direkt mit dem Schulzentrum in Bielstein.",
+    "link": "https://www.ksta.de/region/oberberg/much-und-wiehl-schnellbus-sb-56-wird-verlaengert-1436433",
+    "published": "Wed, 09 Dec 2026 16:33:33 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-09T17:17:46.812421",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8e8661dd3b07",
+    "title": "Heiliger in Wipperfürth: Nikolaus kommt einen Tag später zu 20 Kindern",
+    "summary": "Im Wipperfürther Haus der Familie feierten am Montag rund 20 Kinder mit ihren Eltern einen verspäteten Besuch des Nikolaus.",
+    "link": "https://www.ksta.de/region/oberberg/wipperfuerth/wipperfuerth-nikolaus-besuch-im-haus-der-familie-1436428",
+    "published": "Wed, 09 Dec 2026 16:31:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-09T17:17:46.812574",
+    "feed_kommunen": []
+  },
+  {
+    "id": "800ece7ccd2b",
+    "title": "Heimatverein Morsbach: Rundgang durch die Ortsgeschichte im Leerstand",
+    "summary": "Der Morsbacher Heimatverein zeigt in vier leer stehenden Ladenlokalen historische Fotos aus der Ortsgeschichte und belebt so den Ortskern.",
+    "link": "https://www.ksta.de/region/oberberg/morsbach/morsbach-heimatverein-zeigt-fotos-in-schaufenstern-1436420",
+    "published": "Wed, 09 Dec 2026 16:29:05 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-09T17:17:46.812725",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3cc0f52b16de",
+    "title": "Privater Weihnachtsmarkt: Zwischen Krippe und Polarexpress",
+    "summary": "Ralf und Sonja Haase verwandeln ihren Garten in Gogarten in ein Lichtermeer, dessen Erlös komplett dem Kinderhospiz Balthasar zugutekommt.",
+    "link": "https://www.ksta.de/region/oberberg/gogarten-privater-weihnachtsmarkt-fuer-kinderhospiz-balthasar-1436410",
+    "published": "Wed, 09 Dec 2026 16:25:43 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-09T17:17:46.812882",
+    "feed_kommunen": []
+  },
+  {
     "id": "30d91d35dc0b",
     "title": "Weihnachtsbaumverkauf in Jakobsholt wechselt den Namen",
     "summary": "Bei Sven und Lena Otto im Jakobsholt gibt es neben Weihnachtsbäumen eine Namensänderung. Aus „KiRa Weihnachtsbäume“ wird „Hof Otto Forst & Weihnachtsbäume“.",
