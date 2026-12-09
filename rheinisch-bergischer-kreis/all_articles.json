@@ -1,5 +1,18 @@
 [
   {
+    "id": "aa48d8611080",
+    "title": "Zum Entdecken: Neues zur Geschichte Kürtens",
+    "summary": "Der Geschichtsverein Kürten hat den 15. Band seiner „Kürtener Schriften“ vorgestellt. Es gibt viel zu entdecken in der ländlichen Gemeinde. Nicht nur Karlheinz Stockhausen spielte eine große Rolle in der Kürtener Geschichte, auch andere Prominente haben Spuren hinterlassen.",
+    "link": "https://in-gl.de/2026/12/09/zum-entdecken-neues-zur-geschichte-kuertens/",
+    "published": "Wed, 09 Dec 2026 17:01:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-09T22:15:45.207145",
+    "feed_kommunen": []
+  },
+  {
     "id": "cc86c40dc2d9",
     "title": "Mitten in der Nacht: Einbrecher wecken Frau in Odenthal – und flüchten",
     "summary": "Zwei Einbrüche in Odenthal beschäftigen die Polizei: In einem Fall wurde eine Terrassentür aufgebrochen, im anderen Fall die Überwachungskameras ausgeschaltet. Wer verdächtige Beobachtungen gemacht hat, soll sich melden.",
@@ -187,6 +200,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "9f4ec317a651",
+    "title": "20 Jahre AMAIDI: Engagement ohne Grenzen",
+    "summary": "Was 2006 als kleine Freiwilligenorganisation in Indien begann, ist heute ein internationales Netzwerk für gesellschaftliches Engagement. Die gemeinnützige Organisation AMAIDI mit Sitz in Overath feiert ihr 20-jähriges Bestehen. In mehr als 60 Ländern bringt sie Menschen, Unternehmen und gemeinnützige Projekte zusammen.",
+    "link": "https://in-gl.de/2026/12/09/20-jahre-amaidi-engagement-ohne-grenzen/",
+    "published": "Wed, 09 Dec 2026 07:04:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-09T22:15:45.207680",
+    "feed_kommunen": []
+  },
+  {
     "id": "6b0a06f85f45",
     "title": "„Für uns ist der Kranz ein echtes Geschenk“",
     "summary": "Kulinarischer Weihnachtsmarkt und verkaufsoffener Sonntag lockten viele Menschen nach Wermelskirchen. Die Telegrafenstraße blieb jedoch ruhig.",
@@ -212,6 +238,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-09T14:15:38.507978",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1e0bc14d661b",
+    "title": "Zwischen Weihnachtsfeier und Zumba – Winterprogramm im Mittendrin",
+    "summary": "Die Caritas-Begegnungsstätte MITTENDRIN lässt das Jahr mit einer Weihnachtsfeier, einem Reparatur-Café, einem Smartphone-Kurs und einer Wanderung durch das Bergische Land ausklingen. Im Januar starten mit Zumba Gold für Senior:innen und einem Literaturkreis zu Eva Menasses Roman „Alleinruhelage“ zwei weitere Angebote.",
+    "link": "https://in-gl.de/2026/12/09/zwischen-weihnachtsfeier-und-zumba-winterprogramm-im-mittendrin/",
+    "published": "Wed, 09 Dec 2026 06:21:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-09T22:15:45.208073",
     "feed_kommunen": []
   },
   {
@@ -1165,6 +1204,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "c5e8cebebd66",
+    "title": "Erasmus+-Programm am Gymnasium Herkenrath",
+    "summary": "Das Gymnasium Herkenrath ist erstmals Teil des europäischen Förderprogramms Erasmus+. Damit eröffnen sich neue Möglichkeiten für internationale Schüleraustausche und gemeinsame Projekte mit Schulen in anderen Ländern. Im kommenden Sommer geht es für die Schülerinnen und Schüler nach Italien.",
+    "link": "https://in-gl.de/2026/12/07/erasmus-programm-am-gymnasium-herkenrath/",
+    "published": "Mon, 07 Dec 2026 07:32:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-09T22:15:45.211598",
+    "feed_kommunen": []
   },
   {
     "id": "93b10f7323dd",
