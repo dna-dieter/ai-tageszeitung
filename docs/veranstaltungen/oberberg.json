@@ -310,6 +310,16 @@
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
+    "titel": "Konzert The Braggers",
+    "datum": "8. Jan 2027",
+    "datum_raw": "2027-01-08T19:30:00+01:00",
+    "ort": "Döörper Treff, Hochstraße 34, 51545 Waldbröl",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Konzert Tasteful Sound, Rock & Balladen"
+  },
+  {
     "titel": "Nachts im Museum",
     "datum": "9. Jan 2027",
     "datum_raw": "2027-01-09T17:00:00+01:00",
@@ -350,6 +360,16 @@
     "teaser": "Am 16. Januar 2027 wird Reichshof-Eckenhagen zum Treffpunkt für hochkarätigen Blues: Mundharmonika-Virtuose Chris Kramer und Hamburger Blues-Ikone Abi Wallenstein gestalten gemeinsam den dritten Neujahrs-Blues der Gemein"
   },
   {
+    "titel": "Bergische Kostümbörse",
+    "datum": "17. Jan 2027",
+    "datum_raw": "2027-01-17T10:00:00+01:00",
+    "ort": ":metabolon - Umweltlernort und Freizeitspass, Am Berkebach 1, 51789 Lindlar",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Ein Tag für Karneval und Umwelt Kommt vorbei und macht mit – gebt eure Kostüme eine zweite Chance und feiert mit uns die Vorfreude auf den Karneval! Die Bergische Kostümbörse am 17. Januar 2027 ist die perfekte Gelegenhe"
+  },
+  {
     "titel": "Nachts im Museum",
     "datum": "23. Jan 2027",
     "datum_raw": "2027-01-23T17:00:00+01:00",
@@ -388,15 +408,5 @@
     "link": "https://www.halle32.de/programm/jazzrausch-bigband-euphoria-1338/",
     "quelle": "Das Bergische",
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
-  },
-  {
-    "titel": "Don Quijote nach Miguel de Cervantes",
-    "datum": "17. Feb 2027",
-    "datum_raw": "2027-02-17T20:00:00+01:00",
-    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
-    "preis": "ab 19 €",
-    "link": "https://www.halle32.de/programm/don-quijote-nach-miguel-de-cervantes-1315/",
-    "quelle": "Das Bergische",
-    "teaser": "In dieser furiosen Fantasiekomödie nach Miguel de Cervantes inszeniert Jakob Nolte Don Quijote und Sancho Panza als zwei Schauspieler, die zwischen Dichtung und Wirklichkeit kämpfen. Don Quijote streitet für Ritterehre, "
   }
 ]
