@@ -1,5 +1,44 @@
 [
   {
+    "id": "2100b801f50c",
+    "title": "Brüsseler Platz: Stadt Köln könnte erneut Zwangsgeld drohen – Gericht entscheidet",
+    "summary": "Wegen mangelnden Lärmschutzes am Brüsseler Platz könnte der Stadt Köln erneut ein Zwangsgeld drohen. Eine Entscheidung des Gerichts steht noch aus.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-sued/bruesseler-platz-stadt-koeln-koennte-erneut-zwangsgeld-drohen-1437303",
+    "published": "Thu, 10 Dec 2026 15:35:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T16:19:17.113264",
+    "feed_kommunen": []
+  },
+  {
+    "id": "966fe6ec9c26",
+    "title": "Verkehrsbehinderungen am Samstag: Drei Demos in Köln geplant – Hinweise auf Gewaltaufrufe",
+    "summary": "Für das Wochenende sind in Köln drei Demonstrationen angemeldet. Die Polizei plant Kontrollstellen wegen Hinweisen auf Gewaltaufrufe.",
+    "link": "https://www.ksta.de/koeln/demos-in-koeln-polizei-plant-kontrollen-bei-gen-z-regelt-am-samstag-1437275",
+    "published": "Thu, 10 Dec 2026 15:17:55 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T16:19:17.113285",
+    "feed_kommunen": []
+  },
+  {
+    "id": "175b5574236a",
+    "title": "Betrugsversuch in Köln-Lindenthal: 78-Jährige durchschaut Telefonbetrüger – zwei Männer festgenommen",
+    "summary": "Eine Kölner Seniorin ist zum Schein auf die Forderung eines Telefonbetrügers eingegangen, wodurch die Polizei zwei Männer festnehmen konnte.",
+    "link": "https://www.ksta.de/koeln/lindenthal/lindenthal-veedel/koeln-lindenthal-78-jaehrige-durchschaut-telefonbetrueger-1437255",
+    "published": "Thu, 10 Dec 2026 15:12:13 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T16:19:17.113300",
+    "feed_kommunen": []
+  },
+  {
     "id": "1bd8d64757ed",
     "title": "Staatsschutz ermittelt: Männer attackieren und verletzen Soldaten in Köln",
     "summary": "In der Kölner Neustadt-Nord haben zwei Unbekannte einen uniformierten Soldaten (33) angegriffen und verletzt. Die Polizei Köln sucht nun nach Zeugen.",
@@ -10,6 +49,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-10T14:19:46.515134",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3f56989ea5e2",
+    "title": "Sie riefen „Kindermörder“: Bundeswehrsoldat in Köln angegriffen und verletzt",
+    "summary": "In der Kölner Neustadt-Nord haben zwei Unbekannte einen uniformierten Soldaten (33) angegriffen und verletzt. Die Polizei Köln sucht nun nach Zeugen.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/neustadt-nord/koeln-soldat-in-uniform-attackiert-1437216",
+    "published": "Thu, 10 Dec 2026 14:06:37 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T16:19:17.113314",
     "feed_kommunen": []
   },
   {
