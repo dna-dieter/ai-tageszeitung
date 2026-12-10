@@ -1,5 +1,44 @@
 [
   {
+    "id": "e990bd2ccea4",
+    "title": "Acht Minuten bis zum Patienten: Kölner Rettungsdienst soll schneller werden – Was die Stadt plant",
+    "summary": "In neun von zehn Notfällen soll der Rettungswagen spätestens acht Minuten nach Annahme des Notrufs am Einsatzort sein. Diese Quote verfehlt Köln bislang.",
+    "link": "https://www.ksta.de/koeln/acht-minuten-bis-zum-patientenkoelner-rettungsdienst-verfehlt-zielzeiten-ausbau-geplant-1435450",
+    "published": "Thu, 10 Dec 2026 11:14:18 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T11:19:56.270415",
+    "feed_kommunen": []
+  },
+  {
+    "id": "75a8c32a41fa",
+    "title": "Musik, Karneval, Wintermärkte: 16 Tipps für das Wochenende rund um Köln",
+    "summary": "Wochenendtipps: In Köln und Umgebung ist am Wochenende wieder einiges los.",
+    "link": "https://www.ksta.de/freizeit/wochenende-tipps-koeln-region-ausgehen-ausflug-veranstaltungen-kw-50-482023",
+    "published": "Thu, 10 Dec 2026 10:52:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T11:19:56.270441",
+    "feed_kommunen": []
+  },
+  {
+    "id": "540b55f2c92b",
+    "title": "Streit um Verträge: Neptunbad kündigt Mitgliedschaften – langjährige Besucher sind fassungslos",
+    "summary": "Das Neptunbad in Ehrenfeld hat zahlreichen Mitgliedern gekündigt. Betroffene vermuten eine Umstrukturierung und prüfen nun rechtliche Schritte.",
+    "link": "https://www.ksta.de/koeln/ehrenfeld/ehrenfeld/koeln-neptunbad-kuendigt-langjaehrigen-mitgliedern-1435427",
+    "published": "Thu, 10 Dec 2026 10:22:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T11:19:56.270462",
+    "feed_kommunen": []
+  },
+  {
     "id": "507b8318d525",
     "title": "Zusätzliche Züge und Personal: Mehr Stabilität auf wichtigen Rheinland-Linien",
     "summary": "Pro Bahn NRW erwartet mehr Stabilität auf RE5, RB25 und S6: Zusatzzüge, Personal und Puffer gegen vorzeitige Wenden.",
@@ -49,19 +88,6 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-10T07:19:06.548750",
-    "feed_kommunen": []
-  },
-  {
-    "id": "384cc5b94adb",
-    "title": "Acht Minuten bis zum Patienten: Kölner Rettungsdienst verfehlt Zielzeiten – Ausbau geplant",
-    "summary": "Die Stadt Köln will mit mehr Rettungswagen und neuen Wachen die Hilfsfristen verbessern, da die Zielvorgaben derzeit oft nicht erreicht werden.",
-    "link": "https://www.ksta.de/koeln/acht-minuten-bis-zum-patientenkoelner-rettungsdienst-verfehlt-zielzeiten-ausbau-geplant-1435450",
-    "published": "Thu, 10 Dec 2026 06:46:23 +0100",
-    "source": "Kölner Stadt-Anzeiger Köln",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-12-10T07:19:06.548763",
     "feed_kommunen": []
   },
   {
