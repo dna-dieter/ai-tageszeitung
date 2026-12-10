@@ -1,5 +1,48 @@
 [
   {
+    "id": "05c4c5c7f119",
+    "title": "Nachteule",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/waldohreule-a-141518",
+    "published": "Thu, 10 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T08:17:30.425117",
+    "feed_kommunen": []
+  },
+  {
+    "id": "465d01a442e0",
+    "title": "Programm der VHS Oberberg Frühling/Sommer 2027 veröffentlicht",
+    "summary": "Das Programm der VHS Oberberg Frühling/Sommer 2027 ist veröffentlicht. Kurse sind ab sofort buchbar.",
+    "link": "https://www.vhs-oberberg.de/",
+    "published": "Thu, 10 Dec 2026 07:54:01 +0100",
+    "source": "Stadt Wipperfürth (offiziell)",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-10T08:17:28.320162",
+    "feed_kommunen": [
+      "wipperfuerth"
+    ]
+  },
+  {
+    "id": "f6a6244bea62",
+    "title": "Bei einigen Punkten wurde es hitzig",
+    "summary": "Der Rat hat am Dienstag den Haushalt für 2027 beschlossen. Die Fraktion von Bündnis 90/Grüne hatte im Vorfeld einen Antrag zur Konsolidierung des Haushaltes gestellt, der jedoch scheiterte.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/bei-einigen-punkten-wurde-es-hitzig-76IUYNRKMEPGYX5VUDRFXHVR4M.html",
+    "published": "Thu, 10 Dec 2026 07:25:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-10T08:17:27.177669",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "f7a724c70687",
     "title": "Rücktritt zum Jahresende: Torsten Reisewitz hört in Schönenbach auf",
     "summary": "​​​​​​​Oberberg – Der SV Schönenbach wird die Rückrunde ohne Trainer Torsten Reisewitz angehen müssen – Der Coach möchte sich mit dem bestmöglichen Ergebnis verabschieden.",
@@ -40764,21 +40807,6 @@
       "engelskirchen"
     ],
     "fetched": "2026-07-22T09:34:49.955544"
-  },
-  {
-    "id": "5b21107e5da6",
-    "title": "Programm der VHS Oberberg Herbst/Winter 2026 veröffentlicht",
-    "summary": "Das Programm der VHS Oberberg Herbst/Winter 2026 ist veröffentlicht. Kurse sind ab sofort buchbar.",
-    "link": "https://www.vhs-oberberg.de/",
-    "published": "Wed, 22 Jul 2026 10:05:41 +0200",
-    "source": "Stadt Wipperfürth (offiziell)",
-    "kommunen": [
-      "wipperfuerth"
-    ],
-    "fetched": "2026-07-22T09:34:53.865584",
-    "feed_kommunen": [
-      "wipperfuerth"
-    ]
   },
   {
     "id": "c6dd0f209ee3",
