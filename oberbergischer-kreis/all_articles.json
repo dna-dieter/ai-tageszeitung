@@ -1,5 +1,76 @@
 [
   {
+    "id": "fdb948e740ab",
+    "title": "Auch in Hückeswagen weniger Blutspender",
+    "summary": "Die Schloss-Stadt liegt im Trend: Auch in Hückeswagen sinkt die Zahl der Blutspender, selbst wenn das Niveau im Vergleich zu anderen Kommunen noch hoch ist. Was sich die Blutspendebeauftragte fürs neue Jahr wünscht.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/auch-in-hueckeswagen-weniger-blutspender-K6SJ2P5IXLPEZI23CZO3SLAKBI.html",
+    "published": "Thu, 10 Dec 2026 09:00:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-10T09:17:24.152401",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "81bdbf0b09e7",
+    "title": "Oberbergisches Quartett hofft auf Punkte-Bescherung",
+    "summary": "Oberberg - Auch in der Bezirksliga findet der letzte Spieltag vor der Winterpause statt: Frielingsdorf ist bereits am Samstag in Hürth gefordert – Wipperfürth will die 20-Punkte-Marke knacken – Hohkeppel tritt gegen Schlusslicht Flittard an – Lindlar mit schwerer letzter Hürde vor dem Weihnachtsfest.",
+    "link": "http://www.oberberg-aktuell.de/fussball/oberbergisches-quartett-hofft-auf-punkte-bescherung-a-141609",
+    "published": "Thu, 10 Dec 2026 09:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth",
+      "lindlar"
+    ],
+    "fetched": "2026-12-10T09:17:28.170317",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f0d2778f5fad",
+    "title": "Greißner erwartet keinen Selbstläufer beim Tabellenvorletzten",
+    "summary": "Oberberg - In der Regionalliga muss Gelpe/Strombach zum Aufsteiger TuS Lintorf - Oberliga: Gummersbach II in Weiden gefordert - Löwen wollen sich bei Wölfe Voreifel nicht verstecken.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbrl---------a-141587",
+    "published": "Thu, 10 Dec 2026 09:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-10T09:17:28.170481",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6cceeef483bf",
+    "title": "Schließung der Dienststellen der Stadtverwaltung zum Jahresende",
+    "summary": "Die Dienststellen der Stadtverwaltung sind vom 24.12.2026 bis einschließlich 01.01.2027 für den Publikumsverkehr geschlossen.",
+    "link": "https://wipperfuerth.de/fileadmin/redaktion/Hansestadt_Wipperfuerth/Presse/2026/2026-12-10_Schliessung_Dienststellen_2026.pdf",
+    "published": "Thu, 10 Dec 2026 08:54:01 +0100",
+    "source": "Stadt Wipperfürth (offiziell)",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-10T09:17:25.593339",
+    "feed_kommunen": [
+      "wipperfuerth"
+    ]
+  },
+  {
+    "id": "87ac607a0cb6",
+    "title": "Sanierung der „Holperstrecke“ zwischen Nochen und Apfelbaum",
+    "summary": "Gummersbach – Straßen.NRW saniert Abschnitt der Nochener Straße in der kommenden Woche.",
+    "link": "http://www.oberberg-aktuell.de/gummersbach/sanierung-der----holperstrecke----zwischen-nochen-und-apfelbaum-a-141612",
+    "published": "Thu, 10 Dec 2026 08:22:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "morsbach",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-10T09:17:28.170580",
+    "feed_kommunen": []
+  },
+  {
     "id": "05c4c5c7f119",
     "title": "Nachteule",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
