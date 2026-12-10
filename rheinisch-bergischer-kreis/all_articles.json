@@ -1,5 +1,33 @@
 [
   {
+    "id": "949320598780",
+    "title": "Advent in Leverkusen: Flott in die Vorweihnachtszeit mit leuchtenden Mofas und schrillen Pullis",
+    "summary": "Weihnachtsmänner auf fein dekorierten Zweirädern, die durch die Stadt touren, Läufer in schrägen Weihnachtspullis, Duft von Glögg und Elchbratwurst, Kunsthandwerk und ganz viel Singen – das Adventswochenende in Leverkusen.",
+    "link": "https://rp-online.de/nrw/staedte/leverkusen/flott-in-die-vorweihnachtszeit-mit-leuchtenden-mofas-und-schrillen-pullis_aid-159747471",
+    "published": "Thu, 10 Dec 2026 17:00:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-10T17:16:08.680637",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "73ce58508e06",
+    "title": "„Mittendrin“: Ort der Gemeinschaft in neuen Räumen",
+    "summary": "Der Umzug ist geschafft, die Besucher:innen sind begeistert: Zentral gelegen, gut erreichbar, mit mehr Komfort fürs Küchenteam. Die beliebte Senioren-Begegnungsstätte „Mittendrin“ hat in der Odenthaler Straße ein neues Zuhause gefunden. Wir haben den neuen Standort besucht und mit Besucher:innen über Gemeinschaft und Einsamkeit im Alter gesprochen.",
+    "link": "https://in-gl.de/2026/12/10/mittendrin-ort-der-gemeinschaft-in-neuen-raumen-senioren-begegnungsstaette-bergisch-gladbach/",
+    "published": "Thu, 10 Dec 2026 15:28:02 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-10T17:15:42.730663",
+    "feed_kommunen": []
+  },
+  {
     "id": "d49baaa3144b",
     "title": "Weyermann-Saal im Bürgerhaus: Musikschule Leichlingen lädt zum Weihnachtskonzert",
     "summary": "Drei Stunden Musik bietet das Weihnachtskonzert der Musikschule Leichlingen am Sonntag im WeyermannSaal. Junge und ältere Schüler und Ensembles beteiligen sich.",
@@ -29,6 +57,32 @@
     "feed_kommunen": [
       "burscheid"
     ]
+  },
+  {
+    "id": "e865df1b046a",
+    "title": "Richtig anfeuern: Was Ofenbesitzer in Lindlar lernten",
+    "summary": "Rund 70 Gäste kamen zur Veranstaltung auf Metabolon in Lindlar und erfuhren, wie man den Ofen richtig bedient und Holz sicher verfeuert.",
+    "link": "https://www.ksta.de/region/rhein-berg/lindlar-tipps-fuer-das-heizen-mit-holz-auf-metabolon-1437331",
+    "published": "Thu, 10 Dec 2026 15:24:47 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T17:16:07.557848",
+    "feed_kommunen": []
+  },
+  {
+    "id": "dcc0343c1473",
+    "title": "Labordrohne in Hebborn: Stadt wartet weitere Tests ab",
+    "summary": "Die Stadt gibt ihr Grundstück am Hebborner Kreuz nur für Testflüge frei und wartet ab, ob die Drohne mit angepassten Anflügen leiser wird.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-stadt-wartet-drohnentests-in-hebborn-ab-1437317",
+    "published": "Thu, 10 Dec 2026 15:18:37 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T17:16:07.558011",
+    "feed_kommunen": []
   },
   {
     "id": "380f7cb94145",

@@ -13,6 +13,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "dcc0343c1473",
+    "title": "Labordrohne in Hebborn: Stadt wartet weitere Tests ab",
+    "summary": "Die Stadt gibt ihr Grundstück am Hebborner Kreuz nur für Testflüge frei und wartet ab, ob die Drohne mit angepassten Anflügen leiser wird.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-stadt-wartet-drohnentests-in-hebborn-ab-1437317",
+    "published": "Thu, 10 Dec 2026 15:18:37 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T17:17:50.165548",
+    "feed_kommunen": []
+  },
+  {
     "id": "0cdd93cfcc63",
     "title": "Kälte wird zur Lebensgefahr: Wohnhilfen Oberberg bitten um Mithilfe",
     "summary": "Oberberg - Auch in ländlichen Regionen leben Menschen auf der Straße - Wohnungslose Menschen erkennt man oft daran, dass sie mehrere Taschen, Rucksäcke oder einen Schlafsack mit sich führen.",
@@ -23,6 +36,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-10T15:21:48.642896",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e4d39c52e14c",
+    "title": "Linientaxi für Baldenberg: Schnellbus bis zum Siegburger ICE",
+    "summary": "Die Ovag kündigt zum Fahrplanwechsel am 13. Dezember Verbesserungen an: Baldenberg wird erstmals angebunden, der SB56 fährt bis Siegburg.",
+    "link": "https://www.ksta.de/region/oberberg/ovag-neuer-fahrplan-mit-schnellbus-sb56-und-linientaxi-1437293",
+    "published": "Thu, 10 Dec 2026 15:06:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-10T17:17:50.165994",
     "feed_kommunen": []
   },
   {
