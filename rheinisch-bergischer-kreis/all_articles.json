@@ -1,5 +1,85 @@
 [
   {
+    "id": "ddbb6a456963",
+    "title": "Kabarett in Leichlingen: Kartenvorverkauf für neues Programm der Weibs-Bilder",
+    "summary": "Karten gibt es bei den Kabarettistinnen, in der Buchhandlung Pavlik und im Schmuckgeschäft Höhn. Die Weibs-Bilder präsentieren sich an zwei Abenden im April.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-kartenvorverkauf-fuer-neues-programm-der-weibs-bilder_aid-159880731",
+    "published": "Fri, 11 Dec 2026 16:00:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-11T16:16:15.079384",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "8961619e830e",
+    "title": "Alte Kostüme gesucht: Zweite Chance für Karnevalsverkleidung",
+    "summary": "Kostüme, die eine zweite Chance bekommen: Wer sie bis 16. Januar auf dem Wertstoffhof in Bergisch Gladbach abgibt, hilft der Kostümbörse.",
+    "link": "https://www.ksta.de/region/rhein-berg/kostuemboerse-auf-metabolon-kostueme-gesucht-1438183",
+    "published": "Fri, 11 Dec 2026 15:15:39 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-11T16:16:13.433923",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c311a3099707",
+    "title": "Demokratiefitness: Lehrkräfte trainieren „Demokratiemuskeln“",
+    "summary": "Rund 90 Lehr- und Fachkräfte tauschten sich beim Netzwerktreffen im Kreishaus in Workshops über Demokratieförderung an Schulen aus.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-treffen-zur-demokratiefoerderung-1438175",
+    "published": "Fri, 11 Dec 2026 15:09:15 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T16:16:13.434006",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e673ea50a0e9",
+    "title": "Sülz- und Aggeraue: Overath fragt Bezirksregierung zu Gewerbe",
+    "summary": "Die Stadt soll mit der Bezirksregierung klären, was in den Auen von Sülz und Agger möglich ist – die Grünen lehnen schon die Prüfung ab.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-prueft-gewerbe-in-suelz-und-aggeraue-1438163",
+    "published": "Fri, 11 Dec 2026 15:00:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-11T16:16:13.434091",
+    "feed_kommunen": []
+  },
+  {
+    "id": "314fde5ba0bc",
+    "title": "Frühmittelalterliche Fliehburg: Neuer Band der Kürtener Schriften",
+    "summary": "Der 15. Band der „Kürtener Schriften“ ist erschienen: Bürgermeister Mario Bredow lobt die Ausdauer der Ehrenamtlichen im Geschichtsverein.",
+    "link": "https://www.ksta.de/region/rhein-berg/kuerten/kuertener-schriften-band-15-des-geschichtsvereins-da-1438160",
+    "published": "Fri, 11 Dec 2026 14:58:34 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kuerten"
+    ],
+    "fetched": "2026-12-11T16:16:13.434168",
+    "feed_kommunen": []
+  },
+  {
+    "id": "047bc565c438",
+    "title": "Nachtflug Köln/Bonn: Land hebt Befristung 2030 auf",
+    "summary": "Das NRW-Verkehrsministerium gibt dem Antrag des Flughafens Köln/Bonn statt, Bürgermeister aus dem Kreis üben deutliche Kritik daran.",
+    "link": "https://www.ksta.de/region/rhein-berg/flughafen-koeln-bonn-nachtflugregelung-unbefristet-verlaengert-1438156",
+    "published": "Fri, 11 Dec 2026 14:56:18 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T16:16:13.434251",
+    "feed_kommunen": []
+  },
+  {
     "id": "9f51db5f3a31",
     "title": "Stadt Wermelskirchen spricht von „Lebensgefahr“ und fällt Bäume auf dem Friedhof",
     "summary": "Die so genannten „Gefahrenbäume“ fallen ab Dienstag auf dem Stadtfriedhof an der Berliner Straße. Bürger werden um Verständnis gebeten. Und sie sollen die Absperrungen berücksichtigen.",
