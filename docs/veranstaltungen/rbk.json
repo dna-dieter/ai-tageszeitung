@@ -120,16 +120,6 @@
     "teaser": "Kork & Kante laden Sie zu einer gemütlichen kleinen Wanderung durch die Adventszeit ein. Startend wieder an der Kirche (Odenthaler Str. 3 in 51515 Kürten Bechen). Entlang der Strecke warten Überraschungen und andere „Tro"
   },
   {
-    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T13:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
-  },
-  {
     "titel": "Märchenwald Winterzauber",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T13:00:00+01:00",
@@ -138,6 +128,16 @@
     "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
     "quelle": "Das Bergische",
     "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
+  },
+  {
+    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T13:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
   },
   {
     "titel": "Weihnachtsmarkt auf Gut Hungenbach",
@@ -150,16 +150,6 @@
     "teaser": "Im romantischen Ambiente des Gut Hungenbach entfaltet sich an zwei Adventswochenenden ein Weihnachtsmarkt voller Magie. Handverlesene Stände, weihnachtliche Kostbarkeiten und liebevoll zubereitete Spezialitäten laden zum"
   },
   {
-    "titel": "Advent am Dom ",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T14:00:00+01:00",
-    "ort": "St. Mariä Heimsuchung in Marialinden, Marienkirchplatz, 51491 Overath",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Rund um unsere Feuerkörbe bieten wir Glühwein, Kinderpunsch, Reibekuchen, Pommes, Plätzchen an. Ab 14 Uhr in der Kirche Vorlesen im Advent ."
-  },
-  {
     "titel": "WINTERHERZ – Ein Weihnachtsmusical von Kindern für Kinder ",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T14:00:00+01:00",
@@ -168,6 +158,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Fünf Mädchen stehen auf der Bühne und nehmen euch mit in die zauberhafte Welt von WINTERHERZ! In den vergangenen Monaten haben sie in unserem Musicalkurs gemeinsam gesungen, gespielt, geprobt und eine eigene Bühnenpräsen"
+  },
+  {
+    "titel": "Advent am Dom ",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T14:00:00+01:00",
+    "ort": "St. Mariä Heimsuchung in Marialinden, Marienkirchplatz, 51491 Overath",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Rund um unsere Feuerkörbe bieten wir Glühwein, Kinderpunsch, Reibekuchen, Pommes, Plätzchen an. Ab 14 Uhr in der Kirche Vorlesen im Advent ."
   },
   {
     "titel": "Weihnachtsmarkt: Ä Tännschen please!",
