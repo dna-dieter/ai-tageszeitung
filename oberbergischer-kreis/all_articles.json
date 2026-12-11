@@ -1,5 +1,64 @@
 [
   {
+    "id": "8073cab63468",
+    "title": "Stadt Hückeswagen zahlt weiter fürs „Start“-Projekt",
+    "summary": "Bei „Start“ wird jungen Menschen der Einstieg ins Berufsleben ermöglicht. Der Stadtrat beschloss einstimmig den Zuschuss der Stadt für 2027 zum Projekt derÖkumenischen Initiative.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/stadt-hueckeswagen-zahlt-weiter-fuers-start-projekt-3SDX2NTAJOPRLGB2ZJY45MLPWU.html",
+    "published": "Fri, 11 Dec 2026 09:00:01 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-11T09:18:31.957070",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "581975db40f1",
+    "title": "Radervormwald: Lasse Hocker wird zum besten Kfz-Mechatroniker Deutschlands gekürt",
+    "summary": "Seit wenigen Wochen ist Lasse Hocker offiziell der beste Kfz-Mechatroniker in Deutschland. Normalerweise hätte der 26-Jährige bei dem Bundeswettbewerb gar nicht teilgenommen. Warum er bei der nächsten Europameisterschaft dennoch nicht antreten darf.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/radervormwald-lasse-hocker-wird-zum-besten-kfz-mechatroniker-deutschlands-gekuert-6MOXUGHWVVFJUTT4PEZAK6D5AA.html",
+    "published": "Fri, 11 Dec 2026 09:00:01 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-11T09:18:32.540656",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "654f2670784d",
+    "title": "(Update 2) Ford-Aus: Landrat besorgt – 3.578 Autojobs in Oberberg",
+    "summary": "Update: Landrat Grootens sieht im Ford-Aus ein Warnsignal für Oberberg. Eine exklusive Auswertung zählt 3.578 Beschäftigte im Oberberger Autobau.",
+    "link": "https://www.news-on-tour.de/347968/oberberg-ford-aus-autobau/",
+    "published": "Fri, 11 Dec 2026 07:38:29 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T09:18:31.286208",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e0ab85b4898e",
+    "title": "Pressemitteilung OBK: Große Resonanz auf Aktionstag NEIN zu Gewalt",
+    "summary": "Starkes oberbergisches Netzwerk hat Zeichen gegen Gewalt an Frauen und Mädchen gesetzt",
+    "link": "https://www.nuembrecht.de/buergerinfo/?tx_news_pi1%5Bnews%5D=2028&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=7c692a31e4d72736cb30117860cbe19b",
+    "published": "Fri, 11 Dec 2026 08:36:35 +0100",
+    "source": "Gemeinde Nümbrecht (offiziell)",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-11T09:18:43.697604",
+    "feed_kommunen": [
+      "nuembrecht"
+    ]
+  },
+  {
     "id": "2179e2859440",
     "title": "Tierliebe",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
@@ -1296,19 +1355,6 @@
       "hueckeswagen",
       "radevormwald"
     ]
-  },
-  {
-    "id": "7d3a1f22c493",
-    "title": "Oberberg: 3.578 Jobs im Autobau – wen das Ford-Aus trifft, bleibt offen",
-    "summary": "Ford-Aus: Eine exklusive Auswertung zählt 3.578 Beschäftigte im Oberberger Autobau, die Zahl der Auspendler im Kölner Autobau bleibt gesperrt.",
-    "link": "https://www.news-on-tour.de/347968/oberberg-ford-aus-autobau/",
-    "published": "Tue, 08 Dec 2026 16:12:30 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "gummersbach"
-    ],
-    "fetched": "2026-12-08T17:17:17.259605",
-    "feed_kommunen": []
   },
   {
     "id": "5a84c9805a04",
