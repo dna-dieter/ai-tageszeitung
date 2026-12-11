@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt Radevormwald",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T14:00:00+01:00",
-    "ort": "Marktplatz Radevormwald, Markt 1, 42477 Radevormwald",
-    "preis": "",
-    "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
-    "quelle": "Das Bergische",
-    "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
-  },
-  {
-    "titel": "Christkindmarkt Engelskirchen",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T14:00:00+01:00",
-    "ort": "Engel-Museum, Engels-Platz 7, 51766 Engelskirchen",
-    "preis": "",
-    "link": "http://www.engelskirchen.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
-  },
-  {
-    "titel": "Die gemütliche Kurzstrecke",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T14:00:00+01:00",
-    "ort": "Eissporthalle Wiehl, Mühlenstraße 23, 51674 Wiehl",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "einfache Wege, ca. 4-5 km Schlusseinkehr: möglich Veranstalter: SGV Abteilung Homburger Land Treffpunkt: 14:00 Uhr Wiehl, Parkplatz Vorderbereich Eissporthalle Wanderführer: Rosemarie Romboy"
-  },
-  {
     "titel": "Adventstreff Rathausplatz",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T15:00:00+01:00",
@@ -100,6 +70,16 @@
     "teaser": "Der Budenzauber findet am Samstag von 13:00 – 22:00 Uhr und am Sonntag von 11:00 – 18:00 Uhr statt. Veranstalter: Gemeinde Nümbrecht und örtliche Vereine/ Gastronomie Veranstaltungsort: Nümbrecht (Dorfplatz)"
   },
   {
+    "titel": "Weihnachtsmarkt Radevormwald",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T10:00:00+01:00",
+    "ort": "Marktplatz Radevormwald, Markt 1, 42477 Radevormwald",
+    "preis": "",
+    "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
+    "quelle": "Das Bergische",
+    "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
+  },
+  {
     "titel": "Kleiner Weihnachtsmarkt in Eiershagen",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T10:00:00+01:00",
@@ -118,6 +98,16 @@
     "link": "https://panarbora.de/feiern-in-panarbora",
     "quelle": "Das Bergische",
     "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
+  },
+  {
+    "titel": "Christkindmarkt Engelskirchen",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T11:00:00+01:00",
+    "ort": "Engel-Museum, Engels-Platz 7, 51766 Engelskirchen",
+    "preis": "",
+    "link": "http://www.engelskirchen.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
   },
   {
     "titel": "Weihnachtsmarkt auf dem Biohof Klein",
