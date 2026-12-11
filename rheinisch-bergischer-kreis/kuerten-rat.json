@@ -1,7 +1,7 @@
 {
   "quelle": "https://www.kuerten.de/sitzungen/",
   "portal": "https://sessionnet.owl-it.de/kuerten/bi/info.asp",
-  "aktualisiert": "2026-12-08T19:20:15",
+  "aktualisiert": "2026-12-11T13:20:52",
   "kommende": [
     {
       "datum": "2026-12-16",
@@ -15,7 +15,7 @@
           "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128393&type=do"
         },
         {
-          "art": "Aktualisierte Tagesordnung; Stand: 08.12.2026",
+          "art": "Aktualisierte Tagesordnung; Stand: 11.12.2026",
           "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128571&type=do"
         }
       ]
@@ -46,7 +46,7 @@
         "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128393&type=do"
       },
       {
-        "art": "Aktualisierte Tagesordnung; Stand: 08.12.2026",
+        "art": "Aktualisierte Tagesordnung; Stand: 11.12.2026",
         "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128571&type=do"
       }
     ]

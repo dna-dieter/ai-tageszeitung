@@ -1,5 +1,65 @@
 [
   {
+    "id": "3e95b375fb54",
+    "title": "Bezirksregierung genehmigt Abwasserbeseitigungskonzept der Stadt Bergisch Gladbach",
+    "summary": "Die Bezirksregierung Köln hat das Abwasserbeseitigungskonzept (ABK) der Stadt Bergisch Gladbach für den Zeitraum von 2027 bis 2032 unter Vorbehalt genehmigt. Damit ist ein wichtiger Meilenstein für die Weiterentwicklung der städtischen Abwasserinfrastruktur, den Gewässerschutz und die Stadtentwicklung erreicht. Das Konzept umfasst insgesamt 288 Maßnahmen. Schwerpunkte sind die Umsetzung des nordrh",
+    "link": "http://www.bergischgladbach.de/Newsdetails.aspx?NewsId=52926",
+    "published": "2026-12-11 12:40:48",
+    "source": "Stadt Bergisch Gladbach (offiziell)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-11T13:16:09.349370",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "bdd3344f66ad",
+    "title": "Die Dellmark: Eine Währung nur für Wermelskirchen",
+    "summary": "WiW hat mit der Idee etwas Besonderes erschaffen. Gerade zur Weihnachtszeit ist sie vielleicht auch ein beliebtes Geschenk, die besondere Mark.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/die-dellmark-eine-waehrung-nur-fuer-wermelskirchen-HSNT7LXNB5BZRA5QVMY7GQ2HU4.html",
+    "published": "Fri, 11 Dec 2026 12:30:00 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-11T13:16:06.137632",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
+    "id": "073759f17175",
+    "title": "Einbruch an der Trompete: Tabak aus Tankstelle gestohlen",
+    "summary": "Zwei Täter verschafften sich gewaltsam Zugang zum Innenraum der Tankstelle und stahlen Tabakwaren. Die Polizei bittet Zeugen, sich bei ihr zu melden.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-tabak-aus-tankstelle-gestohlen_aid-159883357",
+    "published": "Fri, 11 Dec 2026 12:17:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-11T13:16:10.927116",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "54ceabbc2be0",
+    "title": "Verzögerung an Brücke in Leverkusen bleibt: RB 48 nach Generalsanierung wieder mit vollem Angebot unterwegs",
+    "summary": "Mit dem Ende der Generalsanierung der rechten Rheinstrecke verbessert sich das Angebot des Regionalzuges, der auch in Leverkusen und Leichlingen hält. Allein: Über die Wupper in Opladen gibt es weiterhin Tempodrosselung.",
+    "link": "https://rp-online.de/nrw/staedte/leverkusen/leverkusen-rb-48-nach-generalsanierung-wieder-vollem-angebot-unterwegs_aid-159838187",
+    "published": "Fri, 11 Dec 2026 12:16:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-11T13:16:10.927346",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
     "id": "b6d359ec584b",
     "title": "Standorte der mobilen Geschwindigkeitsüberwachung",
     "summary": "In dieser Woche sind folgende Messestellen vorgesehen: Freitag, 11.12.2026: Franz-Heider-Straße, Oberheidkamper Straße, Mutzer StraßeSamstag, 12.12.2026: Auf der Kaule, Dellbrücker Straße In der nächsten Woche sind folgende Messestellen vorgesehen: Montag, 14.12.2026: Odenthaler Straße, Saaler Straße, An der EngelsfuhrDienstag, 15.12.2026: Richard-Zanders-Straße, Brüderstraße, SteinbrecheMittwoch,",
@@ -14,6 +74,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "6e755022099a",
+    "title": "POL-RBK: Bergisch Gladbach - Schockanruf bei Senior erfolgreich",
+    "summary": "Bergisch Gladbach (ots) - Ein Familienmitglied hat angeblich einen schweren Verkehrsunfall verursacht. Nur durch die Zahlung einer hohen Kaution käme es frei. Mit dieser Masche waren Betrüger erneut erfolgreich. Am Mittwochnachmittag (09.12.) ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6408518",
+    "published": "Fri, 11 Dec 2026 12:00:56 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-11T13:16:07.733225",
+    "feed_kommunen": []
   },
   {
     "id": "e450444e06b8",
@@ -70,6 +143,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "37b9c7b0a1ec",
+    "title": "Rhein-Berg will die Kreisumlage zweimal deutlich erhöhen",
+    "summary": "Auch der Rheinisch-Bergischer Kreis leidet unter der finanziell äußerst angespannte Situation. Daher soll der Beitrag, den die acht Städte und Gemeinden an die Kreisverwaltung zahlen, in zwei Schritten heraufgesetzt werden. Das setze die Städte weiter unter Druck, sagt Landrat Arne von Boetticher. Es gebe aber keinen anderen Weg.",
+    "link": "https://in-gl.de/2026/12/11/rhein-berg-will-die-kreisumlage-zweimal-deutlich-erhoehen/",
+    "published": "Fri, 11 Dec 2026 08:30:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T13:15:40.079368",
+    "feed_kommunen": []
+  },
+  {
     "id": "961a4391ec8f",
     "title": "Integriertes städtebauliches Entwicklungskonzept (ISEK)   Burscheid 2030 - Altstadt",
     "summary": "Stadt Burscheid beantragt Städtebaufördermittel",
@@ -98,6 +184,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "0e6503dd0bd1",
+    "title": "„Wohnzimmer für Alle“ sammelt für Streetwork",
+    "summary": "Ein Busticket, ein Paar Schuhe oder Verbandsmaterial: Oft sind es alltägliche Dinge, die Menschen auf der Straße dringend benötigen. Die Streetworkerinnen des Netzwerks Wohnungsnot unterstützen Betroffene im gesamten Rheinisch-Bergischen Kreis und helfen dort, wo es gerade nötig ist. Um diese Arbeit zu unterstützen startet das „Wohnzimmer für Alle“ in Bergisch Gladbach eine Spendenaktion.",
+    "link": "https://in-gl.de/2026/12/11/wohnzimmer-fuer-alle-sammelt-fuer-streetwork/",
+    "published": "Fri, 11 Dec 2026 07:45:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-11T13:15:40.079659",
+    "feed_kommunen": []
   },
   {
     "id": "ca1d9c80d444",
