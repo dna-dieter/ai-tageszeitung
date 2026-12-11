@@ -1,5 +1,63 @@
 [
   {
+    "id": "4be82b790e88",
+    "title": "Bergneustadt: 45-Jähriger bei Unfall schwer verletzt – dazu fünf weitere Polizeimeldungen",
+    "summary": "Sechs Polizeimeldungen aus Oberberg: In Bergneustadt wurde ein 45-Jähriger bei einem Unfall an der Kölner Straße schwer verletzt, dazu Unfälle in Derschlag, Wiehl und Gummersbach, Betrugsmaschen und ein Einbruch in Waldbröl.",
+    "link": "https://www.news-on-tour.de/348073/bergneustadt-unfaelle-koelner-strasse/",
+    "published": "Fri, 11 Dec 2026 11:00:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel",
+      "wiehl",
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:01.683767",
+    "feed_kommunen": []
+  },
+  {
+    "id": "763dbef91c91",
+    "title": "Polizei ermittelt: Fälle von versuchtem Immobilien-Betrug",
+    "summary": "Oberberg - Kriminelle wollten Senioren in Gummersbach und Wiehl hinters Licht führen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/polizei-ermittelt--f--lle-von-versuchtem-immobilien-betrug-a-141690",
+    "published": "Fri, 11 Dec 2026 11:42:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:33.533738",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7de17300d2a6",
+    "title": "POL-GM: Polizei ermittelt zwei Unfallfahrer",
+    "summary": "Wiehl; Gummersbach: (ots) - Gleich zweimal kam es am Donnerstag (10. Dezember) zu Verkehrsunfällen, bei denen die Verursacher anschließend von der Unfallstelle flüchteten. In beiden Fällen konnte die Polizei die Verantwortlichen ermitteln. Gegen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408411",
+    "published": "Fri, 11 Dec 2026 11:02:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.041971",
+    "feed_kommunen": []
+  },
+  {
+    "id": "96ae3b02d924",
+    "title": "POL-GM: Verdächtige Kontaktaufnahmen rund um Immobilien",
+    "summary": "Gummersbach; Wiehl: (ots) - Ein lukratives Kaufangebot für das eigene Haus oder eine vermeintlich unverbindliche Immobilienbewertung: Die Polizei warnt vor möglichen Betrugsversuchen und rät zur Vorsicht. In einem Wohngebiet in Niederseßmar ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408410",
+    "published": "Fri, 11 Dec 2026 11:01:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042163",
+    "feed_kommunen": []
+  },
+  {
     "id": "b1865a14cbc1",
     "title": "Weihnachtsderby in Bielstein: Wer geht mit einem guten Gefühl in die Winterpause?",
     "summary": "Oberberg - Zum Abschluss des Fußballjahres wird in den Kreisligen der 14. Spieltag nachgeholt - Im bergischen Oberhaus steht noch einmal ein Nachbarschaftsduell auf dem Programm - Kreisliga B: Weiershagen fährt ohne seine beiden besten Torschützen nach Rossenbach.",
@@ -6488,6 +6546,36 @@
       "wiehl"
     ],
     "fetched": "2026-12-11T10:17:53.647941",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6c79acef0437",
+    "title": "Neues VHS-Programm online",
+    "summary": "Das neue Programm der VHS Oberberg für Frühling und Sommer 2027 liegt vor: Bereits ab Montag, 14. Dezember 2026, sind alle Kurse online buchbar.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9650-neues-vhs_programm-online.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-11T12:18:36.800780",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "662fe9723dce",
+    "title": "Freudiger Chorgesang im Rathaus",
+    "summary": "Einmal im Jahr füllt sich der Ratssaal mit ansteckender weihnachtlicher Fröhlichkeit – wenn die Chöre der Helen-Keller-Schule zu Gast sind. Gestern sorgten die Kinder und Jugendlichen wieder für festliche Stimmung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9651-freudiger-chorgesang-im-rathaus.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-11T12:18:36.800990",
     "feed_kommunen": [
       "wiehl"
     ]

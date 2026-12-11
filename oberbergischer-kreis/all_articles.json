@@ -1,5 +1,100 @@
 [
   {
+    "id": "4be82b790e88",
+    "title": "Bergneustadt: 45-Jähriger bei Unfall schwer verletzt – dazu fünf weitere Polizeimeldungen",
+    "summary": "Sechs Polizeimeldungen aus Oberberg: In Bergneustadt wurde ein 45-Jähriger bei einem Unfall an der Kölner Straße schwer verletzt, dazu Unfälle in Derschlag, Wiehl und Gummersbach, Betrugsmaschen und ein Einbruch in Waldbröl.",
+    "link": "https://www.news-on-tour.de/348073/bergneustadt-unfaelle-koelner-strasse/",
+    "published": "Fri, 11 Dec 2026 11:00:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel",
+      "wiehl",
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:01.683767",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6c4c121ddbd6",
+    "title": "Silberschmuck und Winterjacken gestohlen",
+    "summary": "Waldbröl – Unbekannte brachen in ein Geschäft an der Hochstraße ein.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/silberschmuck-und-winterjacken-gestohlen-a-141692",
+    "published": "Fri, 11 Dec 2026 11:59:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-11T12:18:33.533322",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3cd84acf5b4b",
+    "title": "„Bucklige Welt“ neu aufgelegt",
+    "summary": "Oberberg - Naturkundliche Schriftenreihe für das Oberbergische kehrt zurück – Der neue Band ist ab sofort erhältlich – Dr. Gero Karthaus und Heinz Kowalski suchen weitere Mitstreiter.",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/---bucklige-welt----neu-aufgelegt-a-141684",
+    "published": "Fri, 11 Dec 2026 11:56:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T12:18:33.533525",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ecd48f7f39b6",
+    "title": "Sicherheitslücke ermöglicht Zugriff auf Messenger-Konten",
+    "summary": "Engelskirchen – Die Polizei warnt vor einer Betrugsmasche über Messengerdienste.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/sicherheitsl--cke-erm--glicht-zugriff-auf-messenger-konten-a-141691",
+    "published": "Fri, 11 Dec 2026 11:52:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-11T12:18:33.533638",
+    "feed_kommunen": []
+  },
+  {
+    "id": "763dbef91c91",
+    "title": "Polizei ermittelt: Fälle von versuchtem Immobilien-Betrug",
+    "summary": "Oberberg - Kriminelle wollten Senioren in Gummersbach und Wiehl hinters Licht führen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/polizei-ermittelt--f--lle-von-versuchtem-immobilien-betrug-a-141690",
+    "published": "Fri, 11 Dec 2026 11:42:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:33.533738",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e45de49c23dc",
+    "title": "Zusammenstoß beim Abbiegen",
+    "summary": "Gummersbach - Bei der Kollision zweier Fahrzeuge in Derschlag wurde eine Beteiligte leicht verletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zusammensto---beim-abbiegenff-a-141688",
+    "published": "Fri, 11 Dec 2026 11:28:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:33.533835",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e1f32517714f",
+    "title": "45-Jähriger bei Verkehrsunfall schwer verletzt",
+    "summary": "Bergneustadt – Auf der Kölner Straße stießen am Donnerstagnachmittag zwei Autos zusammen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/---j--hriger-bei-verkehrsunfall-schwer-verletzt-a-141687",
+    "published": "Fri, 11 Dec 2026 11:22:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-11T12:18:33.533955",
+    "feed_kommunen": []
+  },
+  {
     "id": "1d57ad333f25",
     "title": "Tacheles stattet SV Linde mit Trikots aus",
     "summary": "Ein neuer Trikotsatz für die zweite Herrenmannschaft des SV Linde kommt diesmal nicht von einem Unternehmen, sondern von einer Karnevalsband: Die oberbergische Gruppe Tacheles unterstützt die Fußballer mit neuer Spielkleidung. Die Musiker gehen neben ihren regulären Berufen auf die Bühne und sind sehr erfolgreich im Karneval auch außerhalb des Rheinlandes unterwegs. Dass Band und Fußballmannschaft",
@@ -10,6 +105,87 @@
       "lindlar"
     ],
     "fetched": "2026-12-11T11:17:28.880911",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7de17300d2a6",
+    "title": "POL-GM: Polizei ermittelt zwei Unfallfahrer",
+    "summary": "Wiehl; Gummersbach: (ots) - Gleich zweimal kam es am Donnerstag (10. Dezember) zu Verkehrsunfällen, bei denen die Verursacher anschließend von der Unfallstelle flüchteten. In beiden Fällen konnte die Polizei die Verantwortlichen ermitteln. Gegen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408411",
+    "published": "Fri, 11 Dec 2026 11:02:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.041971",
+    "feed_kommunen": []
+  },
+  {
+    "id": "96ae3b02d924",
+    "title": "POL-GM: Verdächtige Kontaktaufnahmen rund um Immobilien",
+    "summary": "Gummersbach; Wiehl: (ots) - Ein lukratives Kaufangebot für das eigene Haus oder eine vermeintlich unverbindliche Immobilienbewertung: Die Polizei warnt vor möglichen Betrugsversuchen und rät zur Vorsicht. In einem Wohngebiet in Niederseßmar ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408410",
+    "published": "Fri, 11 Dec 2026 11:01:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042163",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bf1ae90c79a9",
+    "title": "POL-GM: Silberschmuck und Winterjacken gestohlen",
+    "summary": "Waldbröl (ots) - Unbekannte sind in Geschäftsräume in der Hochstraße in Waldbröl eingebrochen. Zwischen Mittwoch (9. Dezember), 13 Uhr, und Donnerstag (10. Dezember), 9:30 Uhr, hebelten Unbekannte die Eingangstür eines Geschäfts auf. Sie ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408406",
+    "published": "Fri, 11 Dec 2026 11:01:01 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-11T12:18:32.042378",
+    "feed_kommunen": []
+  },
+  {
+    "id": "889494c4d8bd",
+    "title": "POL-GM: 45-Jähriger bei Verkehrsunfall schwer verletzt",
+    "summary": "Bergneustadt (ots) - Bei einem Verkehrsunfall im Einmündungsbereich der Kölner Straße und der Straße \"Am Wäcker\" sind am Donnerstagmittag (10. Dezember) zwei Autofahrende verletzt worden. Ein 45-Jähriger aus Gummersbach erlitt schwere ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408405",
+    "published": "Fri, 11 Dec 2026 11:00:39 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042597",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f6bac44baf74",
+    "title": "POL-GM: Zusammenstoß beim Abbiegen",
+    "summary": "Gummersbach (ots) - Bei einem Verkehrsunfall auf der Kölner Straße in Derschlag ist am Donnerstagmorgen (10. Dezember) eine 51-jährige Autofahrerin leicht verletzt worden. Die Frau aus Gummersbach war gegen 5:50 Uhr mit ihrem BMW in Fahrtrichtung ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408404",
+    "published": "Fri, 11 Dec 2026 11:00:35 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042801",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3d408b94d051",
+    "title": "POL-GM: Sicherheitslücke ermöglicht Zugriff auf Messenger-Konten - Polizei warnt vor Betrugsversuchen",
+    "summary": "Engelskirchen (ots) - Eine 31-jährige Engelskirchenerin ist Ende November ins Visier von Betrügern geraten. Unbekannte verschafften sich offenbar Zugriff auf ihr Messenger-Konto und schrieben ihrem Partner in ihrem Namen. In der Nachricht ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408403",
+    "published": "Fri, 11 Dec 2026 11:00:32 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-11T12:18:32.043035",
     "feed_kommunen": []
   },
   {
@@ -64210,6 +64386,36 @@
       "wiehl"
     ],
     "fetched": "2026-12-11T10:17:53.647941",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6c79acef0437",
+    "title": "Neues VHS-Programm online",
+    "summary": "Das neue Programm der VHS Oberberg für Frühling und Sommer 2027 liegt vor: Bereits ab Montag, 14. Dezember 2026, sind alle Kurse online buchbar.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9650-neues-vhs_programm-online.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-11T12:18:36.800780",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "662fe9723dce",
+    "title": "Freudiger Chorgesang im Rathaus",
+    "summary": "Einmal im Jahr füllt sich der Ratssaal mit ansteckender weihnachtlicher Fröhlichkeit – wenn die Chöre der Helen-Keller-Schule zu Gast sind. Gestern sorgten die Kinder und Jugendlichen wieder für festliche Stimmung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9651-freudiger-chorgesang-im-rathaus.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-11T12:18:36.800990",
     "feed_kommunen": [
       "wiehl"
     ]

@@ -1,5 +1,103 @@
 [
   {
+    "id": "4be82b790e88",
+    "title": "Bergneustadt: 45-Jähriger bei Unfall schwer verletzt – dazu fünf weitere Polizeimeldungen",
+    "summary": "Sechs Polizeimeldungen aus Oberberg: In Bergneustadt wurde ein 45-Jähriger bei einem Unfall an der Kölner Straße schwer verletzt, dazu Unfälle in Derschlag, Wiehl und Gummersbach, Betrugsmaschen und ein Einbruch in Waldbröl.",
+    "link": "https://www.news-on-tour.de/348073/bergneustadt-unfaelle-koelner-strasse/",
+    "published": "Fri, 11 Dec 2026 11:00:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel",
+      "wiehl",
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:01.683767",
+    "feed_kommunen": []
+  },
+  {
+    "id": "763dbef91c91",
+    "title": "Polizei ermittelt: Fälle von versuchtem Immobilien-Betrug",
+    "summary": "Oberberg - Kriminelle wollten Senioren in Gummersbach und Wiehl hinters Licht führen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/polizei-ermittelt--f--lle-von-versuchtem-immobilien-betrug-a-141690",
+    "published": "Fri, 11 Dec 2026 11:42:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:33.533738",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e45de49c23dc",
+    "title": "Zusammenstoß beim Abbiegen",
+    "summary": "Gummersbach - Bei der Kollision zweier Fahrzeuge in Derschlag wurde eine Beteiligte leicht verletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zusammensto---beim-abbiegenff-a-141688",
+    "published": "Fri, 11 Dec 2026 11:28:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:33.533835",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7de17300d2a6",
+    "title": "POL-GM: Polizei ermittelt zwei Unfallfahrer",
+    "summary": "Wiehl; Gummersbach: (ots) - Gleich zweimal kam es am Donnerstag (10. Dezember) zu Verkehrsunfällen, bei denen die Verursacher anschließend von der Unfallstelle flüchteten. In beiden Fällen konnte die Polizei die Verantwortlichen ermitteln. Gegen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408411",
+    "published": "Fri, 11 Dec 2026 11:02:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.041971",
+    "feed_kommunen": []
+  },
+  {
+    "id": "96ae3b02d924",
+    "title": "POL-GM: Verdächtige Kontaktaufnahmen rund um Immobilien",
+    "summary": "Gummersbach; Wiehl: (ots) - Ein lukratives Kaufangebot für das eigene Haus oder eine vermeintlich unverbindliche Immobilienbewertung: Die Polizei warnt vor möglichen Betrugsversuchen und rät zur Vorsicht. In einem Wohngebiet in Niederseßmar ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408410",
+    "published": "Fri, 11 Dec 2026 11:01:54 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042163",
+    "feed_kommunen": []
+  },
+  {
+    "id": "889494c4d8bd",
+    "title": "POL-GM: 45-Jähriger bei Verkehrsunfall schwer verletzt",
+    "summary": "Bergneustadt (ots) - Bei einem Verkehrsunfall im Einmündungsbereich der Kölner Straße und der Straße \"Am Wäcker\" sind am Donnerstagmittag (10. Dezember) zwei Autofahrende verletzt worden. Ein 45-Jähriger aus Gummersbach erlitt schwere ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408405",
+    "published": "Fri, 11 Dec 2026 11:00:39 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042597",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f6bac44baf74",
+    "title": "POL-GM: Zusammenstoß beim Abbiegen",
+    "summary": "Gummersbach (ots) - Bei einem Verkehrsunfall auf der Kölner Straße in Derschlag ist am Donnerstagmorgen (10. Dezember) eine 51-jährige Autofahrerin leicht verletzt worden. Die Frau aus Gummersbach war gegen 5:50 Uhr mit ihrem BMW in Fahrtrichtung ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6408404",
+    "published": "Fri, 11 Dec 2026 11:00:35 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-11T12:18:32.042801",
+    "feed_kommunen": []
+  },
+  {
     "id": "9f010ccb57df",
     "title": "Schwere Auswärtsaufgabe: Gummersbach muss zum Tabellenvierten",
     "summary": "Gummersbach – Trotz mehrerer Ausfälle will Gummersbachs U19 die HSG Dutenhofen/Münchholzhausen ärgern - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
