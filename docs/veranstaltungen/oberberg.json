@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Adventstreff Rathausplatz",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T15:00:00+01:00",
-    "ort": "Rathausplatz, Bahnhofstraße 1, 51674 Wiehl",
-    "preis": "",
-    "link": "http://www.wiehl.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Wir laden Euch zum verweilen ein:Pfälzer WinzerglühweineGlühmetFruchtpunsch aus eigener HerstellungHeisse MarilleKaltgetränkeHeisse Speisen"
-  },
-  {
     "titel": "Fackelwanderung mit Schnitzeljagd",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T16:45:00+01:00",
@@ -218,6 +208,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Im Rahmen der Konzertreihe music meets :metabolon bringt die Bigband Big Stuff der Musikschule Wipperfürth auch zum Jahresende 2026 noch einmal Auszüge aus ihrem aktuellen Programm auf die Bühne. Mit Stücken von Bill Hol"
+  },
+  {
+    "titel": "Adventstreff Rathausplatz",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T15:00:00+01:00",
+    "ort": "Rathausplatz, Bahnhofstraße 1, 51674 Wiehl",
+    "preis": "",
+    "link": "http://www.wiehl.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Wir laden Euch zum verweilen ein:Pfälzer WinzerglühweineGlühmetFruchtpunsch aus eigener HerstellungHeisse MarilleKaltgetränkeHeisse Speisen"
   },
   {
     "titel": "Bielsteiner Weihnachtsmarkt rund um die Burg",
