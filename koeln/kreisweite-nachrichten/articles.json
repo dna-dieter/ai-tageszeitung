@@ -1,5 +1,44 @@
 [
   {
+    "id": "271cccd1c9bf",
+    "title": "Inklusive Wohngemeinschaften: Eine Kölner WG zeigt, wie Zusammenleben gelingen kann",
+    "summary": "Viele Menschen mit Behinderung leben weiterhin im Elternhaus oder Wohnheim. In einer Kölner WG ist das anders, hier wohnen Menschen mit und ohne Behinderung zusammen.",
+    "link": "https://www.ksta.de/koeln/eine-koelner-wg-zeigt-wie-zusammenleben-gelingen-kann-1374702",
+    "published": "Fri, 11 Dec 2026 14:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.564070",
+    "feed_kommunen": []
+  },
+  {
+    "id": "823106b522d6",
+    "title": "Gesamtinstandsetzung der Severinsbrücke",
+    "summary": "11. Dezember 2026, 13:46Rat der Stadt Köln beschließt Gutachterleistungen zur Severinsbrücke",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/gesamtinstandsetzung-der-severinsbruecke-2",
+    "published": "Fri, 11 Dec 2026 13:46:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.334776",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cbf53d4f44d8",
+    "title": "Wohnungsbau in Porz",
+    "summary": "11. Dezember 2026, 13:14Satzungsbeschluss des Bebauungsplans \"Hauptstraße/Urbacher Weg\"",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/wohnungsbau-porz",
+    "published": "Fri, 11 Dec 2026 13:14:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.334798",
+    "feed_kommunen": []
+  },
+  {
     "id": "a3323a83bc7c",
     "title": "Besseres Radfahren entlang der Rheinuferstraße",
     "summary": "11. Dezember 2026, 13:03Radweg auf der Straße \"Am Leystapel“ wird baulich verbreitert",
@@ -13,6 +52,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "3e444b4c2d0f",
+    "title": "Nähe Barbarossaplatz: Schüsse auf Kölner Friseursalon – Spurensicherung vor Ort",
+    "summary": "Nachdem die Inhaber eines Friseursalons nahe dem Kölner Barbarossaplatz Einschusslöcher entdeckten, sichert die Polizei nun Spuren vor Ort.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-sued/koeln-schuesse-auf-friseursalon-nahe-barbarossaplatz-1438010",
+    "published": "Fri, 11 Dec 2026 12:58:39 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.564096",
+    "feed_kommunen": []
+  },
+  {
     "id": "29dcaf15eade",
     "title": "Rat beschließt Neugestaltung des Knotenpunkts Neusser Straße/Gürtel",
     "summary": "11. Dezember 2026, 12:46Ziel ist ein sicherer, barrierefreier und attraktiver öffentlicher Raum für Nutzer*innen",
@@ -23,6 +75,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-11T13:19:31.730414",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c59d2c197488",
+    "title": "Millionenbetrug aufgeflogen: Haftstrafen wegen Steuerhinterziehung – zwei Männer in Köln verurteilt",
+    "summary": "Das Landgericht Köln hat zwei Männer wegen eines Umsatzsteuerbetrugs mit Elektronikartikeln in Millionenhöhe zu mehrjährigen Haftstrafen verurteilt.",
+    "link": "https://www.ksta.de/koeln/koeln-haftstrafen-nach-millionenbetrug-1437996",
+    "published": "Fri, 11 Dec 2026 12:40:50 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.564115",
     "feed_kommunen": []
   },
   {
@@ -101,6 +166,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-11T12:20:31.417076",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c2cb9e6fa3f7",
+    "title": "Sohn äußert sich besorgt: Zwangsgeräumte Kölnerin (91) offenbar in kritischem Zustand",
+    "summary": "Nach der Zwangsräumung habe Katharina Bolte (91) ihren Lebensmut verloren, berichtet ihr Sohn. Er hofft auf eine gemeinsame Wohnung im Kölner Westen.",
+    "link": "https://www.ksta.de/koeln/zwangsraeumung-katharina-bolte-91-sohn-sorgt-sich-zustand-kritisch-1437948",
+    "published": "Fri, 11 Dec 2026 10:52:26 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T14:19:47.564161",
     "feed_kommunen": []
   },
   {
