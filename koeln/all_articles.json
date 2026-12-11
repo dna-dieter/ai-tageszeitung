@@ -1,5 +1,31 @@
 [
   {
+    "id": "1fda89831ab1",
+    "title": "Hochhaus wird bald leer stehen: Neuer Termin für den Umzug ins Kölner Justiz-Interim",
+    "summary": "Der Umzug der Kölner Justiz in ein Interim verzögert sich bis Mitte 2027. Danach soll das Hochhaus schrittweise für einen Neubau geräumt werden.",
+    "link": "https://www.ksta.de/koeln/koelner-justizzentrum-umzug-ins-interim-verschiebt-sich-1435485",
+    "published": "Fri, 11 Dec 2026 10:01:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T10:19:46.256633",
+    "feed_kommunen": []
+  },
+  {
+    "id": "245093cfd447",
+    "title": "Kölner Start-up Manugy: Sechs Millionen Euro für Batterien aus Frechen",
+    "summary": "Das Kölner Start-up Manugy plant mit sechs Millionen Euro eine eigene Batteriefertigung in Frechen, um die Abhängigkeit von Asien zu verringern",
+    "link": "https://www.ksta.de/wirtschaft/koelner-start-up-manugy-sechs-millionen-euro-fuer-batterien-aus-frechen-1437248",
+    "published": "Fri, 11 Dec 2026 09:54:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T10:19:46.256658",
+    "feed_kommunen": []
+  },
+  {
     "id": "0a7b6a576a57",
     "title": "Hoher Schaden: Betrüger täuschen Kölner Ärztinnen und Ärzte – Polizei warnt",
     "summary": "Mit gefälschten Schreiben und Anrufen im Namen der Deutschen Apotheker- und Ärztebank versuchen Betrüger, Ärztinnen und Ärzte zu täuschen.",
@@ -10,6 +36,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-11T09:20:35.015929",
+    "feed_kommunen": []
+  },
+  {
+    "id": "82e56427aade",
+    "title": "„Das Prozedere lässt keinen kalt“: Vermieter erklärt Zwangsräumung von 91-jähriger Kölnerin",
+    "summary": "Nach der Zwangsräumung einer 91-jährigen Kölnerin in Lindenthal äußert sich nun der Vermieter.",
+    "link": "https://www.ksta.de/koeln/lindenthal/lindenthal-veedel/zwangsgeraeumte-katharina-91-jetzt-spricht-koelner-hausbesitzer-1-1437869",
+    "published": "Fri, 11 Dec 2026 08:15:26 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T10:19:46.256702",
     "feed_kommunen": []
   },
   {

@@ -1,5 +1,48 @@
 [
   {
+    "id": "eb053ba5d0e5",
+    "title": "Wermelskirchen: Wie ein Fest für die Nachbarn entsteht",
+    "summary": "Ein Nachbarschaftsfest braucht oft keinen großen Apparat, nur Menschen, die einen Anfang wagen. Die Stadt Wermelskirchen sagt: Früh miteinander sprechen lohnt sich. Denn umso größer ist der Spielraum.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/wermelskirchen-wie-ein-fest-fuer-die-nachbarn-entsteht-IRL6G7RIAHXXDBJA3VRQUEDD5I.html",
+    "published": "Fri, 11 Dec 2026 10:00:02 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-11T10:16:01.363248",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
+    "id": "d3dbce424769",
+    "title": "Mehr als Bleigießen und Feuerwerk: Tipps für den Jahreswechsel in Leverkusen und Umgebung",
+    "summary": "Von Konzerten bis zur Dinnershow: Diese Übersicht bietet verschiedene Möglichkeiten, den Jahreswechsel in Leverkusen und Umgebung zu feiern",
+    "link": "https://www.ksta.de/region/leverkusen/stadt-leverkusen/silvester-in-leverkusen-tipps-fuer-konzerte-shows-und-partys-1436531",
+    "published": "Fri, 11 Dec 2026 09:58:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T10:16:06.425575",
+    "feed_kommunen": []
+  },
+  {
+    "id": "961a4391ec8f",
+    "title": "Integriertes städtebauliches Entwicklungskonzept (ISEK)   Burscheid 2030 - Altstadt",
+    "summary": "Stadt Burscheid beantragt Städtebaufördermittel",
+    "link": "https://www.burscheid.de/portal/meldungen/integriertes-staedtebauliches-entwicklungskonzept-isek-burscheid-2030-altstadt-900000750-40230.html?rubrik=900000001",
+    "published": "Fri, 11 Dec 2026 09:05:00 +0100",
+    "source": "Stadt Burscheid (offiziell)",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-11T10:16:08.404795",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
     "id": "369bd8c7d93a",
     "title": "Hilfsmittel beim Brandschutz: Feuerwehr Wermelskirchen bekommt Aufklärungskoffer",
     "summary": "Ab dem kommenden Jahr soll der Koffer verstärkt bei der Brandschutzaufklärung zum Einsatz kommen. Was in dem Koffer enthalten ist und warum die Feuerwehr damit besonders ältere Menschen erreichen will.",
@@ -28,6 +71,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "2b5e88ea75f6",
+    "title": "Ein Stück Natur in der Stadt: Leichlinger Wuppergarten eröffnet",
+    "summary": "In Leichlingen ist der neue Wuppergarten auf einem Dach eröffnet worden. Die Anlage ist in privater Hand, soll aber öffentlich zugänglich sein.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-wuppergarten-auf-neubau-dach-eroeffnet-1436393",
+    "published": "Fri, 11 Dec 2026 07:30:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-11T10:16:06.425744",
+    "feed_kommunen": []
   },
   {
     "id": "9674df505d05",
