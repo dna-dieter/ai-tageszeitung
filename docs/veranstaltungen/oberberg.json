@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nümbrechter Budenzauber ",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T00:00:00+01:00",
-    "ort": "Dorfplatz, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Der Budenzauber findet am Samstag von 13:00 – 22:00 Uhr und am Sonntag von 11:00 – 18:00 Uhr statt. Veranstalter: Gemeinde Nümbrecht und örtliche Vereine/ Gastronomie Veranstaltungsort: Nümbrecht (Dorfplatz)"
-  },
-  {
     "titel": "Weihnachtskarten gestalten mit Linoldruck",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T11:00:00+01:00",
@@ -128,6 +118,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "„Hovesmeute“ sind eine moderne Celtic-Folk-Rock-Band. Die Musik stammt aus den Ländern mit keltischen Wurzeln, wie beispielsweise aus Irland, Schottland oder der Bretagne. Traditionelle Rauf- und Sauflieder, Balladen und"
+  },
+  {
+    "titel": "Nümbrechter Budenzauber ",
+    "datum": "12. Dez 2026",
+    "datum_raw": "2026-12-12T00:00:00+01:00",
+    "ort": "Dorfplatz, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Der Budenzauber findet am Samstag von 13:00 – 22:00 Uhr und am Sonntag von 11:00 – 18:00 Uhr statt. Veranstalter: Gemeinde Nümbrecht und örtliche Vereine/ Gastronomie Veranstaltungsort: Nümbrecht (Dorfplatz)"
   },
   {
     "titel": "Kleiner Weihnachtsmarkt in Eiershagen",

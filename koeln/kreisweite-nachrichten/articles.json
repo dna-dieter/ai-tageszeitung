@@ -1,5 +1,57 @@
 [
   {
+    "id": "b933c5c14b3f",
+    "title": "Mann schwer verletzt: Messerangriff in Kölner U-Bahn",
+    "summary": "Nach einem Messerangriff in einer Kölner U-Bahn zwischen Deutz und Kalk ist ein Mann schwer verletzt worden.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/deutz/koeln-messerangriff-in-kvb-bahn-mann-schwer-verletzt-1437776",
+    "published": "Fri, 11 Dec 2026 07:26:49 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T08:19:30.493541",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2cc28e392b42",
+    "title": "„Keine Strafe für Autofahrer“: Kölner Rat hebt Parkgebühren an",
+    "summary": "Kölner müssen sich 2027 auf höhere Kosten fürs Parken, Abfall und Abwasser einstellen.",
+    "link": "https://www.ksta.de/koeln/was-2027-in-koeln-teurer-wird-koelner-rat-hebt-parkgebuehren-an-1437007",
+    "published": "Fri, 11 Dec 2026 06:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T08:19:30.493576",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a7a0b39d837c",
+    "title": "Restrukturierung angekündigt: Verfahren: Rheincargo muss saniert werden",
+    "summary": "HGK und NDH planen die Restrukturierung der Rhein-Cargo. Bis 2027 soll ein Konzept für den verlustreichen Eisenbahnverkehr entstehen.",
+    "link": "https://www.ksta.de/wirtschaft/restrukturierung-angekuendigtverfahren-rheincargo-muss-saniert-werden-1437387",
+    "published": "Fri, 11 Dec 2026 06:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T08:19:30.493591",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6bf9f914e393",
+    "title": "Kunstrasen auf altem Aschenplatz: Naturschützer bremsen die Sanierungspläne des 1. FC Köln",
+    "summary": "Der Naturschutzbeirat lehnt die geplante Sanierung im Grüngürtel durch den 1. FC Köln ab und sieht kein überwiegendes öffentliches Interesse.",
+    "link": "https://www.ksta.de/koeln/koeln-naturschuetzer-bremsen-platz-umbau-des-1-fc-koeln-aus-1436999",
+    "published": "Fri, 11 Dec 2026 05:01:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T08:19:30.493606",
+    "feed_kommunen": []
+  },
+  {
     "id": "4b695c935404",
     "title": "„Es tut uns leid“: Kölner Weihnachtsmarkt zieht Notbremse – und streicht Events",
     "summary": "Wegen Lärmbeschwerden von Anwohnern sagen die Veranstalter von Santas Weihnachtsmarkt im Kölner Mediapark mehrere Abendpartys ab.",
