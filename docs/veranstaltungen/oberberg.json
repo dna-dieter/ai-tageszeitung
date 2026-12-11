@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Fackelwanderung mit Schnitzeljagd",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T16:45:00+01:00",
-    "ort": "Kur- & Touristinfo Reichshof, Reichshofstraße 30, 51580 Reichshof",
-    "preis": "ab 15 €",
-    "link": "http://www.reichshof.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Die Kinder erwartet eine spannende Fackelwanderung mit Schnitzeljagd. Anschließend wird die Weihnachtsgeschichte gelesen und es gibt wärmenden Punsch und Spekulatius. Wanderführerin: Jasmin Kostrzewa Treffpunkt: Kur- & T"
-  },
-  {
     "titel": "Nachts im Museum",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T17:00:00+01:00",
@@ -20,16 +10,6 @@
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
   },
   {
-    "titel": "Lichterwanderung im Schlosswald",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T17:00:00+01:00",
-    "ort": "Biologische Station Oberberg, Rotes Haus/Schloss Homburg 2, 51588 Nümbrecht",
-    "preis": "ab 10 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Kleine Lichter weisen den Weg durch den winterlichen Wald am Schloss Homburg. Alleine oder in kleinen Gruppen wandern wir ca. 2,5 km ohne Fackel oder Taschenlampe durch die Dunkelheit und erleben den Wald einmal ganz and"
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "11. Dez 2026",
     "datum_raw": "2026-12-11T17:30:00+01:00",
@@ -38,16 +18,6 @@
     "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
     "quelle": "Das Bergische",
     "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
-    "titel": "Hovesmeute, Celtic-Folk-Rock",
-    "datum": "11. Dez 2026",
-    "datum_raw": "2026-12-11T19:30:00+01:00",
-    "ort": "Döörper Treff, Hochstraße 34, 51545 Waldbröl",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "„Hovesmeute“ sind eine moderne Celtic-Folk-Rock-Band. Die Musik stammt aus den Ländern mit keltischen Wurzeln, wie beispielsweise aus Irland, Schottland oder der Bretagne. Traditionelle Rauf- und Sauflieder, Balladen und"
   },
   {
     "titel": "Nümbrechter Budenzauber ",
@@ -408,5 +378,25 @@
     "link": "https://www.halle32.de/programm/jazzrausch-bigband-euphoria-1338/",
     "quelle": "Das Bergische",
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
+  },
+  {
+    "titel": "Don Quijote nach Miguel de Cervantes",
+    "datum": "17. Feb 2027",
+    "datum_raw": "2027-02-17T20:00:00+01:00",
+    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
+    "preis": "ab 19 €",
+    "link": "https://www.halle32.de/programm/don-quijote-nach-miguel-de-cervantes-1315/",
+    "quelle": "Das Bergische",
+    "teaser": "In dieser furiosen Fantasiekomödie nach Miguel de Cervantes inszeniert Jakob Nolte Don Quijote und Sancho Panza als zwei Schauspieler, die zwischen Dichtung und Wirklichkeit kämpfen. Don Quijote streitet für Ritterehre, "
+  },
+  {
+    "titel": "Max und Moritz: Sie sind wieder da! Frei nach Wilhelm Busch",
+    "datum": "18. Feb 2027",
+    "datum_raw": "2027-02-18T16:00:00+01:00",
+    "ort": "Halle 32, Steinmüllerallee 10, 51643 Gummersbach",
+    "preis": "ab 9 €",
+    "link": "https://www.halle32.de/programm/max-und-moritz-sie-sind-wieder-da-frei-nach-wilhelm-busch-1312/",
+    "quelle": "Das Bergische",
+    "teaser": "Die Lausbuben Max und Moritz – die sich jetzt supermodern M & M nennen – bringen die Welt von Wilhelm Busch in diesem Musiktheater gehörig durcheinander. Das Heilige Huhn regiert, Regeln gibt es für sie kaum, denn M & M "
   }
 ]
