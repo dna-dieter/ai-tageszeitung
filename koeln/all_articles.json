@@ -1,5 +1,31 @@
 [
   {
+    "id": "80f984e2faf3",
+    "title": "Ämter und Stadtbezirke",
+    "summary": "11. Dezember 2026, 14:40",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-17",
+    "published": "Fri, 11 Dec 2026 14:40:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T15:20:13.649930",
+    "feed_kommunen": []
+  },
+  {
+    "id": "16c76fc44b68",
+    "title": "Parkgebühren in Köln werden angehoben",
+    "summary": "11. Dezember 2026, 14:21Rat der Stadt Köln beschließt neue Parkgebührenordnung",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/parkgebuehren-koeln-werden-angehoben",
+    "published": "Fri, 11 Dec 2026 14:21:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T15:20:13.649953",
+    "feed_kommunen": []
+  },
+  {
     "id": "271cccd1c9bf",
     "title": "Inklusive Wohngemeinschaften: Eine Kölner WG zeigt, wie Zusammenleben gelingen kann",
     "summary": "Viele Menschen mit Behinderung leben weiterhin im Elternhaus oder Wohnheim. In einer Kölner WG ist das anders, hier wohnen Menschen mit und ohne Behinderung zusammen.",
@@ -2272,6 +2298,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-04T15:18:46.587146",
+    "feed_kommunen": []
+  },
+  {
+    "id": "09e32911318a",
+    "title": "Ämter und Stadtbezirke",
+    "summary": "4. Dezember 2026, 14:28",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-16",
+    "published": "Fri, 04 Dec 2026 14:28:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-11T15:20:13.650031",
     "feed_kommunen": []
   },
   {
