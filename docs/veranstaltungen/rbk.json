@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T13:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
-    "titel": "Märchenwald Winterzauber",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T13:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "ab 8 €",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
-  },
-  {
-    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T13:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
-  },
-  {
     "titel": "Weihnachtsmarkt auf Gut Hungenbach",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T14:00:00+01:00",
@@ -140,6 +110,26 @@
     "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
+    "titel": "Märchenwald Winterzauber",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T12:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "ab 8 €",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
+  },
+  {
+    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T12:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
+  },
+  {
     "titel": "Advents- und Weihnachtsbrunch",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T12:30:00+01:00",
@@ -148,6 +138,16 @@
     "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/weihnachtsbrunch",
     "quelle": "Das Bergische",
     "teaser": "Genießen Sie die traditionelle Vorweihnachtzeit und freuen sich zusammen mit Ihrer Familie, Freunden oder Kollegen auf weihnachtliche Köstlichkeiten und feine Gerichte. Was kann es Schöneres geben, als in der Vorweihnach"
+  },
+  {
+    "titel": "Refrather Weihnachtsdorf",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T13:00:00+01:00",
+    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.refrather-weihnachtsdorf.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
   },
   {
     "titel": "Sunday Terrace Club Weihnachtsedition",

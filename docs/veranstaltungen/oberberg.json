@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Offene Achtsame Esel-Wanderung",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T13:00:00+01:00",
-    "ort": "Seelentierzeit Begegnungshof, Alper Straße 24, 51580 Reichshof",
-    "preis": "ab 20 €",
-    "link": "https://www.reichshof.org/veranstaltungen/index.html?idart=11985&client=1",
-    "quelle": "Das Bergische",
-    "teaser": "Einmal im Monat, an jedem letzten Samstag (außer im Dezember), findet eine offene Esel-Wanderung mit vier lieben Eseln statt. Nach einer achtsamen, freien Begegnung mit den Eseln auf dem Hof wandern wir gemeinsam ca. ein"
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T15:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Von Engelskirchen wandern wir über den Holzer Kopf rund um Engelskirchen teils auf breiten Waldwegen und schmalen Pfaden. Wir wandern im zügigen Tempo von 4,5 km/h. Gästeführerin: Renate Buchwald-Rzezonka Treffpunkt: 11:"
+  },
+  {
+    "titel": "Osterwerkkunstmarkt in Nümbrecht",
+    "datum": "27. Feb 2027",
+    "datum_raw": "2027-02-27T11:00:00+01:00",
+    "ort": "GWN Arena Nümbrecht, Mateh-Yehuda Str. 3a, 51588 Nümbrecht",
+    "preis": "",
+    "link": "http://www.nuembrecht-erleben.de/veranstaltungen/veranstaltung/osterwerkkunstmarkt/",
+    "quelle": "Das Bergische",
+    "teaser": "Die Frühlingszeit lockt in Nümbrecht mit einem besonderen Highlight: dem Oster-Werkkunstmarkt am Samstag, den 27. Februar und Sonntag, den 28. Februar 2026. In der GWN-Arena (Gouvieuxstraße, 51588 Nümbrecht) präsentieren"
   }
 ]
