@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Winterdorf Gummersbach",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T12:00:00+01:00",
-    "ort": "Steinmüllerallee, 51643 Gummersbach",
-    "preis": "",
-    "link": "http://www.winterdorf-gummersbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
-  },
-  {
     "titel": "Offene Achtsame Esel-Wanderung",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T13:00:00+01:00",
@@ -128,6 +118,16 @@
     "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
     "quelle": "Das Bergische",
     "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
+  },
+  {
+    "titel": "Winterdorf Gummersbach",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T12:00:00+01:00",
+    "ort": "Steinmüllerallee, 51643 Gummersbach",
+    "preis": "",
+    "link": "http://www.winterdorf-gummersbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
   },
   {
     "titel": "Weihnachtszauber für die ganze Familie",
