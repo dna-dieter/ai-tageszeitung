@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt Radevormwald",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T10:00:00+01:00",
-    "ort": "Marktplatz Radevormwald, Markt 1, 42477 Radevormwald",
-    "preis": "",
-    "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
-    "quelle": "Das Bergische",
-    "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
-  },
-  {
-    "titel": "Kleiner Weihnachtsmarkt in Eiershagen",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T10:00:00+01:00",
-    "ort": "Gabriele und Jürgen Dehler, Eiershagener Berg 1, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Holzkunstwerke, Bastelarbeiten, Alpakaprodukte, Honig und Wachsprodukte, Bratwurst und Reibekuchen, Waffeln, Weihnachtsbäume, Tannengrün und mehr Grundstück und WC sind barrierefrei. Eintritt frei."
-  },
-  {
-    "titel": "Winterbrunch im Panarbora",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T10:00:00+01:00",
-    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
-    "preis": "ab 30 €",
-    "link": "https://panarbora.de/feiern-in-panarbora",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
-  },
-  {
     "titel": "Christkindmarkt Engelskirchen",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T11:00:00+01:00",
@@ -48,16 +18,6 @@
     "link": "https://www.biohof-klein.de/index.php?id=70",
     "quelle": "Das Bergische",
     "teaser": "Frisch geschlagene Tannen aus eigenem Anbau, Live-Musik, Hütten und Stände mit Künstlern und Händlern der Region, Weihnachtsleckereien, Hofbesichtigung; Für Kinder: Tiere hautnah erleben, Toben im Stroh."
-  },
-  {
-    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T11:00:00+02:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
     "titel": "Winterdorf Gummersbach",
@@ -130,6 +90,16 @@
     "teaser": "Der Budenzauber findet am Samstag von 13:00 – 22:00 Uhr und am Sonntag von 11:00 – 18:00 Uhr statt. Veranstalter: Gemeinde Nümbrecht und örtliche Vereine/ Gastronomie Veranstaltungsort: Nümbrecht (Dorfplatz)"
   },
   {
+    "titel": "Winterbrunch im Panarbora",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T10:00:00+01:00",
+    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
+    "preis": "ab 30 €",
+    "link": "https://panarbora.de/feiern-in-panarbora",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
+  },
+  {
     "titel": "Advent im Museum",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T10:00:00+01:00",
@@ -138,6 +108,26 @@
     "link": "https://freilichtmuseum-lindlar.lvr.de/de/veranstaltungen/jahresprogramm/advent_im_museum/advent_im_museum.html",
     "quelle": "Das Bergische",
     "teaser": "Erleben Sie das Museumsgelände und die historischen Gebäude in vorweihnachtlicher Stimmung. Der Duft von frisch gebackenen Spekulatius, Plätzchen und Lebkuchen liegt in der Luft. Musikgruppen, Märchenerzählerinnen, Handw"
+  },
+  {
+    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T11:00:00+02:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
+  },
+  {
+    "titel": "Weihnachtsmarkt Radevormwald",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T11:15:00+01:00",
+    "ort": "Marktplatz Radevormwald, Markt 1, 42477 Radevormwald",
+    "preis": "",
+    "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
+    "quelle": "Das Bergische",
+    "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
   },
   {
     "titel": "Weihnachtszauber für die ganze Familie",
@@ -398,5 +388,15 @@
     "link": "https://www.halle32.de/programm/max-und-moritz-sie-sind-wieder-da-frei-nach-wilhelm-busch-1312/",
     "quelle": "Das Bergische",
     "teaser": "Die Lausbuben Max und Moritz – die sich jetzt supermodern M & M nennen – bringen die Welt von Wilhelm Busch in diesem Musiktheater gehörig durcheinander. Das Heilige Huhn regiert, Regeln gibt es für sie kaum, denn M & M "
+  },
+  {
+    "titel": "Über die Höhen der Agger",
+    "datum": "20. Feb 2027",
+    "datum_raw": "2027-02-20T11:00:00+01:00",
+    "ort": "Bahnhof Engelskirchen, 51766 Engelskirchen",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Von Engelskirchen wandern wir über den Holzer Kopf rund um Engelskirchen teils auf breiten Waldwegen und schmalen Pfaden. Wir wandern im zügigen Tempo von 4,5 km/h. Gästeführerin: Renate Buchwald-Rzezonka Treffpunkt: 11:"
   }
 ]
