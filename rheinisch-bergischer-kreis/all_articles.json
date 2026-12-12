@@ -1,5 +1,46 @@
 [
   {
+    "id": "6a5987335420",
+    "title": "98,5 Prozent: CDU Rhein-Berg wählt NRW-Innenminister Herbert Reul zum Landtagskandidaten",
+    "summary": "Die CDU Rhein-Berg hat Herbert Reul mit großer Mehrheit erneut zum Landtagskandidaten für den Wahlkreis Rhein-Berg II gewählt.",
+    "link": "https://www.ksta.de/region/rhein-berg/cdu-rhein-berg-herbert-reul-wird-landtagskandidat-fuer-2027-1438696",
+    "published": "Sat, 12 Dec 2026 13:25:52 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-12T14:16:01.725972",
+    "feed_kommunen": []
+  },
+  {
+    "id": "241b39978e1e",
+    "title": "Herbert Reul zum CDU-Landtagskandidaten gewählt: „Wer mich noch nicht kennt, ist selber schuld“",
+    "summary": "Mit nahezu absoluter Mehrheit und ohne Gegenkandidaten wurde NRW-Innenminister Herbert Reul erneut als CDU-Landtagskandidat für den Wahlkreis 22 nominiert.",
+    "link": "https://rp-online.de/nrw/staedte/wermelskirchen/cdu-nominiert-herbert-reul-mit-fast-99-prozent-fuer-landtagswahl_aid-159906117",
+    "published": "Sat, 12 Dec 2026 13:23:43 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-12T14:16:02.883655",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "acc0fd32c419",
+    "title": "Park und Schulhöfe: In Burscheid wird weiter über Grün debattiert",
+    "summary": "Der Luchtenberg-Richartz-Park ist aus Sicht von Bürgermeister Dirk Runge gelungen. Für das Landesprogramm \"1000 coole Schulhöfe\" gelte das weniger.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/burscheid-debatte-um-park-und-kritik-an-schulhof-foerderung-1438258",
+    "published": "Sat, 12 Dec 2026 11:58:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-12T14:16:01.726116",
+    "feed_kommunen": []
+  },
+  {
     "id": "a311d96ba387",
     "title": "Neubau: So soll das Kulturforum Burscheid mehr auffallen",
     "summary": "Das Kulturforum Burscheid plant eine Leuchtreklame, um die Sichtbarkeit des Gebäudes zu erhöhen. Zudem startet 2027 ein neues Musikabonnement.",
