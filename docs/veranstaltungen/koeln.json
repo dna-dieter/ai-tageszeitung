@@ -1,159 +1,5 @@
 [
   {
-    "titel": "Ratoncitos de biblioteca",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Bocklemünd/Mengenich, Bocklemünd/Mengenich",
-    "preis": "Der Eintritt ist frei.  Entrada gratuita.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41185/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "10:30 bis 11:15 Uhr · Singen, spielen und Bücher lesen. Eine spanische Veranstaltung für Kleinkinder in der Stadtteilbibliothek Bocklemünd. Cantar, jugar y leer libros. Un evento en español para niños pequeños en la biblioteca del barrio de Bocklemünd."
-  },
-  {
-    "titel": "Vorlesezeit",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Chorweiler, Chorweiler",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41578/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 11:30 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren in der Stadtteilbibliothek Chorweiler."
-  },
-  {
-    "titel": "Vorlesen am Samstag",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40470/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 11:30 Uhr · Eine Kinderlesung in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Lesekreis in Sülz",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41611/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 12 Uhr · Monatlicher Austausch über gemeinsam gewählte Lektüre in der Stadtteilbibliothek Sülz."
-  },
-  {
-    "titel": "Digital Independence Day",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41213/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 13 Uhr · Alternativen zu großen IT-Konzernen kennenlernen mit dem Chaos Computer Club. Im Rahmen der Reihe Digitale Werkstatt im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Ehrenfelder Lesekreis",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Ehrenfeld, Ehrenfeld",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41612/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 13:00 Uhr · Monatlicher Austausch über gemeinsam gewählte Lektüre in der Stadtteilbibliothek Ehrenfeld."
-  },
-  {
-    "titel": "LeseWelten",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41581/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11:30 bis 12 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren im Interim Zentralbibliothek."
-  },
-  {
-    "titel": "Joot Jespillt!",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Kalk, Kalk",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41807/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "13 bis 18 Uhr · Dein öffentlicher Spieletreff für Brett- und Gesellschaftsspiele in der Stadtteilbibliothek Kalk."
-  },
-  {
-    "titel": "Die Schneekönigin",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Rodenkirchen, Rodenkirchen",
-    "preis": "Der Eintritt kostet für Erwachsene 15 Euro, für Kinder 10 Euro.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41613/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14:30 Uhr · Das NN-Theater mit einem Kinderstück nach dem Märchen von Hans Christian Andersen. Eine Veranstaltung des Fördervereins Literamus e. V. in der Stadtteilbibliothek Rodenkirchen."
-  },
-  {
-    "titel": "Weihnachtsbaumverkauf des Lions-Hilfswerks Köln-Hanse e. V.",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "13. Dez 2026",
-    "ort": "Finkens Garten, Rodenkirchen",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41752/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "jeweils von 10 bis 17 Uhr · Eine Veranstaltung von Finkens Garten"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
-    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "6. Jan 2027",
-    "ort": "Sankt Gertrud, Neustadt/Nord",
-    "preis": "Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T00:00:00",
-    "datum_bis": "4. Apr 2027",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "MINT-Workshop am Sonntag",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T00:00:00",
@@ -196,6 +42,61 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39929/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "Einlass: 19:30 Uhr, Beginn: 20 Uhr , · Wir müssen den Termin leider absagen. Ersatztermin: 2. Mai 2027"
+  },
+  {
+    "titel": "Weihnachtsbaumverkauf des Lions-Hilfswerks Köln-Hanse e. V.",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T00:00:00",
+    "datum_bis": "",
+    "ort": "Finkens Garten, Rodenkirchen",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41752/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "jeweils von 10 bis 17 Uhr · Eine Veranstaltung von Finkens Garten"
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
+  },
+  {
+    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T00:00:00",
+    "datum_bis": "6. Jan 2027",
+    "ort": "Sankt Gertrud, Neustadt/Nord",
+    "preis": "Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "Digitales Schreiben mit Skribi – erste Schritte für Lehrkräfte",

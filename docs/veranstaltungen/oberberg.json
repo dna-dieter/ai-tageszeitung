@@ -20,16 +20,6 @@
     "teaser": "Weihnachstmarkt, verschiedene Essensstände sowie Getränkestände mit Glühwein. Auch findet jeweils eine Tombola mit tollen Preisen statt."
   },
   {
-    "titel": "Musical: Melodie des Meeres",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T19:00:00+01:00",
-    "ort": "Schauspielhaus Bergneustadt, Kölner Straße 273, 51702 Bergneustadt",
-    "preis": "ab 26 €",
-    "link": "http://www.schauspielhaus-bergneustadt.de/events/melodie%20des%20meeres%20musical%20von%20eva%20marie%20monhof%20%26%20leon%20gleser%20%E2%80%93%20regie%20christine%20bretz2026-12-12.html",
-    "quelle": "Das Bergische",
-    "teaser": "Melodie des Meeres ist ein neues, berührendes Musical von Eva-Marie Monhof und Leon Gleser – eine Geschichte über die Kraft der Musik, Vergangenheit und Gegenwart, Verlust und Neuanfang, Schuld und Vergebung. Im Zentrum "
-  },
-  {
     "titel": "Nümbrechter Budenzauber ",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T00:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "http://www.nuembrecht-erleben.de/veranstaltungen/veranstaltung/osterwerkkunstmarkt/",
     "quelle": "Das Bergische",
     "teaser": "Die Frühlingszeit lockt in Nümbrecht mit einem besonderen Highlight: dem Oster-Werkkunstmarkt am Samstag, den 27. Februar und Sonntag, den 28. Februar 2026. In der GWN-Arena (Gouvieuxstraße, 51588 Nümbrecht) präsentieren"
+  },
+  {
+    "titel": "70-90er Rockparty in der PM1, Nümbrecht.",
+    "datum": "27. Feb 2027",
+    "datum_raw": "2027-02-27T19:00:00+01:00",
+    "ort": "Homburger Papiermühle, PM1, Homburger Papiermühle 1, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Nach der tollen Party im Oktober 26 geht es weiter mit Vol.6! Abwechslungsreicher und teils spezieller Mix aus 70s-90s Classicrock (wozu auch Balladen u. Melodicrock gehören), kultigen Songs, ein paar Ausflügen in die 60"
   }
 ]
