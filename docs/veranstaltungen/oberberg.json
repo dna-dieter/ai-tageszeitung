@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Christkindmarkt Engelskirchen",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T11:00:00+01:00",
-    "ort": "Engel-Museum, Engels-Platz 7, 51766 Engelskirchen",
-    "preis": "",
-    "link": "http://www.engelskirchen.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
-  },
-  {
-    "titel": "Weihnachtsmarkt auf dem Biohof Klein",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T11:00:00+01:00",
-    "ort": "Biohof Klein Zimmerseifen, Am Eichenholz 8, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.biohof-klein.de/index.php?id=70",
-    "quelle": "Das Bergische",
-    "teaser": "Frisch geschlagene Tannen aus eigenem Anbau, Live-Musik, Hütten und Stände mit Künstlern und Händlern der Region, Weihnachtsleckereien, Hofbesichtigung; Für Kinder: Tiere hautnah erleben, Toben im Stroh."
-  },
-  {
     "titel": "Winterdorf Gummersbach",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T12:00:00+01:00",
@@ -108,6 +88,26 @@
     "link": "https://freilichtmuseum-lindlar.lvr.de/de/veranstaltungen/jahresprogramm/advent_im_museum/advent_im_museum.html",
     "quelle": "Das Bergische",
     "teaser": "Erleben Sie das Museumsgelände und die historischen Gebäude in vorweihnachtlicher Stimmung. Der Duft von frisch gebackenen Spekulatius, Plätzchen und Lebkuchen liegt in der Luft. Musikgruppen, Märchenerzählerinnen, Handw"
+  },
+  {
+    "titel": "Christkindmarkt Engelskirchen",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T11:00:00+01:00",
+    "ort": "Engel-Museum, Engels-Platz 7, 51766 Engelskirchen",
+    "preis": "",
+    "link": "http://www.engelskirchen.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
+  },
+  {
+    "titel": "Weihnachtsmarkt auf dem Biohof Klein",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T11:00:00+01:00",
+    "ort": "Biohof Klein Zimmerseifen, Am Eichenholz 8, 51580 Reichshof",
+    "preis": "",
+    "link": "https://www.biohof-klein.de/index.php?id=70",
+    "quelle": "Das Bergische",
+    "teaser": "Frisch geschlagene Tannen aus eigenem Anbau, Live-Musik, Hütten und Stände mit Künstlern und Händlern der Region, Weihnachtsleckereien, Hofbesichtigung; Für Kinder: Tiere hautnah erleben, Toben im Stroh."
   },
   {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
