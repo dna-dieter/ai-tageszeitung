@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Weihnachtsmarkt auf Gut Hungenbach",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T14:00:00+01:00",
-    "ort": "Gut Hungenbach, Hungenbach 12, 51515 Kürten",
-    "preis": "",
-    "link": "http://www.gut-hungenbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Im romantischen Ambiente des Gut Hungenbach entfaltet sich an zwei Adventswochenenden ein Weihnachtsmarkt voller Magie. Handverlesene Stände, weihnachtliche Kostbarkeiten und liebevoll zubereitete Spezialitäten laden zum"
-  },
-  {
-    "titel": "WINTERHERZ – Ein Weihnachtsmusical von Kindern für Kinder ",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T14:00:00+01:00",
-    "ort": "Altenrath, Pilgerstraße 26, 51491 Overath",
-    "preis": "ab 10 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Fünf Mädchen stehen auf der Bühne und nehmen euch mit in die zauberhafte Welt von WINTERHERZ! In den vergangenen Monaten haben sie in unserem Musicalkurs gemeinsam gesungen, gespielt, geprobt und eine eigene Bühnenpräsen"
-  },
-  {
-    "titel": "Advent am Dom ",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T14:00:00+01:00",
-    "ort": "St. Mariä Heimsuchung in Marialinden, Marienkirchplatz, 51491 Overath",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Rund um unsere Feuerkörbe bieten wir Glühwein, Kinderpunsch, Reibekuchen, Pommes, Plätzchen an. Ab 14 Uhr in der Kirche Vorlesen im Advent ."
-  },
-  {
     "titel": "Weihnachtsmarkt: Ä Tännschen please!",
     "datum": "12. Dez 2026",
     "datum_raw": "2026-12-12T15:00:00+01:00",
@@ -108,6 +78,16 @@
     "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
     "quelle": "Das Bergische",
     "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
+  },
+  {
+    "titel": "Weihnachtsmarkt auf Gut Hungenbach",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T11:00:00+01:00",
+    "ort": "Gut Hungenbach, Hungenbach 12, 51515 Kürten",
+    "preis": "",
+    "link": "http://www.gut-hungenbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Im romantischen Ambiente des Gut Hungenbach entfaltet sich an zwei Adventswochenenden ein Weihnachtsmarkt voller Magie. Handverlesene Stände, weihnachtliche Kostbarkeiten und liebevoll zubereitete Spezialitäten laden zum"
   },
   {
     "titel": "Märchenwald Winterzauber",
