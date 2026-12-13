@@ -1,104 +1,5 @@
 [
   {
-    "titel": "MINT-Workshop am Sonntag",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Veranstaltung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41429/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
-  },
-  {
-    "titel": "Lotta kann fast alles",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Veranstaltung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41424/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16 Uhr · Eine szenische Bilder-Lesung nach der Geschichte von Astrid Lindgren. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Konzert des Jugendsinfonieorchesters der Rheinischen Musikschule Köln",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "",
-    "ort": "Hochschule für Musik und Tanz Köln",
-    "preis": "Eintritt frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41668/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "18 Uhr · Das Jugendsinfonieorchester präsentiert zum Jahresabschluss ein Konzert im Konzertsaal der Hochschule für Musik und Tanz Köln."
-  },
-  {
-    "titel": "Comedy-Veranstaltung: Ingo Appelt – abgesagt",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "",
-    "ort": "Rathaussaal Porz, Porz",
-    "preis": "Vorverkauf: 33,50 Euro Abendkasse: 35,50 Euro (eine Stunde vor Beginn, nur Barza",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39929/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Einlass: 19:30 Uhr, Beginn: 20 Uhr , · Wir müssen den Termin leider absagen. Ersatztermin: 2. Mai 2027"
-  },
-  {
-    "titel": "Weihnachtsbaumverkauf des Lions-Hilfswerks Köln-Hanse e. V.",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "",
-    "ort": "Finkens Garten, Rodenkirchen",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41752/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "jeweils von 10 bis 17 Uhr · Eine Veranstaltung von Finkens Garten"
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
-    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "6. Jan 2027",
-    "ort": "Sankt Gertrud, Neustadt/Nord",
-    "preis": "Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00",
-    "datum_bis": "4. Apr 2027",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "Digitales Schreiben mit Skribi – erste Schritte für Lehrkräfte",
     "datum": "14. Dez 2026",
     "datum_raw": "2026-12-14T00:00:00",
@@ -119,6 +20,50 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40418/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "19 Uhr · Die Regionalschule Ehrenfeld der Rheinischen Musikschule präsentiert ihr jährliches Weihnachtskonzert."
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "14. Dez 2026",
+    "datum_raw": "2026-12-14T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "14. Dez 2026",
+    "datum_raw": "2026-12-14T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
+  },
+  {
+    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
+    "datum": "14. Dez 2026",
+    "datum_raw": "2026-12-14T00:00:00",
+    "datum_bis": "6. Jan 2027",
+    "ort": "Sankt Gertrud, Neustadt/Nord",
+    "preis": "Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "14. Dez 2026",
+    "datum_raw": "2026-12-14T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "Spieletester*innen",
