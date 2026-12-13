@@ -1,29 +1,58 @@
 [
   {
-    "id": "27e4994aa04e",
-    "title": "Gummersbach live: VfL Gummersbach gegen TVB Stuttgart in der SCHWALBE arena",
-    "summary": "Live aus der ausverkauften SCHWALBE arena: VfL Gummersbach gegen TVB Stuttgart am 16. Spieltag der Opel HBL, zur Pause führte der VfL mit 14:10.",
+    "id": "aec7ca9997c9",
+    "title": "(Update 3) Gummersbach: VfL schlägt TVB Stuttgart 31:24 – achter Sieg in Folge",
+    "summary": "Update: VfL Gummersbach schlägt TVB Stuttgart 31:24 (14:10): In der Pressekonferenz lobten beide Trainer Teitur Örn Einarsson für seine zehn Tore.",
     "link": "https://www.news-on-tour.de/348210/gummersbach-vfl-tvb-stuttgart-live/",
-    "published": "Sun, 13 Dec 2026 18:16:45 +0000",
+    "published": "Sun, 13 Dec 2026 19:05:28 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
       "gummersbach"
     ],
-    "fetched": "2026-12-13T19:17:07.969791",
+    "fetched": "2026-12-13T20:17:51.299589",
     "feed_kommunen": []
   },
   {
-    "id": "a28ef65cb7b7",
+    "id": "5e2af08a9721",
+    "title": "Pley schießt Drabenderhöhe zur Herbstmeisterschaft",
+    "summary": "Oberberg - Staffel 3: BV 09 geht nach knappem Sieg gegen den FCWO als Spitzenreiter in die Winterpause, Rossenbachs Keeper Ückerseifer trifft bei Erfolg gegen Weiershagen per Abschlag aus der eigenen Hälfte - Staffel 2: Wipperfeld verteidigt Pole Position, Süng überwintert als siegloses Schlusslicht - 'Sportsbar Lutter' präsentiert die Kreisliga B (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
+    "published": "Sun, 13 Dec 2026 20:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "lindlar"
+    ],
+    "fetched": "2026-12-13T20:17:56.472283",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5804c75e866e",
     "title": "Wipperfürth holt Arbeitssieg - Lindlar erkämpft Punkt gegen Heiligenhaus",
-    "summary": "Oberberg - VfR schlägt die Deutzer Reserve - TuS belohnt sich für engagierte Leistung mit einem Punkt - Frielingsdorf erlebt einen Tag zum Vergessen und muss gegen Hürth II eine deutliche Niederlage hinnehmen (AKTUALISIERT).",
-    "link": "http://www.oberberg-aktuell.de/fussball/bezirksliga---------a-141723",
-    "published": "Sun, 13 Dec 2026 19:05:00 +0100",
+    "summary": "Oberberg - VfR schlägt die Deutzer Reserve - TuS belohnt sich für engagierte Leistung mit einem Punkt - Hohkeppel II blamiert sich gegen Flittard - Frielingsdorf erlebt einen Tag zum Vergessen und muss gegen Hürth II eine deutliche Niederlage hinnehmen (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/wipperf--rth-holt-arbeitssieg---lindlar-erk--mpft-punkt-gegen-heiligenhaus-a-141723",
+    "published": "Sun, 13 Dec 2026 19:55:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
       "lindlar",
       "wipperfuerth"
     ],
-    "fetched": "2026-12-13T19:17:12.291043",
+    "fetched": "2026-12-13T20:17:56.472522",
+    "feed_kommunen": []
+  },
+  {
+    "id": "af4402d073d7",
+    "title": "Nümbrecht feiert sechsten Sieg in Serie - Wiehl setzt das nächste Ausrufezeichen",
+    "summary": "Oberberg - FV Wiehl verbucht gegen Friesdorf den dritten Sieg in Serie - Nümbrecht besiegt den Tabellenletzten - Die Begegnung des SV Schönenbach bei Blau-Weiß Köln musste abgesagt werden - Die Sparkasse Gummersbach präsentiert die Landesliga. (AKTUALISIERT)",
+    "link": "http://www.oberberg-aktuell.de/fussball/landesliga---------a-141751",
+    "published": "Sun, 13 Dec 2026 19:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "gummersbach",
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-13T20:17:56.472735",
     "feed_kommunen": []
   },
   {
@@ -53,17 +82,21 @@
     "feed_kommunen": []
   },
   {
-    "id": "c6410b234d59",
-    "title": "Das nächste Wiehler Ausrufezeichen - Schönenbach tritt nicht an",
-    "summary": "Oberberg - FV Wiehl verbucht gegen Friesdorf den dritten Sieg in Serie - Die Begegnung des SV Schönenbach bei Blau-Weiß Köln musste wegen akutem Spielermangels aufseiten der Gäste abgesagt werden - Die Sparkasse Gummersbach präsentiert die Landesliga.",
-    "link": "http://www.oberberg-aktuell.de/fussball/landesliga---------a-141751",
+    "id": "bcf7b3a20f33",
+    "title": "Weihnachtstürchen weit geöffnet: Irres 5:5 auf dem Stentenberg",
+    "summary": "Oberberg – Bergneustadt und Waldbröl veranstalten zum Abschluss der Hinrunde ein Torfestival - Bielstein schlägt Marienhagen im Derby klar - Lindlar II unterliegt Bensberg - Nümbrecht II düpiert den Tabellenzweiten Derschlag - Marienheide tritt in Rösrath nicht an (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
     "published": "Sun, 13 Dec 2026 18:10:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "gummersbach",
-      "wiehl"
+      "waldbroel",
+      "nuembrecht",
+      "lindlar",
+      "bergneustadt",
+      "wiehl",
+      "marienheide"
     ],
-    "fetched": "2026-12-13T18:18:11.794760",
+    "fetched": "2026-12-13T20:17:56.473103",
     "feed_kommunen": []
   },
   {
@@ -90,34 +123,6 @@
       "nuembrecht"
     ],
     "fetched": "2026-12-13T17:17:13.872670",
-    "feed_kommunen": []
-  },
-  {
-    "id": "07e235c6c6c5",
-    "title": "SVF-Reserve kämpft sich zum Sieg",
-    "summary": "Oberberg - Staffel 3: Frömmersbach gewinnt gegen Wiehl II - Staffel 2: - Frielingsdorf II geht mit drei Punkten in die Winterpause - 'Sportsbar Lutter' präsentiert die Kreisliga B.",
-    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
-    "published": "Sun, 13 Dec 2026 16:40:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "lindlar",
-      "wiehl"
-    ],
-    "fetched": "2026-12-13T17:17:13.872786",
-    "feed_kommunen": []
-  },
-  {
-    "id": "6238253a8922",
-    "title": "Nümbrechter Feuerwerk in Hälfte zwei",
-    "summary": "Oberberg – SSV-Reserve düpiert den Tabellenzweiten Derschlag - Marienheide tritt in Rösrath nicht an (AKTUALISIERT).",
-    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
-    "published": "Sun, 13 Dec 2026 16:25:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "nuembrecht",
-      "marienheide"
-    ],
-    "fetched": "2026-12-13T17:17:13.872865",
     "feed_kommunen": []
   },
   {

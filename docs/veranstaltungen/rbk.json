@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Märchenwald Winterzauber",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T12:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "ab 8 €",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
-  },
-  {
-    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T12:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
-  },
-  {
-    "titel": "Schloss Bensberg \"Unikat\" - Weihnachtsmarkt  ",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T12:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 14 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/events/unikat-weihnachtsmarkt",
-    "quelle": "Das Bergische",
-    "teaser": "Erlebe den Zauber der Vorweihnachtszeit auf einem der stimmungsvollsten Weihnachtsmärkte Deutschlands – vor der prachtvollen Kulisse von Schloss Bensberg! Lasse Dich inspirieren von hochwertigem Kunsthandwerk, liebevoll "
-  },
-  {
     "titel": "Advents- und Weihnachtsbrunch",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T12:30:00+01:00",
@@ -158,6 +128,26 @@
     "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
     "quelle": "Das Bergische",
     "teaser": "Auch in diesem Jahr gibt es im überdachten Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
+  },
+  {
+    "titel": "Märchenwald Winterzauber",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T13:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "ab 8 €",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
+  },
+  {
+    "titel": "Winterzauber Weihnachtsmarkt im Märchenwald Altenberg",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T13:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "An den drei letzten Adventswochenenden verwandelt sich der Märchenwald Altenberg in einen gemütlichen Weihnachtsmarkt für die ganze Familie. Direkt vor der märchenhaften Waldkulisse laden liebevoll dekorierte Stände mit "
   },
   {
     "titel": "GLÜHWEIN-Wanderung",

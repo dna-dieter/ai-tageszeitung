@@ -1,30 +1,49 @@
 [
   {
-    "id": "c6410b234d59",
-    "title": "Das nächste Wiehler Ausrufezeichen - Schönenbach tritt nicht an",
-    "summary": "Oberberg - FV Wiehl verbucht gegen Friesdorf den dritten Sieg in Serie - Die Begegnung des SV Schönenbach bei Blau-Weiß Köln musste wegen akutem Spielermangels aufseiten der Gäste abgesagt werden - Die Sparkasse Gummersbach präsentiert die Landesliga.",
-    "link": "http://www.oberberg-aktuell.de/fussball/landesliga---------a-141751",
-    "published": "Sun, 13 Dec 2026 18:10:00 +0100",
+    "id": "5e2af08a9721",
+    "title": "Pley schießt Drabenderhöhe zur Herbstmeisterschaft",
+    "summary": "Oberberg - Staffel 3: BV 09 geht nach knappem Sieg gegen den FCWO als Spitzenreiter in die Winterpause, Rossenbachs Keeper Ückerseifer trifft bei Erfolg gegen Weiershagen per Abschlag aus der eigenen Hälfte - Staffel 2: Wipperfeld verteidigt Pole Position, Süng überwintert als siegloses Schlusslicht - 'Sportsbar Lutter' präsentiert die Kreisliga B (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
+    "published": "Sun, 13 Dec 2026 20:05:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "gummersbach",
-      "wiehl"
+      "wiehl",
+      "lindlar"
     ],
-    "fetched": "2026-12-13T18:18:11.794760",
+    "fetched": "2026-12-13T20:17:56.472283",
     "feed_kommunen": []
   },
   {
-    "id": "07e235c6c6c5",
-    "title": "SVF-Reserve kämpft sich zum Sieg",
-    "summary": "Oberberg - Staffel 3: Frömmersbach gewinnt gegen Wiehl II - Staffel 2: - Frielingsdorf II geht mit drei Punkten in die Winterpause - 'Sportsbar Lutter' präsentiert die Kreisliga B.",
-    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
-    "published": "Sun, 13 Dec 2026 16:40:00 +0100",
+    "id": "af4402d073d7",
+    "title": "Nümbrecht feiert sechsten Sieg in Serie - Wiehl setzt das nächste Ausrufezeichen",
+    "summary": "Oberberg - FV Wiehl verbucht gegen Friesdorf den dritten Sieg in Serie - Nümbrecht besiegt den Tabellenletzten - Die Begegnung des SV Schönenbach bei Blau-Weiß Köln musste abgesagt werden - Die Sparkasse Gummersbach präsentiert die Landesliga. (AKTUALISIERT)",
+    "link": "http://www.oberberg-aktuell.de/fussball/landesliga---------a-141751",
+    "published": "Sun, 13 Dec 2026 19:15:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "lindlar",
-      "wiehl"
+      "wiehl",
+      "gummersbach",
+      "nuembrecht"
     ],
-    "fetched": "2026-12-13T17:17:13.872786",
+    "fetched": "2026-12-13T20:17:56.472735",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bcf7b3a20f33",
+    "title": "Weihnachtstürchen weit geöffnet: Irres 5:5 auf dem Stentenberg",
+    "summary": "Oberberg – Bergneustadt und Waldbröl veranstalten zum Abschluss der Hinrunde ein Torfestival - Bielstein schlägt Marienhagen im Derby klar - Lindlar II unterliegt Bensberg - Nümbrecht II düpiert den Tabellenzweiten Derschlag - Marienheide tritt in Rösrath nicht an (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
+    "published": "Sun, 13 Dec 2026 18:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel",
+      "nuembrecht",
+      "lindlar",
+      "bergneustadt",
+      "wiehl",
+      "marienheide"
+    ],
+    "fetched": "2026-12-13T20:17:56.473103",
     "feed_kommunen": []
   },
   {

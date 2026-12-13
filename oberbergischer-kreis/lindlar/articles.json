@@ -1,16 +1,30 @@
 [
   {
-    "id": "a28ef65cb7b7",
+    "id": "5e2af08a9721",
+    "title": "Pley schießt Drabenderhöhe zur Herbstmeisterschaft",
+    "summary": "Oberberg - Staffel 3: BV 09 geht nach knappem Sieg gegen den FCWO als Spitzenreiter in die Winterpause, Rossenbachs Keeper Ückerseifer trifft bei Erfolg gegen Weiershagen per Abschlag aus der eigenen Hälfte - Staffel 2: Wipperfeld verteidigt Pole Position, Süng überwintert als siegloses Schlusslicht - 'Sportsbar Lutter' präsentiert die Kreisliga B (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
+    "published": "Sun, 13 Dec 2026 20:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "lindlar"
+    ],
+    "fetched": "2026-12-13T20:17:56.472283",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5804c75e866e",
     "title": "Wipperfürth holt Arbeitssieg - Lindlar erkämpft Punkt gegen Heiligenhaus",
-    "summary": "Oberberg - VfR schlägt die Deutzer Reserve - TuS belohnt sich für engagierte Leistung mit einem Punkt - Frielingsdorf erlebt einen Tag zum Vergessen und muss gegen Hürth II eine deutliche Niederlage hinnehmen (AKTUALISIERT).",
-    "link": "http://www.oberberg-aktuell.de/fussball/bezirksliga---------a-141723",
-    "published": "Sun, 13 Dec 2026 19:05:00 +0100",
+    "summary": "Oberberg - VfR schlägt die Deutzer Reserve - TuS belohnt sich für engagierte Leistung mit einem Punkt - Hohkeppel II blamiert sich gegen Flittard - Frielingsdorf erlebt einen Tag zum Vergessen und muss gegen Hürth II eine deutliche Niederlage hinnehmen (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/wipperf--rth-holt-arbeitssieg---lindlar-erk--mpft-punkt-gegen-heiligenhaus-a-141723",
+    "published": "Sun, 13 Dec 2026 19:55:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
       "lindlar",
       "wipperfuerth"
     ],
-    "fetched": "2026-12-13T19:17:12.291043",
+    "fetched": "2026-12-13T20:17:56.472522",
     "feed_kommunen": []
   },
   {
@@ -27,17 +41,21 @@
     "feed_kommunen": []
   },
   {
-    "id": "07e235c6c6c5",
-    "title": "SVF-Reserve kämpft sich zum Sieg",
-    "summary": "Oberberg - Staffel 3: Frömmersbach gewinnt gegen Wiehl II - Staffel 2: - Frielingsdorf II geht mit drei Punkten in die Winterpause - 'Sportsbar Lutter' präsentiert die Kreisliga B.",
-    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
-    "published": "Sun, 13 Dec 2026 16:40:00 +0100",
+    "id": "bcf7b3a20f33",
+    "title": "Weihnachtstürchen weit geöffnet: Irres 5:5 auf dem Stentenberg",
+    "summary": "Oberberg – Bergneustadt und Waldbröl veranstalten zum Abschluss der Hinrunde ein Torfestival - Bielstein schlägt Marienhagen im Derby klar - Lindlar II unterliegt Bensberg - Nümbrecht II düpiert den Tabellenzweiten Derschlag - Marienheide tritt in Rösrath nicht an (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
+    "published": "Sun, 13 Dec 2026 18:10:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
+      "waldbroel",
+      "nuembrecht",
       "lindlar",
-      "wiehl"
+      "bergneustadt",
+      "wiehl",
+      "marienheide"
     ],
-    "fetched": "2026-12-13T17:17:13.872786",
+    "fetched": "2026-12-13T20:17:56.473103",
     "feed_kommunen": []
   },
   {
