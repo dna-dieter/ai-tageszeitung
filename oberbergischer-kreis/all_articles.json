@@ -1,5 +1,58 @@
 [
   {
+    "id": "27e4994aa04e",
+    "title": "Gummersbach live: VfL Gummersbach gegen TVB Stuttgart in der SCHWALBE arena",
+    "summary": "Live aus der ausverkauften SCHWALBE arena: VfL Gummersbach gegen TVB Stuttgart am 16. Spieltag der Opel HBL, zur Pause führte der VfL mit 14:10.",
+    "link": "https://www.news-on-tour.de/348210/gummersbach-vfl-tvb-stuttgart-live/",
+    "published": "Sun, 13 Dec 2026 18:16:45 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-13T19:17:07.969791",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a28ef65cb7b7",
+    "title": "Wipperfürth holt Arbeitssieg - Lindlar erkämpft Punkt gegen Heiligenhaus",
+    "summary": "Oberberg - VfR schlägt die Deutzer Reserve - TuS belohnt sich für engagierte Leistung mit einem Punkt - Frielingsdorf erlebt einen Tag zum Vergessen und muss gegen Hürth II eine deutliche Niederlage hinnehmen (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/bezirksliga---------a-141723",
+    "published": "Sun, 13 Dec 2026 19:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar",
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-13T19:17:12.291043",
+    "feed_kommunen": []
+  },
+  {
+    "id": "35c0956e0c3a",
+    "title": "Weihnachtsmarkt Bergneustadt: Trompeter André Moosmayer spielt zum Ausklang",
+    "summary": "Alte deutsche Weihnachtsklassiker und ein paar Lieder aus Amerika, gespielt von einem Balkon: Trompeter André Moosmayer (20) aus Roetgen, mit Blechformat Vize-Europameister, setzte den Schlusspunkt des Bergneustädter Weihnachtsmarkts.",
+    "link": "https://www.news-on-tour.de/348194/trompeter-andre-moosmayer-bergneustadt/",
+    "published": "Sun, 13 Dec 2026 17:35:56 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-13T19:17:07.969928",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9404c0b0ebb7",
+    "title": "Nach sechs Spielen ohne Sieg: Hohkeppels Durststrecke endet in Bornheim",
+    "summary": "Lindlar – Nach einer langen Durststrecke belohnen sich die Mittelrheinligafußballer von Eintracht Hohkeppel beim SSV Bornheim mit einem Sieg.",
+    "link": "http://www.oberberg-aktuell.de/fussball/dfghjdfgjhdfjgh-a-141760",
+    "published": "Sun, 13 Dec 2026 18:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-13T19:17:12.291135",
+    "feed_kommunen": []
+  },
+  {
     "id": "c6410b234d59",
     "title": "Das nächste Wiehler Ausrufezeichen - Schönenbach tritt nicht an",
     "summary": "Oberberg - FV Wiehl verbucht gegen Friesdorf den dritten Sieg in Serie - Die Begegnung des SV Schönenbach bei Blau-Weiß Köln musste wegen akutem Spielermangels aufseiten der Gäste abgesagt werden - Die Sparkasse Gummersbach präsentiert die Landesliga.",
@@ -399,19 +452,6 @@
       "wiehl"
     ],
     "fetched": "2026-12-12T21:17:32.423327",
-    "feed_kommunen": []
-  },
-  {
-    "id": "4bee46abb226",
-    "title": "Schon nach 13 Minuten auf verlorenem Posten: SVF verpatzt Jahresabschluss",
-    "summary": "Oberberg - Der SV Frielingsdorf erlebt einen Tag zum Vergessen und muss im vorgezogenen Duell gegen Hürth II eine deutliche Niederlage hinnehmen.",
-    "link": "http://www.oberberg-aktuell.de/fussball/bezirksliga---------a-141723",
-    "published": "Sat, 12 Dec 2026 20:05:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "lindlar"
-    ],
-    "fetched": "2026-12-12T20:18:46.366116",
     "feed_kommunen": []
   },
   {

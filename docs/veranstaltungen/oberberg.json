@@ -1,35 +1,5 @@
 [
   {
-    "titel": "Christkindmarkt Engelskirchen",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T11:00:00+01:00",
-    "ort": "Engel-Museum, Engels-Platz 7, 51766 Engelskirchen",
-    "preis": "",
-    "link": "http://www.engelskirchen.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Jedes Jahr am dritten Adventswochenende findet der weit über die Grenzen des Bergischen Landes bekannte und beliebte Christkindmarkt auf dem Veranstaltungsplatz hinter dem Rathaus Engelskirchen statt. Die Besucherinnen u"
-  },
-  {
-    "titel": "Weihnachtsmarkt auf dem Biohof Klein",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T11:00:00+01:00",
-    "ort": "Biohof Klein Zimmerseifen, Am Eichenholz 8, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.biohof-klein.de/index.php?id=70",
-    "quelle": "Das Bergische",
-    "teaser": "Frisch geschlagene Tannen aus eigenem Anbau, Live-Musik, Hütten und Stände mit Künstlern und Händlern der Region, Weihnachtsleckereien, Hofbesichtigung; Für Kinder: Tiere hautnah erleben, Toben im Stroh."
-  },
-  {
-    "titel": "Weihnachtsmarkt Radevormwald",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T11:15:00+01:00",
-    "ort": "Marktplatz Radevormwald, Markt 1, 42477 Radevormwald",
-    "preis": "",
-    "link": "https://wirtschaftsfoerderung-radevormwald.de/veranstaltungskalender/",
-    "quelle": "Das Bergische",
-    "teaser": "In der Innenstadt von Radevormwald findet wieder der traditionelle Weihnachtsmarkt statt. Vereine sowie Händlerinnen und Händler bieten unter anderem Liköre, diverse kreative Heißgetränke, Punsch- und Glühweinvariationen"
-  },
-  {
     "titel": "Winterdorf Gummersbach",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T12:00:00+01:00",
@@ -398,5 +368,35 @@
     "link": "http://www.nuembrecht-erleben.de/veranstaltungen/veranstaltung/kulinarische-fuehrung-7-6/",
     "quelle": "Das Bergische",
     "teaser": "Bei der kulinarischen Führung verbinden sich Geschichte, Kultur und Genuss zu einem ganz besonderen Erlebnis. Gemeinsam mit einem Gästeführer erkundest Du den charmanten Ortskern und entdeckst sehenswerte Skulpturen, den"
+  },
+  {
+    "titel": "Führung: Mit allen Sinnen durch das Kraftwerk",
+    "datum": "28. Mär 2027",
+    "datum_raw": "2027-03-28T15:00:00+02:00",
+    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
+    "preis": "ab 8 €",
+    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/14826?date_id=94398",
+    "quelle": "Das Bergische",
+    "teaser": "Wie roch das Kraftwerk früher? Wie haben sich die Spinnmaschinen und Turbinen angehört? Und wie fühlt sich Baumwolle an, bevor sie gesponnen wird? Komm mit auf eine inklusive Sinnesführung durch die Dauerausstellung. In "
+  },
+  {
+    "titel": "Ferienaktion: Malen mit Licht",
+    "datum": "30. Mär 2027",
+    "datum_raw": "2027-03-30T10:30:00+02:00",
+    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
+    "preis": "",
+    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/13811?date_id=94156",
+    "quelle": "Das Bergische",
+    "teaser": "Ausgestattet mit Tablets und besonderen Lichtpinseln gehen Kinder zwischen 7 bis 10 Jahren auf Motivsuche im Kraftwerk Ermen & Engels, z.B. im blau leuchtenden Turbinenkeller. Mit Taschenlampen und bunten Aufsätzen oder "
+  },
+  {
+    "titel": "Kinder-Führung: Stromausfall im Kraftwerk",
+    "datum": "3. Apr 2027",
+    "datum_raw": "2027-04-03T14:00:00+02:00",
+    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
+    "preis": "",
+    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/16466?date_id=94379",
+    "quelle": "Das Bergische",
+    "teaser": "Ein Blackout legt das Museum lahm! Geht auf Entdeckungsreise durch das Kraftwerk Ermen & Engels und löst gemeinsam tatkräftig das Rätsel. Erkundet die verschiedenen Etagen und findet heraus, was nötig ist, um Strom zu er"
   }
 ]
