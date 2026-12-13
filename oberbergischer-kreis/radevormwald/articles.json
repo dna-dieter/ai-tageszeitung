@@ -1,5 +1,18 @@
 [
   {
+    "id": "eeeb43ecf534",
+    "title": "Keilerei auf Weihnachtsmarkt",
+    "summary": "Radevormwald – 22-Jähriger soll drei Männern ins Gesicht geschlagen und erhielt einen Platzverweis.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/keilerei-auf-weihnachtsmarktd-a-141756",
+    "published": "Sun, 13 Dec 2026 11:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-13T12:17:25.830555",
+    "feed_kommunen": []
+  },
+  {
     "id": "bfa4bf853fda",
     "title": "Drei Verletzte nach Streit auf dem Weihnachtsmarkt in Radevormwald",
     "summary": "Am Freitagabend kam es zu einer Auseinandersetzung auf dem Marktplatz. Ein 22-Jähriger schlug drei Männern ins Gesicht.",
@@ -13,6 +26,19 @@
     "feed_kommunen": [
       "radevormwald"
     ]
+  },
+  {
+    "id": "0636ec2613e9",
+    "title": "POL-GM: Handfester Streit auf dem Weihnachtsmarkt",
+    "summary": "Radevormwald (ots) - Bei einer Auseinandersetzung auf einem Weihnachtsmarkt in Radevormwald sind am Freitagabend (11. Dezember) drei Männer leicht verletzt worden. Gegen 22:15 Uhr gerieten ein 22-jähriger Radevormwalder und drei Männer (18, 18 ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409170",
+    "published": "Sun, 13 Dec 2026 10:50:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-13T12:17:24.569329",
+    "feed_kommunen": []
   },
   {
     "id": "1b17edbd6e1d",

@@ -1,5 +1,59 @@
 [
   {
+    "id": "63118b57b302",
+    "title": "Gelpe/Strombach kommt langsam in Fahrt und siegt dennoch souverän in Lank",
+    "summary": "Oberberg - Die Handballerinnen des HC Gelpe/Strombach besiegen nach Stotterstart TD Lank souverän - Der SSV Nümbrecht unterliegt in der \"Hölle West\" dem HC Weiden - Die HBD Löwen spielen erst am Sonntagnachmittag bei der Zweitvertretung des 1. FC Köln.",
+    "link": "http://www.oberberg-aktuell.de/handball/fhgfighifgfghfoghj-a-141758",
+    "published": "Sun, 13 Dec 2026 11:50:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-13T12:17:25.830453",
+    "feed_kommunen": []
+  },
+  {
+    "id": "eeeb43ecf534",
+    "title": "Keilerei auf Weihnachtsmarkt",
+    "summary": "Radevormwald – 22-Jähriger soll drei Männern ins Gesicht geschlagen und erhielt einen Platzverweis.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/keilerei-auf-weihnachtsmarktd-a-141756",
+    "published": "Sun, 13 Dec 2026 11:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-13T12:17:25.830555",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ccfcf8f77886",
+    "title": "Polizei Hückeswagen sucht Zeugen nach Einbruch in Lindenbergstraße",
+    "summary": "Auf Schmuck und Schlüssel hatten es Kriminelle abgesehen, die in ein Einfamilienhaus in der Lindenbergstraße eingebrochen sind.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/polizei-hueckeswagen-sucht-zeugen-nach-einbruch-in-lindenbergstrasse-7KY4W4QT5ZGGXDJRHJHNB3VRGE.html",
+    "published": "Sun, 13 Dec 2026 11:23:40 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-13T12:17:21.244852",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "11d6cef83355",
+    "title": "Auf Autobahnrastplatz: Kartons mit Textilien von Lkw-Ladefläche gestohlen",
+    "summary": "Reichshof – Diebe nahmen auf dem Rastplatz Hasbacher Höhe einen Lastwagen ins Visier.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/auf-autobahnrastplatz--kartons-mit-textilien-von-lkw-ladefl--che-gestohlen-a-141755",
+    "published": "Sun, 13 Dec 2026 11:18:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-13T12:17:25.830675",
+    "feed_kommunen": []
+  },
+  {
     "id": "bfa4bf853fda",
     "title": "Drei Verletzte nach Streit auf dem Weihnachtsmarkt in Radevormwald",
     "summary": "Am Freitagabend kam es zu einer Auseinandersetzung auf dem Marktplatz. Ein 22-Jähriger schlug drei Männern ins Gesicht.",
@@ -39,6 +93,98 @@
       "waldbroel"
     ],
     "fetched": "2026-12-13T11:17:50.573210",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a0a1f0ccc08e",
+    "title": "POL-GM: Kartons mit Textilien von Lkw gestohlen",
+    "summary": "Reichshof (ots) - Auf dem Autobahnparkplatz Hasbacher Höhe an der A4 haben Unbekannte mehrere Kartons mit Textilien von einem Lastkraftwagen gestohlen. Der Diebstahl ereignete sich zwischen Donnerstag (10. Dezember), 17:30 Uhr, und Freitag (11. ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409175",
+    "published": "Sun, 13 Dec 2026 10:50:18 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-13T12:17:24.568441",
+    "feed_kommunen": []
+  },
+  {
+    "id": "366bd01181ca",
+    "title": "POL-GM: Einbrecher durchwühlen Einfamilienhaus",
+    "summary": "Hückeswagen (ots) - Auf Schmuck und Schlüssel hatten es Kriminelle abgesehen, die in ein Einfamilienhaus in der Lindenbergstraße eingebrochen sind. Im Zeitraum zwischen Freitag (4. Dezember), 11 Uhr, und Freitag (11. Dezember), 18:15 Uhr, ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409174",
+    "published": "Sun, 13 Dec 2026 10:50:15 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-13T12:17:24.568636",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e0fab8c711ab",
+    "title": "POL-GM: Tresor in Seniorenzentrum aufgebrochen",
+    "summary": "Gummersbach (ots) - In einem Seniorenzentrum an der Reinighauser Straße haben Unbekannte einen Schranktresor aufgebrochen und daraus eine Uhr sowie einen Bernstein mitgenommen. Der Diebstahl ereignete sich zwischen Freitag (11. Dezember), 15 Uhr, ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409173",
+    "published": "Sun, 13 Dec 2026 10:50:12 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-13T12:17:24.568807",
+    "feed_kommunen": []
+  },
+  {
+    "id": "46a65fccf9d3",
+    "title": "POL-GM: Verkaufsstand auf Weihnachtsmarkt beschädigt",
+    "summary": "Engelskirchen (ots) - Unbekannte haben auf einem Weihnachtsmarkt in Engelskirchen mehrere Weinflaschen aus dem Verkaufszelt eines Standes gestohlen. Zwischen Freitag (11. Dezember), 21 Uhr, und Samstag (12. Dezember), 10 Uhr, durchtrennten die Diebe ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409172",
+    "published": "Sun, 13 Dec 2026 10:50:09 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-13T12:17:24.568984",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a5ff628c6786",
+    "title": "POL-GM: Kupferkabel und Bargeld gestohlen",
+    "summary": "Marienheide (ots) - Unbekannte sind in den vergangenen Wochen in eine Stromverteilerstation in Kotthausen und in eine Schule in Marienheide eingebrochen. Zwischen dem 20. November und Freitag, dem 11. Dezember (12:20 Uhr), verschafften sich ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409171",
+    "published": "Sun, 13 Dec 2026 10:50:06 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-13T12:17:24.569148",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0636ec2613e9",
+    "title": "POL-GM: Handfester Streit auf dem Weihnachtsmarkt",
+    "summary": "Radevormwald (ots) - Bei einer Auseinandersetzung auf einem Weihnachtsmarkt in Radevormwald sind am Freitagabend (11. Dezember) drei Männer leicht verletzt worden. Gegen 22:15 Uhr gerieten ein 22-jähriger Radevormwalder und drei Männer (18, 18 ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409170",
+    "published": "Sun, 13 Dec 2026 10:50:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-13T12:17:24.569329",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0068ec400788",
+    "title": "POL-GM: Autofahrerin prallt gegen Baum",
+    "summary": "Waldbröl (ots) - Eine 79-jährige Autofahrerin ist am Freitag (11. Dezember) bei einem Verkehrsunfall auf der Siegener Straße bei Biebelshof schwer verletzt worden. Die Morsbacherin war gegen 14:10 Uhr mit ihrem Audi auf der L324 in Fahrtrichtung ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6409169",
+    "published": "Sun, 13 Dec 2026 10:50:00 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "morsbach",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-13T12:17:24.569494",
     "feed_kommunen": []
   },
   {
@@ -64925,6 +65071,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-13T11:17:53.880318",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "3876cefcd04d",
+    "title": "Jazzig-weihnachtlich im Burghaus mit „Roger“",
+    "summary": "Die letzte Veranstaltung des Kulturkreises Wiehl in 2026 wurde ganz jazzig-weihnachtlich. Gleich vom ersten Stück an, denn die Band „Roger“ kredenzte dem Publikum im ausverkauftem Burghaus-Saal in Bielstein ein chillig-entspanntes „Leise rieselt der Schnee“.",
+    "link": "https://www.wiehl.de/aktuelles/bilderserien/9653-jazzig_weihnachtlich-im-burghaus-mit.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-13T12:17:28.103697",
     "feed_kommunen": [
       "wiehl"
     ]
