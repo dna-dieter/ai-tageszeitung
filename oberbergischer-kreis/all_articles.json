@@ -1,5 +1,47 @@
 [
   {
+    "id": "bfa4bf853fda",
+    "title": "Drei Verletzte nach Streit auf dem Weihnachtsmarkt in Radevormwald",
+    "summary": "Am Freitagabend kam es zu einer Auseinandersetzung auf dem Marktplatz. Ein 22-Jähriger schlug drei Männern ins Gesicht.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/drei-verletzte-nach-streit-auf-dem-weihnachtsmarkt-in-radevormwald-XZODUWMPFFGXHK3JJ2KPBGHS6A.html",
+    "published": "Sun, 13 Dec 2026 11:14:33 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-13T11:17:45.556433",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "66b8d5c63a38",
+    "title": "Tresor in Seniorenzentrum aufgebrochen",
+    "summary": "Oberberg – Täter schlugen in einem Seniorenheim in Gummersbach zu – Weinflaschen aus Weihnachtsmarktstand in Engelskirchen gestohlen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/tresor-in-seniorenzentrum-aufgebrochen-a-141754",
+    "published": "Sun, 13 Dec 2026 11:13:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-13T11:17:50.573102",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3abe5e0f5e95",
+    "title": "Autofahrerin (79) prallt gegen Baum",
+    "summary": "Waldbröl – Seniorin wird bei Unfall auf der L 324 schwer verletzt – Strecke musste gesperrt werden.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/autofahrerin------prallt-gegen-baum-a-141753",
+    "published": "Sun, 13 Dec 2026 11:01:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-13T11:17:50.573210",
+    "feed_kommunen": []
+  },
+  {
     "id": "fce8fcab8436",
     "title": "Debus-Handballerinnen überzeugen mal wieder",
     "summary": "Marienheide - Marienheide/Müllenbach feiert einen verdienten Punktgewinn gegen den Tabellenzweiten TSV Bonn rrh. II.",
@@ -64868,6 +64910,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-12T16:17:30.350863",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6635c61d91b6",
+    "title": "Weihnachtsgruß des Bürgermeisters",
+    "summary": "Bürgermeister Ulrich Stücker wünscht allen Wiehlerinnen und Wiehlern ein schönes und friedliches Weihnachtsfest sowie alles Gute für das neue Jahr 2027.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9639-weihnachtsgruss-des-buergermeisters.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-13T11:17:53.880318",
     "feed_kommunen": [
       "wiehl"
     ]

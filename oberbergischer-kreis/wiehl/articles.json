@@ -6688,5 +6688,20 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "6635c61d91b6",
+    "title": "Weihnachtsgruß des Bürgermeisters",
+    "summary": "Bürgermeister Ulrich Stücker wünscht allen Wiehlerinnen und Wiehlern ein schönes und friedliches Weihnachtsfest sowie alles Gute für das neue Jahr 2027.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9639-weihnachtsgruss-des-buergermeisters.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-13T11:17:53.880318",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]
