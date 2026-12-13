@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T14:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 29 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
-    "quelle": "Das Bergische",
-    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
-  },
-  {
-    "titel": "Sunday Terrace Club Weihnachtsedition",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T14:00:00+01:00",
-    "ort": "Hotel-Restaurant zur Post, Altenberger-Dom-Str. 23, 51519 Odenthal",
-    "preis": "",
-    "link": "http://www.hotel-zur-post.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Freut euch auf einen gemütlichen Wintertag auf der Terrasse des Hotel Restaurant Zur Post in Odenthal. Mit winterlichen Gerichten und Snacks aus der Post-Küche, hausgemachtem Glühwein und weiteren heißen Getränken laden "
-  },
-  {
     "titel": "Der kleine Drache Kokosnuss reist um die Welt",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T14:30:00+01:00",
@@ -28,6 +8,16 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=e689ace4-cdec-45c8-bb5a-e4831c019bb2&datum=13.12.2026",
     "quelle": "Das Bergische",
     "teaser": "Mit dem Original-Hörbuch-Sprecher Philipp Schepmann. Das Hörbuch szenisch gelesen und gespielt."
+  },
+  {
+    "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T15:00:00+01:00",
+    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
+    "preis": "ab 29 €",
+    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
+    "quelle": "Das Bergische",
+    "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
   },
   {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
