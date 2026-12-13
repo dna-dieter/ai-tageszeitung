@@ -1,5 +1,46 @@
 [
   {
+    "id": "bd362f76fceb",
+    "title": "In der Schlussminute: Hasenbach trifft per Freistoß zum Sieg",
+    "summary": "Nümbrecht – Die Bröltaler Landesliga-Kickerinnen feiern im letzten Spiel vor der Winterpause gegen Schlusslicht TuS Birk einen Last-Minute-Erfolg.",
+    "link": "http://www.oberberg-aktuell.de/fussball/frauen-landesliga---------a-141752",
+    "published": "Sun, 13 Dec 2026 16:50:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-13T17:17:13.872670",
+    "feed_kommunen": []
+  },
+  {
+    "id": "07e235c6c6c5",
+    "title": "SVF-Reserve kämpft sich zum Sieg",
+    "summary": "Oberberg - Staffel 3: Frömmersbach gewinnt gegen Wiehl II - Staffel 2: - Frielingsdorf II geht mit drei Punkten in die Winterpause - 'Sportsbar Lutter' präsentiert die Kreisliga B.",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-b---------a-141750",
+    "published": "Sun, 13 Dec 2026 16:40:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar",
+      "wiehl"
+    ],
+    "fetched": "2026-12-13T17:17:13.872786",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6238253a8922",
+    "title": "Nümbrechter Feuerwerk in Hälfte zwei",
+    "summary": "Oberberg – SSV-Reserve düpiert den Tabellenzweiten Derschlag - Marienheide tritt in Rösrath nicht an (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
+    "published": "Sun, 13 Dec 2026 16:25:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht",
+      "marienheide"
+    ],
+    "fetched": "2026-12-13T17:17:13.872865",
+    "feed_kommunen": []
+  },
+  {
     "id": "ceedf53e3c53",
     "title": "Oberwiehler Torfestival gegen Wahlscheid",
     "summary": "Oberberg - Hückeswagen lässt in Köln in der Schlussminute den möglichen Ausgleich liegen - Wahlscheids Wölfe stecken nach Niederlage in Wiehl ebenfalls weiter im Keller fest (AKTUALISIERT).",
@@ -11546,19 +11587,6 @@
       "gummersbach"
     ],
     "fetched": "2026-11-21T01:17:31.490887",
-    "feed_kommunen": []
-  },
-  {
-    "id": "df7cc9ff711f",
-    "title": "Jan Blaß schockt den THB in der Nachspielzeit",
-    "summary": "Oberberg – In einem vorverlegten Spiel des 14. Spieltages entführt der TV Klaswipper einen Punkt aus Bröltal.",
-    "link": "http://www.oberberg-aktuell.de/fussball/kreisliga-a---------a-140762",
-    "published": "Fri, 20 Nov 2026 23:00:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "marienheide"
-    ],
-    "fetched": "2026-11-20T23:17:28.516884",
     "feed_kommunen": []
   },
   {
