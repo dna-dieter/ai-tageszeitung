@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Winterbrunch im Panarbora",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T10:00:00+01:00",
-    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
-    "preis": "ab 30 €",
-    "link": "https://panarbora.de/feiern-in-panarbora",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
-  },
-  {
-    "titel": "Advent im Museum",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T10:00:00+01:00",
-    "ort": "LVR-Freilichtmuseum Lindlar, Heiligenhoven 16a, 51789 Lindlar",
-    "preis": "ab 10 €",
-    "link": "https://freilichtmuseum-lindlar.lvr.de/de/veranstaltungen/jahresprogramm/advent_im_museum/advent_im_museum.html",
-    "quelle": "Das Bergische",
-    "teaser": "Erleben Sie das Museumsgelände und die historischen Gebäude in vorweihnachtlicher Stimmung. Der Duft von frisch gebackenen Spekulatius, Plätzchen und Lebkuchen liegt in der Luft. Musikgruppen, Märchenerzählerinnen, Handw"
-  },
-  {
     "titel": "Christkindmarkt Engelskirchen",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T11:00:00+01:00",
@@ -38,16 +18,6 @@
     "link": "https://www.biohof-klein.de/index.php?id=70",
     "quelle": "Das Bergische",
     "teaser": "Frisch geschlagene Tannen aus eigenem Anbau, Live-Musik, Hütten und Stände mit Künstlern und Händlern der Region, Weihnachtsleckereien, Hofbesichtigung; Für Kinder: Tiere hautnah erleben, Toben im Stroh."
-  },
-  {
-    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T11:00:00+02:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
     "titel": "Weihnachtsmarkt Radevormwald",
@@ -100,6 +70,16 @@
     "teaser": "Melodie des Meeres ist ein neues, berührendes Musical von Eva-Marie Monhof und Leon Gleser – eine Geschichte über die Kraft der Musik, Vergangenheit und Gegenwart, Verlust und Neuanfang, Schuld und Vergebung. Im Zentrum "
   },
   {
+    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
+    "datum": "15. Dez 2026",
+    "datum_raw": "2026-12-15T11:00:00+02:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
+  },
+  {
     "titel": "music meets :metabolon – Weihnachts-Jazzkonzert mit BIG STUFF und Miett Molnar",
     "datum": "15. Dez 2026",
     "datum_raw": "2026-12-15T20:00:00+01:00",
@@ -138,6 +118,16 @@
     "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
     "quelle": "Das Bergische",
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
+  },
+  {
+    "titel": "Winterbrunch im Panarbora",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T10:00:00+01:00",
+    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
+    "preis": "ab 30 €",
+    "link": "https://panarbora.de/feiern-in-panarbora",
+    "quelle": "Das Bergische",
+    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
   },
   {
     "titel": "Bielsteiner Weihnachtsmarkt rund um die Burg",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Jess Jochimsen begegnet der um sich greifenden Hirn- und Herzvergletscherung mit seiner ganz eigenen Mischung aus kluger politischer Satire, sterbensschönen Songs und schreiend komischen Dias. „Sind wir von allen guten G"
+  },
+  {
+    "titel": "Kulinarische Führung durch Nümbrecht",
+    "datum": "27. Mär 2027",
+    "datum_raw": "2027-03-27T11:00:00+01:00",
+    "ort": "Historischer Ortskern von Nümbrecht, Hauptstraße, 51588 Nümbrecht",
+    "preis": "ab 29 €",
+    "link": "http://www.nuembrecht-erleben.de/veranstaltungen/veranstaltung/kulinarische-fuehrung-7-6/",
+    "quelle": "Das Bergische",
+    "teaser": "Bei der kulinarischen Führung verbinden sich Geschichte, Kultur und Genuss zu einem ganz besonderen Erlebnis. Gemeinsam mit einem Gästeführer erkundest Du den charmanten Ortskern und entdeckst sehenswerte Skulpturen, den"
   }
 ]
