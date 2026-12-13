@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nümbrechter Budenzauber ",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T00:00:00+01:00",
-    "ort": "Dorfplatz, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Der Budenzauber findet am Samstag von 13:00 – 22:00 Uhr und am Sonntag von 11:00 – 18:00 Uhr statt. Veranstalter: Gemeinde Nümbrecht und örtliche Vereine/ Gastronomie Veranstaltungsort: Nümbrecht (Dorfplatz)"
-  },
-  {
     "titel": "Winterbrunch im Panarbora",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T10:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Nach der tollen Party im Oktober 26 geht es weiter mit Vol.6! Abwechslungsreicher und teils spezieller Mix aus 70s-90s Classicrock (wozu auch Balladen u. Melodicrock gehören), kultigen Songs, ein paar Ausflügen in die 60"
+  },
+  {
+    "titel": " „Von allen guten Geistern“ mit Jess Jochimsen",
+    "datum": "12. Mär 2027",
+    "datum_raw": "2027-03-12T20:00:00+01:00",
+    "ort": "Parkhotel Nümbrecht, Parkstraße 3, 51588 Nümbrecht",
+    "preis": "ab 30 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Jess Jochimsen begegnet der um sich greifenden Hirn- und Herzvergletscherung mit seiner ganz eigenen Mischung aus kluger politischer Satire, sterbensschönen Songs und schreiend komischen Dias. „Sind wir von allen guten G"
   }
 ]
