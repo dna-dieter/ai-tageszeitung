@@ -110,16 +110,6 @@
     "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
   },
   {
-    "titel": "Sunday Terrace Club Weihnachtsedition",
-    "datum": "13. Dez 2026",
-    "datum_raw": "2026-12-13T14:00:00+01:00",
-    "ort": "Hotel-Restaurant zur Post, Altenberger-Dom-Str. 23, 51519 Odenthal",
-    "preis": "",
-    "link": "http://www.hotel-zur-post.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Freut euch auf einen gemütlichen Wintertag auf der Terrasse des Hotel Restaurant Zur Post in Odenthal. Mit winterlichen Gerichten und Snacks aus der Post-Küche, hausgemachtem Glühwein und weiteren heißen Getränken laden "
-  },
-  {
     "titel": "Kinderkonzertreihe „Zauberschloss Bensberg“: Der Froschkönig",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T14:00:00+01:00",
@@ -128,6 +118,16 @@
     "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/schloss-events/der-froschkoenig-ein-musikalisches-maerchen",
     "quelle": "Das Bergische",
     "teaser": "Am 3. Advent eröffnet das Zauberschloss Bensberg wieder seine Tore für junge Musikliebhaber und lädt zu einer magischen Reise in die Welt vom Froschkönig ein. Die spannende Geschichte wird von der schönen klassischen Mus"
+  },
+  {
+    "titel": "Sunday Terrace Club Weihnachtsedition",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T14:00:00+01:00",
+    "ort": "Hotel-Restaurant zur Post, Altenberger-Dom-Str. 23, 51519 Odenthal",
+    "preis": "",
+    "link": "http://www.hotel-zur-post.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Freut euch auf einen gemütlichen Wintertag auf der Terrasse des Hotel Restaurant Zur Post in Odenthal. Mit winterlichen Gerichten und Snacks aus der Post-Küche, hausgemachtem Glühwein und weiteren heißen Getränken laden "
   },
   {
     "titel": "Der kleine Drache Kokosnuss reist um die Welt",
@@ -210,16 +210,6 @@
     "teaser": "Auch in diesem Jahr spielt das Sülztaler Blasorchester Rösrath e. V. die Weihnachtliche Serenade - eine musikalische Stunde, die den Weihnachtsstress vertreibt und auf Weihnachten einstimmt. Freuen Sie sich auf festliche"
   },
   {
-    "titel": "Jazz in der Mühle \"Swinging Christmas\" mit der Indigo JazzLounge",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T18:00:00+01:00",
-    "ort": "Relais & Châteaux Hotel Diepeschrather Mühle, Diepeschrath 2-6, 51469 Bergisch Gladbach",
-    "preis": "ab 109 €",
-    "link": "https://www.nelson-mueller.de/blogs/kulinarischer-kalender/jazz-in-der-muhle-23-11-und-21-12-25-mullers-in-der-muhle",
-    "quelle": "Das Bergische",
-    "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
-  },
-  {
     "titel": "Feuer Zeremonie zur Wintersonnenwende",
     "datum": "20. Dez 2026",
     "datum_raw": "2026-12-20T18:00:00+01:00",
@@ -228,6 +218,16 @@
     "link": "http://www.sinneswald.de/",
     "quelle": "Das Bergische",
     "teaser": "Gemeinsam das Licht willkommen heißen Ein Abend voller Wärme, Verbundenheit, Herzenswünsche und gemeinsamer Rituale. mit Lilli von Lilli‘s Coaching Wenn die Natur zur Ruhe kommt und wir uns auf die längste Nacht des Jahr"
+  },
+  {
+    "titel": "Jazz in der Mühle \"Swinging Christmas\" mit der Indigo JazzLounge",
+    "datum": "20. Dez 2026",
+    "datum_raw": "2026-12-20T18:00:00+01:00",
+    "ort": "Relais & Châteaux Hotel Diepeschrather Mühle, Diepeschrath 2-6, 51469 Bergisch Gladbach",
+    "preis": "ab 109 €",
+    "link": "https://www.nelson-mueller.de/blogs/kulinarischer-kalender/jazz-in-der-muhle-23-11-und-21-12-25-mullers-in-der-muhle",
+    "quelle": "Das Bergische",
+    "teaser": "Der Abend beginnt stets mit Einlass um 18:00 Uhr im Konrad-Adenauer-Saal der Mühle, das 3-gängige Menü startet gegen 18:30 Uhr, das Programm startet in der Regel gegen 21:00 Uhr. Die Veranstaltung endet gegen 23:00 Uhr. "
   },
   {
     "titel": "Natale Italiano - Weihnachten zwischen Dolce Vita und Pop",
@@ -480,16 +480,6 @@
     "teaser": "Janz Jeck ist sozusagen ein Migrationsförderprogramm für Karnevalsjecken und für Menschen, die Pocken kriegen, wenn sie 'ne Kamelle nur von weitem sehen. Wer noch keine Ahnung vom Karneval hat, erhält hier eine durchschl"
   },
   {
-    "titel": "Sharps Minor: Sonntagsbrunch im Spiegelzelt Altenberg",
-    "datum": "31. Jan 2027",
-    "datum_raw": "2027-01-31T11:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "ab 44 €",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/#termine",
-    "quelle": "Das Bergische",
-    "teaser": "Musikalischer Genuss im Spiegelzelt: Was passt besser zum entspannten Brunch im nostalgischen Ambiente im Spiegelzelt Altenberg als handgemachte Musik mit Seele? Als kleine Duo-Besetzung der 7-köpfigen Band SHARPS schlag"
-  },
-  {
     "titel": "Yoga & Selfcare Dayretreat - Ein Tag zum Auftanken",
     "datum": "31. Jan 2027",
     "datum_raw": "2027-01-31T11:00:00+01:00",
@@ -498,6 +488,16 @@
     "link": "http://www.brunnenhaus.eu/events/nature-selfcare-dayretreat/",
     "quelle": "Das Bergische",
     "teaser": "Nature & Self-Care Day Retreat im Brunnenhaus Ein Tag im Wald zum Durchatmen und Runterkommen. Wir nehmen uns Zeit für Bewegung an der frischen Luft, sanftes Yoga, Thai-Yoga-Massage und gutes hausgemachtes Essen. Zum Aus"
+  },
+  {
+    "titel": "Sharps Minor: Sonntagsbrunch im Spiegelzelt Altenberg",
+    "datum": "31. Jan 2027",
+    "datum_raw": "2027-01-31T11:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "ab 44 €",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/#termine",
+    "quelle": "Das Bergische",
+    "teaser": "Musikalischer Genuss im Spiegelzelt: Was passt besser zum entspannten Brunch im nostalgischen Ambiente im Spiegelzelt Altenberg als handgemachte Musik mit Seele? Als kleine Duo-Besetzung der 7-köpfigen Band SHARPS schlag"
   },
   {
     "titel": "Öffentliche Führung: Baugeschichte der Alten Dombach - die Gebäude als Quelle",
