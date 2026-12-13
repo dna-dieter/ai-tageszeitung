@@ -1,15 +1,5 @@
 [
   {
-    "titel": "„Femme fatale“ mit dem Cirque Buffon",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T19:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
     "titel": "Der Schöllerhoftrail – (Am) Wasserwandern zwischen Eifgenbach und Dhünn",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T10:30:00+01:00",
@@ -138,6 +128,16 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=e689ace4-cdec-45c8-bb5a-e4831c019bb2&datum=13.12.2026",
     "quelle": "Das Bergische",
     "teaser": "Mit dem Original-Hörbuch-Sprecher Philipp Schepmann. Das Hörbuch szenisch gelesen und gespielt."
+  },
+  {
+    "titel": "„Femme fatale“ mit dem Cirque Buffon",
+    "datum": "13. Dez 2026",
+    "datum_raw": "2026-12-13T18:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
     "titel": "Wandern & Workout",
