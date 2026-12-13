@@ -1,15 +1,5 @@
 [
   {
-    "titel": "SSV Weihnachtsmarkt",
-    "datum": "12. Dez 2026",
-    "datum_raw": "2026-12-12T18:00:00+01:00",
-    "ort": "Weller Ranch, Welper Siefen 1, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Weihnachstmarkt, verschiedene Essensstände sowie Getränkestände mit Glühwein. Auch findet jeweils eine Tombola mit tollen Preisen statt."
-  },
-  {
     "titel": "Nümbrechter Budenzauber ",
     "datum": "13. Dez 2026",
     "datum_raw": "2026-12-13T00:00:00+01:00",
@@ -168,6 +158,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Rund um das Burghaus in Bielstein findet wieder traditionell am vierten Adventswochenende der Weihnachtsmarkt - bei weihnachtlicher Live-Musik, kulinarisch-vielfältigem Angebot sowie Handwerklichem und mehr in den urigen"
+  },
+  {
+    "titel": "SSV Weihnachtsmarkt",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T18:00:00+01:00",
+    "ort": "Weller Ranch, Welper Siefen 1, 51580 Reichshof",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Weihnachstmarkt, verschiedene Essensstände sowie Getränkestände mit Glühwein. Auch findet jeweils eine Tombola mit tollen Preisen statt."
   },
   {
     "titel": "Oberberg singt",
