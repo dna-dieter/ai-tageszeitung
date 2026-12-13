@@ -1,5 +1,31 @@
 [
   {
+    "id": "9eb782354f0e",
+    "title": "„Wir wollten unbedingt, dass du gewinnst“",
+    "summary": "Marienheide - Die Skiabteilung des TV Rodt-Müllenbach richtete zum 38. Mal den Nikolausberglauf am Unnenberg aus – Julian Dannenberg und Ira Achenbach holen den Titel.",
+    "link": "http://www.oberberg-aktuell.de/leichtathletik/nikolaus-berglauf---------a-141726",
+    "published": "Sun, 13 Dec 2026 13:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-13T13:17:52.309847",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f06a669e53c5",
+    "title": "Party pur und Malle-Feeling in der SCHWALBE arena",
+    "summary": "Gummersbach – Die Stars der Mallorca-Schlagerszene um Mia Julia und Lorenz Büffel gaben sich bei der Party-Arena die Klinke in die Hand.",
+    "link": "http://www.oberberg-aktuell.de/gummersbach/party-pur-und-malle-feeling-in-der-schwalbe-arena-a-141757",
+    "published": "Sun, 13 Dec 2026 13:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-13T13:17:52.309982",
+    "feed_kommunen": []
+  },
+  {
     "id": "63118b57b302",
     "title": "Gelpe/Strombach kommt langsam in Fahrt und siegt dennoch souverän in Lank",
     "summary": "Oberberg - Die Handballerinnen des HC Gelpe/Strombach besiegen nach Stotterstart TD Lank souverän - Der SSV Nümbrecht unterliegt in der \"Hölle West\" dem HC Weiden - Die HBD Löwen spielen erst am Sonntagnachmittag bei der Zweitvertretung des 1. FC Köln.",
@@ -11502,7 +11528,8 @@
     "published": "Fri, 20 Nov 2026 23:00:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "kreisweite-nachrichten"
+      "kreisweite-nachrichten",
+      "marienheide"
     ],
     "fetched": "2026-11-20T23:17:28.516884",
     "feed_kommunen": []
