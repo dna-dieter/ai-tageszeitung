@@ -1,5 +1,33 @@
 [
   {
+    "id": "1c6905412e37",
+    "title": "Rheinisch-Bergischer Kreis: Doppelhaushalt beschlossen – Kreisumlage wird deutlich erhöht",
+    "summary": "Das ist für finanziell angeschlagene Städte und Gemeinden wie Leichlingen eine weitere Belastung: Der Rheinisch-Bergische Kreis hat die Kreisumlage deutlich erhöht.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/kreisumlage-rheinisch-bergischer-kreis-steigt-2027-deutlich_aid-159969039",
+    "published": "Mon, 14 Dec 2026 14:03:54 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-14T14:16:15.087932",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "248b98d9871c",
+    "title": "Alarm: Feuerwehr Burscheid rückt zu Brand im Gewerbegebiet aus",
+    "summary": "Die Feuerwehr Burscheid ist mit vier Löschzügen im Gewerbegebiet Straßerhof im Einsatz, um einen gemeldeten Brand unter Kontrolle zu bringen.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/burscheid-feuerwehr-rueckt-zu-brand-im-gewerbegebiet-aus-1439750",
+    "published": "Mon, 14 Dec 2026 13:20:15 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-14T14:16:13.344760",
+    "feed_kommunen": []
+  },
+  {
     "id": "469a3ce1d31c",
     "title": "Brand in Burscheid: Rauch und Geruch, aber keine Gesundheitsgefahr",
     "summary": "In Straßerhof brennt es in einem Gewerbebetrieb. Die Warn-App NINA meldet Rauch und Geruchsbelästigung, aber keine gesundheitliche Gefahr.",
