@@ -6837,5 +6837,35 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "dcf4799e368e",
+    "title": "Kasper und der lebendige Schneemann",
+    "summary": "Eigentlich sollte Piccolo Puppenspiele den Bären den Weihnachtsbaum schmücken lassen, aber dann kam doch der Kasper mit „Der Schneemann der nicht mehr frieren wollte“ ins Burghaus.",
+    "link": "https://www.wiehl.de/aktuelles/bilderserien/9652-kasper-und-der-lebendige-schneemann.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-14T12:17:49.115057",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "670b720f60fd",
+    "title": "Neue Bestattungsform für Urnen",
+    "summary": "Auf dem Friedhof in Oberbantenberg bietet die Stadt Wiehl eine neue Bestattungsform an: Dort steht jetzt ein Urnengemeinschaftsgrab mit 32 Stellen zur Verfügung.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9656-neue-bestattungsform-fuer-urnen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-14T12:17:49.115561",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]
