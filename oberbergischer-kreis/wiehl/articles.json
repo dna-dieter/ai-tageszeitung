@@ -6804,5 +6804,38 @@
     "feed_kommunen": [
       "wiehl"
     ]
+  },
+  {
+    "id": "028a8489e1bc",
+    "title": "A 4: beide Richtungen ab Mittwoch offen",
+    "summary": "Am 16. Dezember 2027 kann die A 4 in Fahrtrichtung Köln zwischen den Anschlussstellen Reichshof/Bergneustadt und Gummersbach für den Verkehr freigegeben werden. Das teilt die Autobahn GmbH mit.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9655-a-4-beide-richtungen-ab-mittwoch-offen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "reichshof",
+      "bergneustadt",
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-14T11:18:05.431751",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "d0c6f07ba2af",
+    "title": "Stammbücher je nach Geschmack",
+    "summary": "Bislang konnten Paare bei der Anmeldung zur Eheschließung beim Standesamt der Stadt Wiehl ein Stammbuch erwerben. Diese Möglichkeit entfällt ab dem neuen Jahr.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9654-stammbuecher-je-nach-geschmack.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-14T11:18:05.431851",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]

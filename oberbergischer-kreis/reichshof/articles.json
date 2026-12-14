@@ -1,5 +1,20 @@
 [
   {
+    "id": "f17e0a4a221f",
+    "title": "Entlastung in Sicht: A4 in Richtung Köln wohl ab Mittwoch wieder frei",
+    "summary": "Oberberg – Autobahn GmbH teilt mit, dass die Sperrung der Autobahn zwischen den Anschlussstellen Reichshof/Bergneustadt und Gummersbach in dieser Woche aufgehoben werden soll.",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/entlastung-in-sicht--a--in-richtung-k--ln-wohl-ab-mittwoch-wieder-frei-a-141792",
+    "published": "Mon, 14 Dec 2026 10:24:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof",
+      "bergneustadt",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-14T11:18:03.067248",
+    "feed_kommunen": []
+  },
+  {
     "id": "11d6cef83355",
     "title": "Auf Autobahnrastplatz: Kartons mit Textilien von Lkw-Ladefläche gestohlen",
     "summary": "Reichshof – Diebe nahmen auf dem Rastplatz Hasbacher Höhe einen Lastwagen ins Visier.",
@@ -2486,5 +2501,23 @@
       "reichshof"
     ],
     "fetched": "2026-05-05T21:23:25.227572"
+  },
+  {
+    "id": "028a8489e1bc",
+    "title": "A 4: beide Richtungen ab Mittwoch offen",
+    "summary": "Am 16. Dezember 2027 kann die A 4 in Fahrtrichtung Köln zwischen den Anschlussstellen Reichshof/Bergneustadt und Gummersbach für den Verkehr freigegeben werden. Das teilt die Autobahn GmbH mit.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9655-a-4-beide-richtungen-ab-mittwoch-offen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "reichshof",
+      "bergneustadt",
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-14T11:18:05.431751",
+    "feed_kommunen": [
+      "wiehl"
+    ]
   }
 ]
