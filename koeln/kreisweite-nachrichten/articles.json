@@ -1,5 +1,70 @@
 [
   {
+    "id": "acc75f06495c",
+    "title": "Gericht prüft Baugenehmigung: Nachbar klagt gegen Suchthilfezentrum der Stadt Köln am Perlengraben",
+    "summary": "Ein Nachbar klagt gegen die Baugenehmigung für das geplante Suchthilfezentrum am Kölner Perlengraben. Was das für die Bauarbeiten bedeutet.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-sued/koeln-klage-gegen-suchthilfezentrum-am-perlengraben-1439858",
+    "published": "Mon, 14 Dec 2026 15:16:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T15:19:55.673679",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fa6826ae418f",
+    "title": "Urin und Feuchtigkeit im Hausflur: Mieter klagen über Zustände in Holweider Mehrfamilienhaus",
+    "summary": "Bewohnende eines Holweider Mehrfamilienhauses beklagen unzumutbare hygienische Zustände und fordern langfristige Lösungen von der GAG.",
+    "link": "https://www.ksta.de/koeln/muelheim/holweide/koeln-holweide-mieter-klagen-ueber-urin-und-maengel-bei-gag-1435484",
+    "published": "Mon, 14 Dec 2026 15:09:39 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T15:19:55.673705",
+    "feed_kommunen": []
+  },
+  {
+    "id": "34480d60683a",
+    "title": "Über dem Rhein: Zwei große Bundeswehr-Hubschrauber in Köln gesichtet",
+    "summary": "Am Montagvormittag flogen zwei Hubschrauber über Köln. Was dahintersteckt, erklärt das Luftfahrtamt der Bundeswehr.",
+    "link": "https://www.ksta.de/koeln/ueber-dem-rhein-zwei-grosse-bundeswehr-hubschrauber-in-koeln-gesichtet-1439761",
+    "published": "Mon, 14 Dec 2026 14:23:04 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T15:19:55.673722",
+    "feed_kommunen": []
+  },
+  {
+    "id": "99991796ba84",
+    "title": "Alte Liebe rostet nicht: Mit dem Mercedes W 110 das Auto fürs Leben gefunden",
+    "summary": "Seit 44 Jahren verbindet Alexander Hill eine besondere Beziehung mit seinem Mercedes W 110. Der Oldtimer ist heute ein treuer Begleiter im Ruhestand.",
+    "link": "https://www.ksta.de/koeln/alte-liebe-rostet-nicht-seit-44-jahren-im-mercedes-w-110-unterwegs-1425774",
+    "published": "Mon, 14 Dec 2026 14:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T15:19:55.673739",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0bf8b5a959d5",
+    "title": "Kölner Opernhaus: Unzuverlässige Bühnentechnik ist nicht vermittelbar",
+    "summary": "Die Untermaschinerie der Kölner Oper ist auch nach der Eröffnung nicht einsatzbereit. Es bleibt unklar, welche Folgen dies für den Spielplan hat",
+    "link": "https://www.ksta.de/koeln/koelner-oper-probleme-mit-buehnentechnik-sind-peinlich-1439140",
+    "published": "Mon, 14 Dec 2026 14:00:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T15:19:55.673756",
+    "feed_kommunen": []
+  },
+  {
     "id": "e95cfbda409e",
     "title": "Wie man eine Stadtbahn fährt: Die Tür zum „dicksten Schlitten“ Kölns",
     "summary": "Fahrlehrer Pierre Alt gewährt Einblicke in den Arbeitsalltag der Kölner Stadtbahnfahrer und erklärt, worauf es im Cockpit der Bahnen ankommt.",

@@ -704,6 +704,17 @@
     "teaser": "11:30 bis 12 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren im Interim Zentralbibliothek."
   },
   {
+    "titel": "Facharbeitsferienfitness",
+    "datum": "5. Jan 2027",
+    "datum_raw": "2027-01-05T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41872/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "11 bis 13:30 Uhr · Recherchetraining für Schüler*innen. Ein Workshop im Interim der Zentralbibliothek."
+  },
+  {
     "titel": "Nippeser Strickmamsellcher",
     "datum": "5. Jan 2027",
     "datum_raw": "2027-01-05T00:00:00",
@@ -1166,6 +1177,17 @@
     "teaser": "16:30 bis 18:30 Uhr · Gemeinsam stricken, sticken und häkeln in der Stadtteilbibliothek Sülz."
   },
   {
+    "titel": "Facharbeit mit KI? Recherchier lieber clever",
+    "datum": "14. Jan 2027",
+    "datum_raw": "2027-01-14T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41873/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "17 bis 18 Uhr · Finde gute Quellen – eine Sprechstunde für die Facharbeit im Interim der Zentralbibliothek."
+  },
+  {
     "titel": "Wolfgang Streeck: Gewaltbereit. Essays zur Zeitenwende",
     "datum": "14. Jan 2027",
     "datum_raw": "2027-01-14T00:00:00",
@@ -1329,6 +1351,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41769/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 17:30 Uhr · Schach spielen und lernen ab 8 Jahren in der Stadtteilbibliothek Chorweiler."
+  },
+  {
+    "titel": "Facharbeit mit KI? Recherchier lieber clever",
+    "datum": "19. Jan 2027",
+    "datum_raw": "2027-01-19T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Porz, Porz",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41878/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "17 bis 18 Uhr · Finde gute Quellen – eine Sprechstunde für die Facharbeit in der Stadtteilbibliothek Porz."
   },
   {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
@@ -1738,6 +1771,17 @@
     "teaser": "16:45 bis 18:45 Uhr · Heutiges Thema: Pech und Glück – Coaching für angehende Comiczeichner*innen ab 9 Jahren mit Leo Leowald in der Stadtteilbibliothek Haus Balchem."
   },
   {
+    "titel": "Facharbeit mit KI? Recherchier lieber clever",
+    "datum": "28. Jan 2027",
+    "datum_raw": "2027-01-28T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41874/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "17 bis 18 Uhr · Finde gute Quellen – eine Sprechstunde für die Facharbeit im Interim der Zentralbibliothek."
+  },
+  {
     "titel": "Nippeser Strickmamsellcher",
     "datum": "29. Jan 2027",
     "datum_raw": "2027-01-29T00:00:00",
@@ -1758,6 +1802,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41729/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 17 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren in der Stadtteilbibliothek Nippes."
+  },
+  {
+    "titel": "Mach MI(N)T!",
+    "datum": "29. Jan 2027",
+    "datum_raw": "2027-01-29T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Ehrenfeld, Ehrenfeld",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41869/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "16:30 bis 17:30 Uhr · Spannende Experimente für coole Kids in der Stadtteilbibliothek Ehrenfeld."
   },
   {
     "titel": "Vorlesezeit",
