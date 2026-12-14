@@ -1,5 +1,83 @@
 [
   {
+    "id": "79b9c9bbf3bf",
+    "title": "AWO-Jugendberatung: Mehr als 200 junge Menschen suchen Halt",
+    "summary": "Die AWO Jugendberatung in Bergisch Gladbach zeigt mit Beratung und Schulprojekten mehr als 200 jungen Menschen pro Jahr neue Wege auf.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/awo-jugendberatung-bergisch-gladbach-hilft-200-jugendlichen-1439986",
+    "published": "Mon, 14 Dec 2026 16:20:14 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-14T17:15:56.735767",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2a639e74c3c9",
+    "title": "Kellerfenster aufgehebelt: Einbrecher stehlen Schmuck in Rösrath",
+    "summary": "Am Freitag sind Unbekannte in Rösrath in zwei Häuser eingebrochen. Aus einem Einfamilienhaus nahmen sie Schmuck mit, die Polizei sucht Zeugen.",
+    "link": "https://www.ksta.de/region/rhein-berg/roesrath/roesrath-einbrecher-stehlen-schmuck-aus-einfamilienhaus-1439983",
+    "published": "Mon, 14 Dec 2026 16:17:52 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-14T17:15:56.735880",
+    "feed_kommunen": []
+  },
+  {
+    "id": "89ca5db5386f",
+    "title": "Herbert Reul: 98,5 Prozent erneut für den Minister",
+    "summary": "Die CDU Rhein-Berg hat NRW-Innenminister Herbert Reul mit 98,5 Prozent erneut als Kandidaten für die Landtagswahl 2027 aufgestellt.",
+    "link": "https://www.ksta.de/region/rhein-berg/herbert-reul-erneut-als-cdu-landtagskandidat-aufgestellt-1439975",
+    "published": "Mon, 14 Dec 2026 16:15:51 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T17:15:56.735984",
+    "feed_kommunen": []
+  },
+  {
+    "id": "45a06fbc7704",
+    "title": "Advent am Dom: Weihnachtsmarkt lockt trotz Regen nach Marialinden",
+    "summary": "Beim Weihnachtsmarkt „Advent am Dom“ in Marialinden wird es zwischen Stockbrot überm Feuer und dekorierten Hütten festlich.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/marialinden-weihnachtsmarkt-advent-am-dom-lockt-besucher-1439972",
+    "published": "Mon, 14 Dec 2026 16:10:23 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-14T17:15:56.736087",
+    "feed_kommunen": []
+  },
+  {
+    "id": "55fb8cf977c3",
+    "title": "Comedian-Harmonists-Revival: Weihnachtsswing im Bergischen Löwen",
+    "summary": "„The Real Comedian Harmonists“ gastieren mit Weihnachtsprogramm im Bergischen Löwen und lassen die Originale der Zwanziger wiederaufleben.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergischer-loewe-the-real-comedian-harmonists-1439968",
+    "published": "Mon, 14 Dec 2026 16:08:09 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T17:15:56.736201",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d0d15e0969b7",
+    "title": "Wupsi Kundencenter: Empfang ab Donnerstag an der Radstation",
+    "summary": "Am kommenden Donnerstag eröffnet das neue Kundencenter in der Stationsstraße 3 im ehemaligen Servicebereich der Radstation GL.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-wupsi-kundencenter-zieht-um-1439961",
+    "published": "Mon, 14 Dec 2026 16:03:40 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-14T17:15:56.736317",
+    "feed_kommunen": []
+  },
+  {
     "id": "3f192f01f8ab",
     "title": "Tafel Leichlingen: Fleißige Helfer füllen die Weihnachtstaschen",
     "summary": "Viele Hände, schnelles Ende: Die Tafel-Vorsitzende Helga Paul hat mit zehn ehrenamtlichen Helfern die Weihnachtstaschen gepackt, die nun verteilt werden.",
@@ -13,6 +91,19 @@
     "feed_kommunen": [
       "leichlingen"
     ]
+  },
+  {
+    "id": "4bbfa80a1cfe",
+    "title": "Unikat-Weihnachtsmarkt Bensberg: Von Handwerk über Oper bis hin zur Lichtershow",
+    "summary": "Beim 15. Unikat-Weihnachtsmarkt auf Schloss Bensberg locken Wildschweinwurst, Kaschmir, Opernarien und eine Lichtershow an der Barockfassade.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/schloss-bensberg-unikat-weihnachtsmarkt-bietet-lichtershow-1439953",
+    "published": "Mon, 14 Dec 2026 15:59:53 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-14T17:15:56.736414",
+    "feed_kommunen": []
   },
   {
     "id": "dfb7a6cef4c0",
