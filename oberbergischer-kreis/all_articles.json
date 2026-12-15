@@ -1,5 +1,33 @@
 [
   {
+    "id": "496941104a02",
+    "title": "Verleihung des Heimatpreises 2026 der Gemeinde Morsbach",
+    "summary": "Im Rahmen der Ratssitzung am 24.11.2026 wurde der diesjährige Heimatpreis der Gemeinde Morsbach verliehen. Aus den insgesamt acht Bewerbungen gingen folgende Preisträger hervor: Festverein Lichtenberg Heimatverein Morsbach Heimatverein Holpe Die ersten drei Plätze, welche von der Jury bestehend aus den Fraktionsvorsitzenden sowie dem Bürgermeister ermittelt wurden, sind jeweils mit einem Preisgeld",
+    "link": "https://www.morsbach.de/blog/homepage/verleihung-des-heimatpreises-2026-der-gemeinde-morsbach/",
+    "published": "Tue, 15 Dec 2026 14:24:35 +0000",
+    "source": "Gemeinde Morsbach (offiziell)",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-15T16:17:57.623501",
+    "feed_kommunen": [
+      "morsbach"
+    ]
+  },
+  {
+    "id": "3ef6dc4c31a8",
+    "title": "Riesige Hilfsbereitschaft, die berührt",
+    "summary": "Oberberg – Die Aktion „Weihnachtskiste“ der Tafel Oberberg Süd erfreut sich auch bei der 20. Ausgabe großer Beliebtheit – Am morgigen Mittwoch werden die Spenden an bedürftige Menschen ausgegeben.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/riesige-hilfsbereitschaft-die-beruehrt-a-141844",
+    "published": "Tue, 15 Dec 2026 15:20:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-15T16:17:52.035329",
+    "feed_kommunen": []
+  },
+  {
     "id": "8e0f64cf3ab3",
     "title": "SPD und Grüne wollen Windrad am Beulberg auf den Weg bringen",
     "summary": "Bergneustadt – Die beiden Fraktionen wollen auf einer Potenzialfläche das notwendige Planungsrecht schaffen – ‚Gegenwind‘ spricht in offenem Brief von undemokratischem Verhalten.",
@@ -66513,6 +66541,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-15T15:18:22.444583",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "975ba85afeae",
+    "title": "Gelbe Säcke ab 2027 ohne Schein",
+    "summary": "Ab dem neuen Jahr sind die gelben Säcke an den Ausgabestellen in Wiehl ohne Gutschein erhältlich. Es gilt dann ein vereinfachtes Ausgabeverfahren, teilt die Firma Lobbe Umweltservice mit.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9658-gelbe-saecke-ab-2027-ohne-schein.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-15T16:17:54.872425",
     "feed_kommunen": [
       "wiehl"
     ]
