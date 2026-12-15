@@ -1,5 +1,31 @@
 [
   {
+    "id": "8e0f64cf3ab3",
+    "title": "SPD und Grüne wollen Windrad am Beulberg auf den Weg bringen",
+    "summary": "Bergneustadt – Die beiden Fraktionen wollen auf einer Potenzialfläche das notwendige Planungsrecht schaffen – ‚Gegenwind‘ spricht in offenem Brief von undemokratischem Verhalten.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/spd-und-gr--ne-wollen-windrad-am-beulberg-auf-den-weg-bringen-a-141839",
+    "published": "Tue, 15 Dec 2026 14:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-15T15:18:19.657183",
+    "feed_kommunen": []
+  },
+  {
+    "id": "58de06078b6b",
+    "title": "Oberberg: Ehrenamtstag – Landrat fährt im Bürgerbus mit, Amtsleiter packen an",
+    "summary": "Zum Ehrenamtstag in Oberberg fuhr Landrat Grootens im Bürgerbus mit, vier Führungskräfte halfen etwa in einer Suppenküche und im Wald.",
+    "link": "https://www.news-on-tour.de/348680/oberberg-ehrenamtstag/",
+    "published": "Tue, 15 Dec 2026 13:22:40 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-15T15:18:13.249597",
+    "feed_kommunen": []
+  },
+  {
     "id": "38ab0e3f9f7a",
     "title": "Auto überschlägt sich und landet im Bach",
     "summary": "Eine 27-jährige Autofahrerin und ihr zweijähriger Sohn sind am Montagabend, 14. Dezember, bei einem Unfall auf der L320 leicht verletzt worden. Ihr Auto überschlug sich und kam im Harscheider Bach zum Stehen. Die Frau aus Nümbrecht war nach Angaben der Polizei gegen 17.20 Uhr mit ihrem Opel Corsa aus Richtung Ruppichteroth in Richtung Nümbrecht unterwegs. Zwischen Lindscheid und Schönhausen geriet",
@@ -540,6 +566,19 @@
     "feed_kommunen": [
       "radevormwald"
     ]
+  },
+  {
+    "id": "6a41376c7835",
+    "title": "Gruß aus dem Garten",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/gru---aus-dem-garten-a-141845",
+    "published": "Tue, 15 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-15T15:18:19.658328",
+    "feed_kommunen": []
   },
   {
     "id": "cb05c1c41a11",
@@ -66459,6 +66498,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-14T12:17:49.115561",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "5410819cbee0",
+    "title": "Demokratie-AG unterstützt „Weihnachtswunder“",
+    "summary": "Die diesjährige WDR-2-Spendenaktion „Weihnachtswunder“ engagiert sich „Gegen den Hunger in der Welt“ – Schülerinnen und Schüler des Dietrich-Bonhoeffer-Gymnasiums unterstützen die Aktion.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9657-demokratie_ag-unterstuetzt.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-15T15:18:22.444583",
     "feed_kommunen": [
       "wiehl"
     ]
