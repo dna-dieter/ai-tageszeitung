@@ -280,6 +280,16 @@
     "teaser": "Bei der Jazzrausch Bigband trifft tanzbarer Techno groovigen Bigband-Sound. Die Münchner Band hat sich in den letzten Jahren mit ihren explosiven Liveauftritten Fans in ganz Deutschland erspielt - wenn die 15 köpfige Cha"
   },
   {
+    "titel": "Kurkonzert mit der Big Band Eckenhagen in Nümbrecht",
+    "datum": "14. Feb 2027",
+    "datum_raw": "2027-02-14T15:00:00+01:00",
+    "ort": "Parkhotel Nümbrecht, Parkstraße 3, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Eintritt frei."
+  },
+  {
     "titel": "Don Quijote nach Miguel de Cervantes",
     "datum": "17. Feb 2027",
     "datum_raw": "2027-02-17T20:00:00+01:00",
@@ -388,15 +398,5 @@
     "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/16466?date_id=94379",
     "quelle": "Das Bergische",
     "teaser": "Ein Blackout legt das Museum lahm! Geht auf Entdeckungsreise durch das Kraftwerk Ermen & Engels und löst gemeinsam tatkräftig das Rätsel. Erkundet die verschiedenen Etagen und findet heraus, was nötig ist, um Strom zu er"
-  },
-  {
-    "titel": "YOGA & KLANG im LVR-Industriemuseum Engelskirchen ",
-    "datum": "8. Apr 2027",
-    "datum_raw": "2027-04-08T19:00:00+02:00",
-    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
-    "preis": "ab 23 €",
-    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/16461?date_id=94154",
-    "quelle": "Das Bergische",
-    "teaser": "Komm zur Ruhe und tauche ein in eine ganz besondere Atmosphäre bei Yoga im Museum mit Katja Lüdenbach. Zwischen industrieller Architektur und historischem Flair verbinden wir sanftes Yin Yoga mit einer tiefen Klangmedita"
   }
 ]
