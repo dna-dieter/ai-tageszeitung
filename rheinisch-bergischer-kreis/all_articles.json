@@ -1,5 +1,70 @@
 [
   {
+    "id": "f1d3c9ba85ce",
+    "title": "Overather Wirtschaftstalk: Wirtschaftstalk mit Fokus auf Fachkräfte",
+    "summary": "Beim ersten Overather Wirtschaftstalk im Kulturbahnhof tauschen sich Unternehmen über die Sicherung von Fachkräften aus und knüpfen neue Kontakte.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-erster-wirtschaftstalk-zum-thema-fachkraefte-1440595",
+    "published": "Tue, 15 Dec 2026 11:46:41 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-15T12:15:50.815676",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c322ae673764",
+    "title": "Weihnachtsmarkt Hoffnungsthal: Wiedersehen und neue Gesichter",
+    "summary": "Auf dem Weihnachtsmarkt in Hoffnungsthal trifft man auf neue Gesichter und alte Bekannte und erlebt ein gemeinschaftliches Miteinander.",
+    "link": "https://www.ksta.de/region/oberberg/bergneustadt/weihnachtsmarkt-hoffnungsthal-vereine-und-partnerstaedte-1440584",
+    "published": "Tue, 15 Dec 2026 11:44:48 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-15T12:15:50.815783",
+    "feed_kommunen": []
+  },
+  {
+    "id": "11afb04c75c5",
+    "title": "Karnevalswagen in Overath: Ohne Erlaubnis kein Zug",
+    "summary": "Die Stadt Overath informiert Vereine und Gruppen über nötige Betriebserlaubnisse, Gutachten und Unterlagen für Fahrzeuge bei Umzügen.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-regeln-fuer-karnevalswagen-bei-umzuegen-1440579",
+    "published": "Tue, 15 Dec 2026 11:39:28 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-15T12:15:50.815886",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cf89f43a4cf5",
+    "title": "Händler in Rhein-Berg: Viele hoffen auf die letzte Adventswoche",
+    "summary": "Das Weihnachtsgeschäft in Rhein-Berg läuft weiter verhalten: Händler verzeichnen weniger Kunden und Umsätze als im Vorjahr.",
+    "link": "https://www.ksta.de/region/rhein-berg/rhein-berg-verhaltenes-weihnachtsgeschaeft-im-einzelhandel-1440575",
+    "published": "Tue, 15 Dec 2026 11:36:26 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-15T12:15:50.815992",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6c473d5b1729",
+    "title": "Vier Absagen: 84-Jährige sucht Frauenärztin in Rhein-Berg",
+    "summary": "Die 84-jährige Brigitte Unger aus Overath wurde von mehreren Praxen abgewiesen und wollte die Suche nach einer Frauenärztin fast aufgeben.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/rhein-berg-84-jaehrige-scheitert-bei-frauenarzt-suche-1440568",
+    "published": "Tue, 15 Dec 2026 11:32:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-15T12:15:50.816091",
+    "feed_kommunen": []
+  },
+  {
     "id": "015b55976ca6",
     "title": "„Völlig irre“: Bürgermeister schlägt Alarm – Kreisumlage explodiert",
     "summary": "Burscheids Bürgermeister Dirk Runge schlägt im Jahresabschlussgespräch Alarm: Die Kreisumlage steigt innerhalb von zwei Jahren um fast zehn Prozentpunkte. Früher seien es ein bis zwei Punkte gewesen, sagt er. Was die drastische Erhöhung für den Haushalt bedeutet.",
