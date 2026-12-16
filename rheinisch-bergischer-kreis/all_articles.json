@@ -1,5 +1,50 @@
 [
   {
+    "id": "eb7d3e423edf",
+    "title": "Katastrophe für die Anwohner: Eipringhauser werden zur Kasse gebeten",
+    "summary": "Der Beschluss im Ausschuss für Stadtentwicklung und Verkehr sorgt für große Empörung. Zu den Hintergründen",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/katastrophe-fuer-die-anwohner-eipringhauser-werden-zur-kasse-gebeten-UURS3KQ7SNCALI5PVWRW6N5QN4.html",
+    "published": "Wed, 16 Dec 2026 12:30:00 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-16T13:16:05.447926",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
+    "id": "817dfae524c9",
+    "title": "Nach langem Kampf: Burscheid ist jetzt offiziell Musikstadt – und sucht Sponsoren",
+    "summary": "Burscheid hat nun einen offiziellen Titel: Musikstadt. Der Stadtrat votierte am Dienstagabend mit der erforderlichen Dreiviertel-Mehrheit dafür. Welche Rolle Sponsoren bei den neuen Ortsschildern spielen sollen – und warum der zweite Anlauf erfolgreich war.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/nach-langem-kampf-burscheid-ist-jetzt-offiziell-musikstadt-und-sucht-sponsoren-MHSWTX4NYFHDLK3UF4YXMMCDHA.html",
+    "published": "Wed, 16 Dec 2026 12:30:00 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-16T13:16:05.900683",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
+    "id": "5ea78a31548c",
+    "title": "Jetzt als App: Stadt Wermelskirchen nutzt neuen Mängelmelder",
+    "summary": "Das System ist im Rathaus schon seit Montag in Betrieb und von den Bürgern nutzbar. So funktioniert das Prozedere.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/jetzt-als-app-stadt-wermelskirchen-nutzt-neuen-maengelmelder-H73P7VPZNFDHJOD4Y5UMDD2AJA.html",
+    "published": "Wed, 16 Dec 2026 12:22:42 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-16T13:16:05.448056",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
     "id": "4d871bbf5ef8",
     "title": "Autismuszentrum tritt Nachfolge an: Elektronikgeschäft Clemen in Leichlingen schließt",
     "summary": "Das Ehepaar Clemen schließt nach 37 Jahren sein Elektronikgeschäft in Leichlingen. Das Autismustherapiezentrum wird die Räume künftig nutzen.",
@@ -76,6 +121,21 @@
     ],
     "fetched": "2026-12-16T12:16:02.082745",
     "feed_kommunen": []
+  },
+  {
+    "id": "4293eedefcab",
+    "title": "Die wichtigsten Beschlüsse aus dem Stadtrat",
+    "summary": "In der vergangenen Ratssitzung am 15. Dezember 2026 wurden wichtige Entscheidungen für unsere Stadt getroffen.",
+    "link": "https://www.burscheid.de/portal/meldungen/die-wichtigsten-beschluesse-aus-dem-stadtrat-900000753-40230.html?rubrik=900000001",
+    "published": "Wed, 16 Dec 2026 11:24:00 +0100",
+    "source": "Stadt Burscheid (offiziell)",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-16T13:16:10.957045",
+    "feed_kommunen": [
+      "burscheid"
+    ]
   },
   {
     "id": "6f7e10f748f3",
@@ -5517,6 +5577,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "4f62f2fe50b7",
+    "title": "Match im Museum",
+    "summary": "Jede und jeder sieht in einem Kunstwerk etwas anderes – und genau darüber lässt es sich wunderbar ins Gespräch kommen. Zusammen durch eine Ausstellung gehen, Eindrücke teilen und dabei neue Leute kennenlernen: Das ist die Idee hinter dem neuen Begegnungsformat des Bürgerportals und des Kunstmuseums Villa Zanders - für das Sie sich ab sofort kostenlos anmelden können.",
+    "link": "https://in-gl.de/2026/12/01/match-im-museum-villa-zanders-gl-spricht/",
+    "published": "Tue, 01 Dec 2026 09:59:57 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-16T13:15:41.331296",
+    "feed_kommunen": []
   },
   {
     "id": "1363173cda0e",
