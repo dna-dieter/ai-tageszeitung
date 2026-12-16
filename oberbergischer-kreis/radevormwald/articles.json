@@ -1,5 +1,20 @@
 [
   {
+    "id": "75096941f260",
+    "title": "Rader wollteNavi stehlen",
+    "summary": "Ein 51-jähriger Radevormwalder wollte sich am Dienstag gegen 12 Uhr an einem unverschlossenen Sprinter „bedienen“, der in der Einfahrt eines Einfamilienhauses in der Bahnhofstraße parkte.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/rader-wolltenavi-stehlen-B7EG37WKDWOIL3WFZGRSEZPXVQ.html",
+    "published": "Wed, 16 Dec 2026 11:10:48 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-16T11:17:48.164405",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "86238da5a00a",
     "title": "Herbecks größter Weihnachtsbaum",
     "summary": "Seit über einem halben Jahrhundert leuchtet im Advent eine große Nordmanntanne bei Familie Thiemann – zur Freude der Nachbarn, die nun erstmals zum gemeinsamen Einschalten eingeladen waren.",
@@ -13,6 +28,20 @@
     "feed_kommunen": [
       "radevormwald"
     ]
+  },
+  {
+    "id": "a325ffa2a370",
+    "title": "Dieb auf frischer Tat ertappt",
+    "summary": "Oberberg - In Radevormwald wollte 51-Jähriger ein Navigationsgerät aus einem Sprinter stehlen - In Waldbröl werden zwei Unbekannte von Überwachungskameras aufgezeichnet.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/dieb-auf-frischer-tat-ertappt-a-141872",
+    "published": "Wed, 16 Dec 2026 10:07:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel",
+      "radevormwald"
+    ],
+    "fetched": "2026-12-16T11:17:52.802652",
+    "feed_kommunen": []
   },
   {
     "id": "12553f9333ab",

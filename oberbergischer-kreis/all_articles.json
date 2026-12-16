@@ -1,5 +1,76 @@
 [
   {
+    "id": "75096941f260",
+    "title": "Rader wollteNavi stehlen",
+    "summary": "Ein 51-jähriger Radevormwalder wollte sich am Dienstag gegen 12 Uhr an einem unverschlossenen Sprinter „bedienen“, der in der Einfahrt eines Einfamilienhauses in der Bahnhofstraße parkte.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/rader-wolltenavi-stehlen-B7EG37WKDWOIL3WFZGRSEZPXVQ.html",
+    "published": "Wed, 16 Dec 2026 11:10:48 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-16T11:17:48.164405",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "26d41350f826",
+    "title": "12.500 Euro erlaufen: Freunde aus Derschlag am Ziel",
+    "summary": "Nach drei Tagen zu Fuß übergeben die Freunde aus Derschlag auf der Bühne des WDR 2 Weihnachtswunders einen Spendenscheck über 12.500 Euro.",
+    "link": "https://www.ksta.de/region/oberberg/derschlager-erwandern-12-500-euro-fuers-weihnachtswunder-1441456",
+    "published": "Wed, 16 Dec 2026 10:51:56 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-16T11:17:50.761226",
+    "feed_kommunen": []
+  },
+  {
+    "id": "532f27f9f611",
+    "title": "Tag des Ehrenamts: Vom Bürgerbus bis zur Suppenküche",
+    "summary": "Am Tag des Ehrenamts packen Führungskräfte der Kreisverwaltung selbst an: Sie fahren Bürgerbus, kochen Suppe und markieren Wanderwege.",
+    "link": "https://www.ksta.de/region/oberberg/oberbergischer-kreis-verwaltungschefs-im-ehrenamt-aktiv-1441433",
+    "published": "Wed, 16 Dec 2026 10:37:43 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-16T11:17:50.761378",
+    "feed_kommunen": []
+  },
+  {
+    "id": "13988c4da1b3",
+    "title": "Besondere Türchen des Adventskalenders",
+    "summary": "In der Vorweihnachtszeit ist Gesellschaft gefragt. Die wurde geboten beim Hofadvent der Familie Kölsch, beim Adventssingen der Chorgemeinschaft Strassweg 1888 und den Auftritten eines Clowns.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/besondere-tuerchen-des-adventskalenders-3GDIJTISPYQY3R57ASS3TDRQ3A.html",
+    "published": "Wed, 16 Dec 2026 10:20:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-16T11:17:47.561790",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "e380f9612490",
+    "title": "Café Mortelle: Über den Tod sprechen, um das Leben bewusster zu leben",
+    "summary": "Drei Abende, viele Fragen und neue Perspektiven – das Gesprächsformat im Kulturbahnhof Morsbach wird 2027 fortgesetzt Der Tod gehört zum Leben. Und doch ist er ein Thema, über das im Alltag nur selten offen gesprochen wird. Das Café Mortelle im Kulturbahnhof Morsbach möchte das ändern. Es bietet einen geschützten Rahmen, um sich mit den Themen […] The post Café Mortelle: Über den Tod sprechen, um ",
+    "link": "https://www.morsbach.de/blog/homepage/cafe-mortelle-ueber-den-tod-sprechen-um-das-leben-bewusster-zu-leben/",
+    "published": "Wed, 16 Dec 2026 09:19:42 +0000",
+    "source": "Gemeinde Morsbach (offiziell)",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-16T11:17:56.583351",
+    "feed_kommunen": [
+      "morsbach"
+    ]
+  },
+  {
     "id": "86238da5a00a",
     "title": "Herbecks größter Weihnachtsbaum",
     "summary": "Seit über einem halben Jahrhundert leuchtet im Advent eine große Nordmanntanne bei Familie Thiemann – zur Freude der Nachbarn, die nun erstmals zum gemeinsamen Einschalten eingeladen waren.",
@@ -25,6 +96,20 @@
       "waldbroel"
     ],
     "fetched": "2026-12-16T10:17:35.199415",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a325ffa2a370",
+    "title": "Dieb auf frischer Tat ertappt",
+    "summary": "Oberberg - In Radevormwald wollte 51-Jähriger ein Navigationsgerät aus einem Sprinter stehlen - In Waldbröl werden zwei Unbekannte von Überwachungskameras aufgezeichnet.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/dieb-auf-frischer-tat-ertappt-a-141872",
+    "published": "Wed, 16 Dec 2026 10:07:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel",
+      "radevormwald"
+    ],
+    "fetched": "2026-12-16T11:17:52.802652",
     "feed_kommunen": []
   },
   {
