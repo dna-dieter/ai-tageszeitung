@@ -1,5 +1,83 @@
 [
   {
+    "id": "045ccaa9f249",
+    "title": "Hamburg: VfL Gummersbach will Siegesserie am Samstag ausbauen",
+    "summary": "Der VfL Gummersbach gastiert am Samstag, 19. Dezember 2026, beim HC Hamburg und will nach acht Bundesligasiegen in Folge nachlegen.",
+    "link": "https://www.news-on-tour.de/348713/hamburg-vfl-gummersbach-siegesserie/",
+    "published": "Wed, 16 Dec 2026 16:46:38 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-16T18:17:19.578995",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0ee2f90d119b",
+    "title": "Nümbrecht: Januarprogramm bietet Kunst, Kino und Kabarett",
+    "summary": "Das Januarprogramm 2027 in Nümbrecht bringt Taschenlampenführungen, einen Gesundheitstag, zwei Filmabende und Kirchenkabarett in Harscheid.",
+    "link": "https://www.news-on-tour.de/348725/nuembrecht-januarprogramm-kabarett/",
+    "published": "Wed, 16 Dec 2026 16:34:36 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-16T18:17:19.579087",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bdae11b76ebd",
+    "title": "Gummersbach: Pflegekinderdienst sucht neue Pflegefamilien",
+    "summary": "Der Pflegekinderdienst in Gummersbach sucht Einzelpersonen, Paare und Familien, die Kindern vorübergehend oder langfristig ein Zuhause geben.",
+    "link": "https://www.news-on-tour.de/348718/gummersbach-pflegekinderdienst/",
+    "published": "Wed, 16 Dec 2026 16:34:35 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-16T18:17:19.579169",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e5fd3f569637",
+    "title": "Nümbrecht: Gemeinde lädt am 23. Januar zum dritten Gesundheitstag ein",
+    "summary": "Beim Gesundheitstag in Nümbrecht gibt es am Samstag, 23. Januar 2027, im Parkhotel kostenfreie Vorträge, Workshops und Mitmachaktionen.",
+    "link": "https://www.news-on-tour.de/348727/nuembrecht-gesundheitstag/",
+    "published": "Wed, 16 Dec 2026 16:34:32 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-16T18:17:19.579258",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2b738491b28f",
+    "title": "Fernstudium: WINGS und Volleyball Bundesliga starten Kooperation",
+    "summary": "Fernstudium neben dem Profisport: Die Volleyball Bundesliga kooperiert mit WINGS, Spieler erhalten vorerst zwei Jahre besondere Konditionen.",
+    "link": "https://www.news-on-tour.de/348720/fernstudium-wings-volleyball-bundesliga/",
+    "published": "Wed, 16 Dec 2026 16:34:23 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-16T18:17:19.579348",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a5e01aa8b66f",
+    "title": "Er wird zehn und will endlich sein Tor – dann zieht er einfach ab",
+    "summary": "Gunnar Freudenberg begleitet die Fußballkarriere seines Sohnes Hannes als Co-Trainer in der D-Jugend. Vor der Winterpause geht es gegen den Tabellenletzten, doch der eigentliche Spielplan lautet: Ständchen, Waffeln – und bitte ein Geburtstagstor für Matti.",
+    "link": "https://www.rga.de/sport/regional/er-wird-zehn-und-will-endlich-sein-tor-dann-zieht-er-einfach-ab-KWUC2O7MNUTMG7PIDZXCUQYRGY.html",
+    "published": "Wed, 16 Dec 2026 17:30:00 +0100",
+    "source": "RGA Oberbergischer Kreis (Gesamt)",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-16T18:17:23.211074",
+    "feed_kommunen": []
+  },
+  {
     "id": "f05fef1fccf1",
     "title": "VfL will seine Siegesserie in Hamburg verlängern",
     "summary": "Acht Siege in Folge – und der VfL Gummersbach hat noch nicht genug. Zum letzten Auswärtsspiel des Jahres reisen die Oberbergischen am Samstag, 19. Dezember, zum HC Hamburg. Anwurf in der Barclays Arena ist um 20 Uhr. Die Ausgangslage am 17. Spieltag der Handball-Bundesliga könnte unterschiedlicher kaum sein: Der VfL steht mit 24:8 Punkten auf Platz fünf. Hamburg hat nach 16 Partien erst sieben Plu",
