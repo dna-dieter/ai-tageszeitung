@@ -1,5 +1,18 @@
 [
   {
+    "id": "854631d5c016",
+    "title": "Schulzentrum: 150 Parkplätze sollen am Eicherhoffeld in Leichlingen entstehen",
+    "summary": "Für das neue Schulzentrum in Leichlingen plant die Stadt rund 150 ebenerdige Parkplätze auf dem Eicherhoffeld als kostengünstigste Variante.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-150-parkplaetze-am-eicherhoffeld-geplant-1440456",
+    "published": "Wed, 16 Dec 2026 15:38:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-16T16:16:17.204743",
+    "feed_kommunen": []
+  },
+  {
     "id": "645228663c35",
     "title": "Leichlinger TV: Silvesterlauf und Spaziergang zum Jahresausklang",
     "summary": "Mit einem Spaziergang und Laufstrecken über drei, sechs und neun Kilometer beendet der Leichlinger TV das Jahr und lädt zum Silvesterlauf ein.",
@@ -45,6 +58,19 @@
     ]
   },
   {
+    "id": "4e2ef1db96bf",
+    "title": "Nach Gefriertrocknung: Erste Archivalien kehren nach Leichlingen zurück",
+    "summary": "Nach der Gefriertrocknung kehren erste beim Hochwasser 2021 gerettete Archivalien nach Leichlingen zurück. Nun steht die Sichtung der Bestände an.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-erste-hochwasser-archivalien-zurueckgekehrt-1440777",
+    "published": "Wed, 16 Dec 2026 13:55:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-16T16:16:17.204908",
+    "feed_kommunen": []
+  },
+  {
     "id": "4d871bbf5ef8",
     "title": "Autismuszentrum tritt Nachfolge an: Elektronikgeschäft Clemen in Leichlingen schließt",
     "summary": "Das Ehepaar Clemen schließt nach 37 Jahren sein Elektronikgeschäft in Leichlingen. Das Autismustherapiezentrum wird die Räume künftig nutzen.",
@@ -56,21 +82,6 @@
     ],
     "fetched": "2026-12-16T12:16:02.081996",
     "feed_kommunen": []
-  },
-  {
-    "id": "32ae7de6cbc5",
-    "title": "Schulzentrum Leichlingen: 150 Parkplätze sollen ins Eicherhofsfeld",
-    "summary": "Eine weitere wichtige Entscheidung rund um den Neubau des Schulzentrums Leichlingen wurde am Montag vom Sonderausschuss getroffen: Die Parkplätze sollen ins Eicherhofsfeld verlegt werden. Das sind die Gründe.",
-    "link": "https://rp-online.de/nrw/staedte/leichlingen/schulzentrum-leichlingen-parkplaetze-kommen-ins-eicherhofsfeld_aid-159485575",
-    "published": "Tue, 15 Dec 2026 15:30:00 +0100",
-    "source": "Rheinische Post Leichlingen",
-    "kommunen": [
-      "leichlingen"
-    ],
-    "fetched": "2026-12-15T16:16:17.980972",
-    "feed_kommunen": [
-      "leichlingen"
-    ]
   },
   {
     "id": "4a13d496555e",
