@@ -1,25 +1,8 @@
 {
   "quelle": "https://www.kuerten.de/sitzungen/",
   "portal": "https://sessionnet.owl-it.de/kuerten/bi/info.asp",
-  "aktualisiert": "2026-12-15T16:20:27",
+  "aktualisiert": "2026-12-17T00:20:35",
   "kommende": [
-    {
-      "datum": "2026-12-16",
-      "gremium": "Rat",
-      "uhrzeit": "17:30",
-      "ort": "Bürgerhaus Kürten",
-      "ist_rat": true,
-      "dokumente": [
-        {
-          "art": "Einladung",
-          "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128393&type=do"
-        },
-        {
-          "art": "Aktualisierte Tagesordnung; Stand: 15.12.2026",
-          "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128571&type=do"
-        }
-      ]
-    },
     {
       "datum": "2026-12-17",
       "gremium": "Ausschuss für Schule, Generationen und Soziales",
@@ -34,23 +17,7 @@
       ]
     }
   ],
-  "naechster_rat": {
-    "datum": "2026-12-16",
-    "gremium": "Rat",
-    "uhrzeit": "17:30",
-    "ort": "Bürgerhaus Kürten",
-    "ist_rat": true,
-    "dokumente": [
-      {
-        "art": "Einladung",
-        "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128393&type=do"
-      },
-      {
-        "art": "Aktualisierte Tagesordnung; Stand: 15.12.2026",
-        "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128571&type=do"
-      }
-    ]
-  },
+  "naechster_rat": null,
   "letzte_ratssitzung": {
     "datum": "2026-09-30",
     "uhrzeit": "17:30",
