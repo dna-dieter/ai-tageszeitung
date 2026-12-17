@@ -30,6 +30,19 @@
     ]
   },
   {
+    "id": "a1300af4374b",
+    "title": "Die Gottesdienste zu Weihnachten in Bergisch Gladbach",
+    "summary": "Der Heiligabend startet für viele Bergisch Gladbacher mit dem Konzert der Turmbläser auf dem Marktplatz. Die Kirchengemeinden laden an den Feiertagen zu Kindergottesdiensten, Christmetten und Festgottesdiensten ein. St. Laurentius ist mit der mobilen Krippe unterwegs, in Bensberg finden der traditionelle Fackelgottesdienst und ein Puppengottesdienst statt. Wir listen alle Termine auf.",
+    "link": "https://in-gl.de/2026/12/17/die-gottesdienste-zu-weihnachten-in-bergisch-gladbach/",
+    "published": "Thu, 17 Dec 2026 07:37:01 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-17T12:15:45.823701",
+    "feed_kommunen": []
+  },
+  {
     "id": "64e255f21059",
     "title": "Schule, kompliziert und kontrovers: Viele Projekte, aber kein klarer Blick in die Zukunft",
     "summary": "Im Ausschuss für Schule und Gebäudewirtschaft standen konkrete Projekte für Gronau, Hand, Refrath Schildgen und Herkenrath auf der Tagesordnung. Zunächst wurde aber grundsätzlich debattiert, auf Basis welcher demographischer Daten die Stadt eigentlich plant. Dabei stieß die Verwaltung auf heftige Kritik, einige Entscheidungen wurden vertagt.",
@@ -180,7 +193,8 @@
     "published": "Wed, 16 Dec 2026 07:34:00 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "bergisch-gladbach"
+      "bergisch-gladbach",
+      "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-16T18:15:39.270763",
     "feed_kommunen": []

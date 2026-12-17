@@ -1,5 +1,20 @@
 [
   {
+    "id": "b792c92be79d",
+    "title": "Kinderpornografie im Darknet – Mann aus Burscheid muss fünf Jahre in Haft",
+    "summary": "Wegen Verbreitung von Kinderpornografie im Darknet muss ein 72-Jähriger aus Burscheid für fünf Jahre ins Gefängnis. Bei einer Hausdurchsuchung waren zehntausende Bilder und mehrere tausend Videos gefunden worden. Was die Richterin in ihrer Urteilsbegründung sagte.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/kinderpornografie-im-darknet-mann-aus-burscheid-muss-fuenf-jahre-in-haft-Y4WA7RBD45EZDB4VRJOYAFBCFI.html",
+    "published": "Thu, 17 Dec 2026 11:37:52 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-17T12:16:14.667435",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
     "id": "cbe0016cffc5",
     "title": "Hilfe für Martin-Buber-Schule: Bürgerstiftung sammelt für neuen Schulbus",
     "summary": "Am Mittwoch gab es auf dem Wochenmarkt im Brückerfeld Kekse gegen Spenden: Die Bürgerstiftung Leichlingen unterstützte damit die Anschaffung eines weiteren Schulbusses für die Martin-Buber-Schule.",
@@ -73,6 +88,19 @@
     "feed_kommunen": [
       "bergisch-gladbach"
     ]
+  },
+  {
+    "id": "a1300af4374b",
+    "title": "Die Gottesdienste zu Weihnachten in Bergisch Gladbach",
+    "summary": "Der Heiligabend startet für viele Bergisch Gladbacher mit dem Konzert der Turmbläser auf dem Marktplatz. Die Kirchengemeinden laden an den Feiertagen zu Kindergottesdiensten, Christmetten und Festgottesdiensten ein. St. Laurentius ist mit der mobilen Krippe unterwegs, in Bensberg finden der traditionelle Fackelgottesdienst und ein Puppengottesdienst statt. Wir listen alle Termine auf.",
+    "link": "https://in-gl.de/2026/12/17/die-gottesdienste-zu-weihnachten-in-bergisch-gladbach/",
+    "published": "Thu, 17 Dec 2026 07:37:01 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-17T12:15:45.823701",
+    "feed_kommunen": []
   },
   {
     "id": "147afff8390f",
@@ -574,7 +602,8 @@
     "published": "Wed, 16 Dec 2026 07:34:00 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "bergisch-gladbach"
+      "bergisch-gladbach",
+      "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-16T18:15:39.270763",
     "feed_kommunen": []
