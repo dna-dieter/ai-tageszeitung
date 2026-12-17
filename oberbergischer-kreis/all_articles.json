@@ -1,5 +1,33 @@
 [
   {
+    "id": "9a0492322112",
+    "title": "Der Gummersbach",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/der-gummersbach-a-141874",
+    "published": "Thu, 17 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-17T08:17:34.761822",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8814c02679dc",
+    "title": "Trotz Horrorhaushalts hat sie „noch Lust auf Zukunft“",
+    "summary": "Katastrophale Zahlen, ein Defizit von 14,4 Millionen Euro, kein ausgeglichener Haushalt in Sicht: Kämmerin Isabel Bever sparte in der letzten Ratssitzung des Jahres nicht mit Klartext.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/trotz-horrorhaushalts-hat-sie-noch-lust-auf-zukunft-5FSGMIHMMTDCAE4MVI57CVFCOY.html",
+    "published": "Thu, 17 Dec 2026 07:45:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-17T08:17:27.860937",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "2b799fb501fd",
     "title": "Windrad-Rotorblatt wird durch Radevormwald bugsiert",
     "summary": "Nachdem das Vorhaben wegen windigen Wetters verschoben wurde, hat in der Nacht auf Mittwoch der Transport des ersten Rotorblatts von Radevormwald nach Halver begonnen.",
