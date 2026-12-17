@@ -1,5 +1,125 @@
 [
   {
+    "id": "ad314e6b6e2c",
+    "title": "Trotz zweistelligem Millionen-Loch: Bergneustadt beschließt Haushalt",
+    "summary": "Bergneustadt – Ohne Stimmen von AfD, UWG und FWGB genehmigt die Stadtpolitik den Haushalt für das kommende Jahr – Alle Fraktionen schimpfen fordern eine Reform der Gemeindefinanzierung.",
+    "link": "http://www.oberberg-aktuell.de/bergneustadt/trotz-zweistelligem-millionen-loch--bergneustadt-beschlie--t-haushalt-a-141944",
+    "published": "Thu, 17 Dec 2026 16:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-17T16:17:57.520876",
+    "feed_kommunen": []
+  },
+  {
+    "id": "368a5ff5e457",
+    "title": "Reichshof: Nordic-Walking-Touren enden nach 15 Jahren",
+    "summary": "Nordic-Walking in Reichshof: Christa Grolms und Erika Krämer bieten ihre Touren nach 15 Jahren ab 2027 aus Altersgründen nicht mehr an.",
+    "link": "https://www.news-on-tour.de/348869/reichshof-nordic-walking-abschied/",
+    "published": "Thu, 17 Dec 2026 14:51:15 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-17T16:17:51.818366",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7696521088e2",
+    "title": "Tansania: TH Köln entwickelt Akademie für technische Ausbildung",
+    "summary": "Die TH Köln entwickelt in Tansania mit zwei Partnern eine Akademie. Drei Studierende aus Gummersbach setzten dort ein Bewässerungsprojekt um.",
+    "link": "https://www.news-on-tour.de/348872/tansania-akademie-ausbildung/",
+    "published": "Thu, 17 Dec 2026 14:51:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-17T16:17:51.818543",
+    "feed_kommunen": []
+  },
+  {
+    "id": "dd0ce18ff5ec",
+    "title": "Waldbröl: Alkoholisiert gegen Bäume geprallt – dazu vier weitere Meldungen",
+    "summary": "Unter Alkoholeinfluss prallte ein 23-Jähriger in Waldbröl gegen Bäume – außerdem Fälle in Wiehl und Lindlar, Pedelec-Kurse in Gummersbach.",
+    "link": "https://www.news-on-tour.de/348866/waldbroel-alkoholeinfluss-l324/",
+    "published": "Thu, 17 Dec 2026 14:43:40 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel",
+      "gummersbach",
+      "lindlar",
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T16:17:51.818702",
+    "feed_kommunen": []
+  },
+  {
+    "id": "22251747770e",
+    "title": "Engelskirchen: Klinik setzt mehr als 1.000 Endoprothesen ein",
+    "summary": "Endoprothesen für 1.000 Patienten bis Ende November 2026: Die GFO Klinik Engelskirchen ist als Zentrum der Maximalversorgung erneut zertifiziert.",
+    "link": "https://www.news-on-tour.de/348862/engelskirchen-endoprothesen/",
+    "published": "Thu, 17 Dec 2026 14:37:25 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-17T16:17:51.818867",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1e12ffab36b0",
+    "title": "Bergneustadt: Ausstellung im Rathaus erinnert an NS-Zeit",
+    "summary": "In Bergneustadt zeigen Maren Adrian und Martha Eyer vom Wüllenweber-Gymnasium im Rathaus Plakate über Schicksale in der NS-Zeit.",
+    "link": "https://www.news-on-tour.de/348855/bergneustadt-ausstellung-rathaus/",
+    "published": "Thu, 17 Dec 2026 14:24:29 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-17T16:17:51.819022",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4a132f94de76",
+    "title": "Oberberg: Heizkosten 42,7 Prozent höher als vor zehn Jahren",
+    "summary": "Heizkosten für einfache Wohnungen im Oberbergischen Kreis sind in zehn Jahren um 42,7 Prozent gestiegen, die Kaltmieten um 37,9 Prozent.",
+    "link": "https://www.news-on-tour.de/348854/oberberg-heizkosten-wohnkosten/",
+    "published": "Thu, 17 Dec 2026 14:21:59 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-17T16:17:51.819191",
+    "feed_kommunen": []
+  },
+  {
+    "id": "496a6b16dd37",
+    "title": "Finanzielle Notlage: Gewerbesteuer in Wiehl steigt auf 485 Prozent",
+    "summary": "Der Wiehler Stadtrat reagiert auf die finanzielle Notlage; Grüne, UWG und Linke hatten eine noch stärkere Anhebung gefordert.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/wiehl-gewerbesteuer-steigt-im-haushalt-auf-485-prozent-1442753",
+    "published": "Thu, 17 Dec 2026 15:13:08 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T16:17:56.268801",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d44fbe0df830",
+    "title": "Marc Rosche: Übernahme des Reformhaus Kulpe in Gummersbach",
+    "summary": "Marc Rosche übernimmt zum 1. Januar das Reformhaus Kulpe in Gummersbach und setzt dabei auf persönliche Fachberatung für seine Kundschaft.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-reformhaus-kulpe-bekommt-neuen-inhaber-1442751",
+    "published": "Thu, 17 Dec 2026 15:10:37 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-17T16:17:56.268961",
+    "feed_kommunen": []
+  },
+  {
     "id": "51d2e749ad1c",
     "title": "Moosbilder, Krimis, Tierpatenschaft: Weihnachten im Oberbergischen",
     "summary": "Von Moosbildern über Krimis bis zur Tierpatenschaft: Im Oberbergischen finden sich viele Ideen für Weihnachtsgeschenke aus der Region.",
