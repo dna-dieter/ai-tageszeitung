@@ -1,192 +1,5 @@
 [
   {
-    "titel": "Stricken und Klönen",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Bocklemünd/Mengenich, Bocklemünd/Mengenich",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41709/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "10 bis 12 Uhr · Gemütlicher Stricktreff in der Stadtteilbibliothek Bocklemünd."
-  },
-  {
-    "titel": "Bücherbabys – die literarische Krabbelgruppe",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Nippes, Weidenpesch",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41553/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 12 Uhr · Im Zentrum steht die Sprach- und Sinnesförderung der Kleinsten – in der Stadtteilbibliothek Nippes."
-  },
-  {
-    "titel": "Chor Kanti",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41549/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "11 bis 12:30 Uhr · Jeden Donnerstag außerhalb der Ferien trifft sich der Chor Kanti – im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "KI und Schule: Was Schulleitungen jetzt wissen müssen",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Online-Veranstaltung",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41362/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14 bis 15 Uhr · Für Schulleitungen an Kölner Schulen"
-  },
-  {
-    "titel": "Köln hört zu!",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41815/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16 Uhr · Das Projekt Zuhören draußen im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Kaffee, Kuchen und KI",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41211/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 17 Uhr · Künstliche Intelligenz entdecken im Interim der Zentralbibliothek – eine Veranstaltung im Rahmen der Reihe Digitale Werkstatt."
-  },
-  {
-    "titel": "Winterliche Druckwerkstatt",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Bocklemünd/Mengenich, Bocklemünd/Mengenich",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41812/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 17:30 Uhr · Gestalte dein DIY-Projekt mit der Druckpresse – in der Stadtteilbibliothek Bocklemünd/Mengenich."
-  },
-  {
-    "titel": "Scrunchie-Weihnachts-Werkstatt",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Rodenkirchen, Rodenkirchen",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41750/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 17:30 Uhr · Haargummis selbst gestalten – in der Stadtteilbibliothek Rodenkirchen."
-  },
-  {
-    "titel": "Bilderbuchkino",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Porz, Porz",
-    "preis": "Der Eintritt ist frei.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41621/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17:30 Uhr · Vorlese- und Malstunde ab 4 Jahren – in der Stadtteilbibliothek Porz."
-  },
-  {
-    "titel": "Wir zünden eine Kerze an",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41399/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 17:30 Uhr · Mit Geschichten, Kreativität und Spiel verkürzen wir die Wartezeit auf Weihnachten – in der Kinderbibliothek im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Handarbeitstreff",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41661/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16:30 bis 18:30 Uhr · Gemeinsam stricken, sticken und häkeln in der Stadtteilbibliothek Sülz."
-  },
-  {
-    "titel": "Kleines Adventskonzert des Chor Kanti",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41653/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "17 bis 18 Uhr · Der Chor Kanti singt Weihnachtliches im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Schlafsalbe selbst herstellen",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Materialgebühr beträgt 4 Euro. Du bezahlst sie in bar vor Ort.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/40824/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "18 bis 19:30 Uhr · Besserer Schlaf mit ätherischen Ölen – Ein Makerspace-Workshop im Interim Zentralbibliothek."
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
-    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "6. Jan 2027",
-    "ort": "Sankt Gertrud, Neustadt/Nord",
-    "preis": "Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T00:00:00",
-    "datum_bis": "4. Apr 2027",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T00:00:00",
@@ -306,6 +119,50 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39520/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "Einlass: 19 Uhr, Beginn: 20 Uhr · A-Capella-Weihnachtskonzert mit Liedern rund um den Globus."
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T00:00:00",
+    "datum_bis": "21. Dez 2026",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
+  },
+  {
+    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T00:00:00",
+    "datum_bis": "6. Jan 2027",
+    "ort": "Sankt Gertrud, Neustadt/Nord",
+    "preis": "Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "3D-Druck am Samstag",

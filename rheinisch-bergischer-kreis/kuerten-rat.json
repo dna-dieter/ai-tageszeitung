@@ -1,22 +1,8 @@
 {
   "quelle": "https://www.kuerten.de/sitzungen/",
   "portal": "https://sessionnet.owl-it.de/kuerten/bi/info.asp",
-  "aktualisiert": "2026-12-17T00:20:35",
-  "kommende": [
-    {
-      "datum": "2026-12-17",
-      "gremium": "Ausschuss für Schule, Generationen und Soziales",
-      "uhrzeit": "17:30",
-      "ort": "Bürgerhaus Kürten",
-      "ist_rat": false,
-      "dokumente": [
-        {
-          "art": "Einladung",
-          "url": "https://sessionnet.owl-it.de/kuerten/bi/getfile.asp?id=128397&type=do"
-        }
-      ]
-    }
-  ],
+  "aktualisiert": "2026-12-18T00:20:06",
+  "kommende": [],
   "naechster_rat": null,
   "letzte_ratssitzung": {
     "datum": "2026-09-30",
