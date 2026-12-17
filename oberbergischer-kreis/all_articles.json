@@ -1,5 +1,98 @@
 [
   {
+    "id": "938e84432f07",
+    "title": "Ohne Duda: Schwalbe-Team besiegt den Champions League-Sieger",
+    "summary": "Bergneustadt - Durch den 3:2-Überraschungssieg gegen Saarbrücken verschafft sich Bergneustadt Luft im Tabellenkeller - Ruiz und Meissner holen im Doppel ihren ersten Saisonsieg.",
+    "link": "http://www.oberberg-aktuell.de/sportmix/ttbl---------a-141919",
+    "published": "Thu, 17 Dec 2026 11:15:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-17T11:17:39.386824",
+    "feed_kommunen": []
+  },
+  {
+    "id": "761ca39695fd",
+    "title": "Hebelspuren an Verkaufsstand festgestellt",
+    "summary": "Lindlar - Unbekannte wollten in den Verkaufsstand einer Minigolfanlage in der Brionner Straße einbrechen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/hebelspuren-an-verkaufsstand-festgestellt-a-141930",
+    "published": "Thu, 17 Dec 2026 11:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-17T11:17:39.386924",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4b3065bc12f0",
+    "title": "Betrunken: 23-Jähriger stößt mit seinem Auto gegen mehrere Bäume",
+    "summary": "Waldbröl - Der junge Mann war von der Fahrbahn abgekommen - Er verletzte sich leicht - Atemalkoholtest war positiv.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/---j--hriger-st----t-betrunken-gegen-mehrere-b--ume-a-141928",
+    "published": "Thu, 17 Dec 2026 10:57:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-17T11:17:39.387040",
+    "feed_kommunen": []
+  },
+  {
+    "id": "27bec643a671",
+    "title": "POL-GM: Übermüdet am Steuer - Polizei beschlagnahmt Führerschein",
+    "summary": "Wiehl (ots) - Durch seine unsichere Fahrweise ist ein 30-jähriger Autofahrer aus Nümbrecht am Mittwochabend (16. Dezember) auf der Großfischbacher Straße (L350) in Wiehl aufgefallen. Gegen 20:25 Uhr bemerkte ein anderer Autofahrer den Skoda, der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412218",
+    "published": "Thu, 17 Dec 2026 10:35:13 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "nuembrecht",
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T11:17:38.166325",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f8a498230810",
+    "title": "POL-GM: Hebelspuren an Verkaufsstand festgestellt",
+    "summary": "Lindlar (ots) - Unbekannte haben zwischen Dienstagabend (15. Dezember, 18:45 Uhr) und Mittwochvormittag, 10:30 Uhr, versucht, in den Verkaufsstand einer Minigolfanlage in der Brionner Straße in Lindlar einzubrechen. An der Eingangstür zur ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412217",
+    "published": "Thu, 17 Dec 2026 10:35:10 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-17T11:17:38.166506",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4b4a822bed6a",
+    "title": "POL-GM: Passant verhindert Fahrraddiebstahl",
+    "summary": "Wiehl (ots) - Ein bislang unbekannter Mann hat am Mittwochabend (16. Dezember, 21:45 Uhr) versucht, das Schloss eines Pedelecs in der Wiesenstraße in Wiehl aufzutrennen. Ein Passant wurde auf den Unbekannten aufmerksam, der sich mit einem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412216",
+    "published": "Thu, 17 Dec 2026 10:35:07 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T11:17:38.166669",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d58eb414739e",
+    "title": "POL-GM: 23-Jähriger kommt von der Fahrbahn ab",
+    "summary": "Waldbröl (ots) - Am Mittwochabend (16. Dezember) war ein 23-jähriger Autofahrer aus Morsbach auf der L324 in Richtung \"Erblingen\" unterwegs. Auf Höhe der Ortschaft \"Schnörringen\" verlor der Morsbacher gegen 21 Uhr in einer Linkskurve die ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412215",
+    "published": "Thu, 17 Dec 2026 10:35:05 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "waldbroel",
+      "morsbach"
+    ],
+    "fetched": "2026-12-17T11:17:38.166831",
+    "feed_kommunen": []
+  },
+  {
     "id": "44b2cd7a2342",
     "title": "Nach nahezu 40 Jahren ist nun (fast) endgültig Schluss",
     "summary": "Gummersbach – 1987 eröffnete Physiotherapeut Frank Zwetsloot die ersten Praxisräume in Derschlag – Die Geschäfte übergibt er heute nun in die Hände von Sohn Mark – OA berichtet über Höhen, Tiefen, Weiterentwicklung und Kuriositäten.",
@@ -67279,6 +67372,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-15T16:17:54.872425",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "1b3a8c96dc26",
+    "title": "Asto: Verteilung der Abfallkalender entfällt",
+    "summary": "Der ASTO stellt die flächendeckende Verteilung gedruckter Abfallkalender zum Jahreswechsel 2026/2027 ein. Alle Abfuhrtermine bleiben weiterhin unkompliziert abrufbar, teilt der Verband mit.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9659-asto-verteilung-der-abfallkalender.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T11:17:42.046041",
     "feed_kommunen": [
       "wiehl"
     ]
