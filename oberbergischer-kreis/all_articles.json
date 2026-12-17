@@ -1,5 +1,33 @@
 [
   {
+    "id": "432254a37799",
+    "title": "Eine Gefahr für die Allgemeinheit?",
+    "summary": "Waldbröl – Binnen zwei Verhandlungstagen muss sich ein 19-Jähriger wegen zahlreicher Delikte vor dem Amtsgericht verantworten - Sechs Tatvorwürfe sollen aufgeklärt werden.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/eine-gefahr-f--r-die-allgemeinheit--a-141952",
+    "published": "Thu, 17 Dec 2026 18:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-17T18:18:09.306788",
+    "feed_kommunen": []
+  },
+  {
+    "id": "42bf7444141c",
+    "title": "Stand Dezember 26 UGG Glasfaserausbau in Waldbröl",
+    "summary": "UGG Glasfaserausbau in Waldbröl Die UGG (Unsere Grüne Glasfaser) ist aktuell der einzige Anbieter, der in Waldbröl ein zusammenhängendes Glasfasernetz aufbaut. Während die ersten Waldbröler schon seit 2025 auf diesen […]",
+    "link": "https://www.waldbroel.de/stand-dezember-26-ugg-glasfaserausbau-in-waldbroel/",
+    "published": "Thu, 17 Dec 2026 16:52:42 +0000",
+    "source": "Stadt Waldbröl (offiziell)",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-17T18:18:12.976617",
+    "feed_kommunen": [
+      "waldbroel"
+    ]
+  },
+  {
     "id": "9e8f08c7f630",
     "title": "Barrierefreier Zugang zur Bürgerbushaltestelle geschaffen",
     "summary": "Neue automatische Schiebetüranlage in der Glashalle in Betrieb genommen",
@@ -15,6 +43,21 @@
     ]
   },
   {
+    "id": "819c811f4667",
+    "title": "Europäische Freundschaft lebt von Begegnung und Engagement",
+    "summary": "Regionaler Erfahrungsaustausch der Partnerschaftsvereine setzt neue Impulse für die deutsch-französische Zusammenarbeit",
+    "link": "https://www.engelskirchen.de/portal/meldungen/europaeische-freundschaft-lebt-von-begegnung-und-engagement-900002549-23501.html?rubrik=900000005",
+    "published": "Thu, 17 Dec 2026 17:02:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-17T18:18:11.438262",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
     "id": "68d0a256519f",
     "title": "Die Waldbröler Kaiserstraße erstrahlt auch in diesem Jahr in winter-weihnachtlichem Lichterglanz – ein großer Dank geht an die Energiewerke Waldbröl und die Waldbröler Stadtwerke",
     "summary": "Stimmungsvolles Licht und eine weihnachtliche Beleuchtung verwandeln vielerorts die dunkle Jahreszeit in ein weihnachtliches Lichtermeer. So auch auf der Waldbröler Kaiserstraße – mit einsetzen der Dunkelheit erleuchten hier viele Sterne […]",
@@ -27,6 +70,51 @@
     "fetched": "2026-12-17T17:17:23.646069",
     "feed_kommunen": [
       "waldbroel"
+    ]
+  },
+  {
+    "id": "38355eefb03a",
+    "title": "Was bedeutet Demokratie für jeden von uns?",
+    "summary": "GGS Schnellenbach ist eine der Preisträger des Martin-Gauger-Preis 2026",
+    "link": "https://www.engelskirchen.de/portal/meldungen/was-bedeutet-demokratie-fuer-jeden-von-uns--900002548-23501.html?rubrik=900000004",
+    "published": "Thu, 17 Dec 2026 16:54:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-17T18:18:11.438358",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
+    "id": "7c3ac824459d",
+    "title": "Gartenblick im Rundblick",
+    "summary": "Der Winter ist die richtige Zeit zum umdenken - warum Entsiegelung im Klimawandel wichtig ist",
+    "link": "https://www.engelskirchen.de/portal/meldungen/gartenblick-im-rundblick-900002547-23501.html?rubrik=900000010",
+    "published": "Thu, 17 Dec 2026 16:35:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-17T18:18:11.438450",
+    "feed_kommunen": [
+      "engelskirchen"
+    ]
+  },
+  {
+    "id": "75616db65db9",
+    "title": "Bürgerstiftung „Wir für uns“ stellt die Weichen für die Zukunft – Wechsel in Stiftungsrat und Vorstand",
+    "summary": "Bei ihrer Sitzung am 26. November 2026 im Ratssaal des Rathauses Engelskirchen hat die Bürgerstiftung Engelskirchen wichtige personelle und organisatorische Entscheidungen getroffen. Im Fokus standen dabei die Neuwahlen des Stiftungsratsvorsitzenden und des Stiftungsvorstandes.",
+    "link": "https://www.engelskirchen.de/portal/meldungen/buergerstiftung-wir-fuer-uns-stellt-die-weichen-fuer-die-zukunft-wechsel-in-stiftungsrat-und-vorstand-900002546-23501.html?rubrik=900000002",
+    "published": "Thu, 17 Dec 2026 16:27:00 +0100",
+    "source": "Gemeinde Engelskirchen (offiziell)",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-17T18:18:11.438703",
+    "feed_kommunen": [
+      "engelskirchen"
     ]
   },
   {
