@@ -1,5 +1,18 @@
 [
   {
+    "id": "462e3b3a13e1",
+    "title": "Urteil: Kinderporno-Sammler aus Burscheid muss fünf Jahre ins Gefängnis",
+    "summary": "Das Kölner Landgericht lässt einen 72-jährigen Mann wegen des Besitzes und der Verbreitung von Kinderpornografie im Gefängnis.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/burscheid-fuenf-jahre-haft-wegen-kinderpornografie-1442446",
+    "published": "Thu, 17 Dec 2026 15:13:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-17T15:16:06.569351",
+    "feed_kommunen": []
+  },
+  {
     "id": "154b26b2ec31",
     "title": "Polizei Rhein-Berg informiert: Sieben Dinge, die Eltern über E-Scooter wissen sollten",
     "summary": "Die Polizei im Rheinisch-Bergischen Kreis gibt Tipps, damit ein E-Scooter unter dem Weihnachtsbaum für die Jugendliche nicht zum Problem wird.",
@@ -159,6 +172,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "362cb9f625df",
+    "title": "KI am Telefon: Stadt zieht nach Testphase positive Bilanz",
+    "summary": "Die Stadt Bergisch Gladbach hat getestet, wie Künstliche Intelligenz den telefonischen Bürgerservice ergänzen kann. Nach zwei Testphasen des KI-gestützten Assistenten „Mähnfred“ in der Telefonzentrale und beim Abfallwirtschaftsbetrieb zieht die Verwaltung nun eine erste Bilanz.",
+    "link": "https://in-gl.de/2026/12/17/ki-am-telefon-stadt-zieht-nach-testphase-positive-bilanz/",
+    "published": "Thu, 17 Dec 2026 05:30:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-17T15:15:41.367616",
+    "feed_kommunen": []
   },
   {
     "id": "64e255f21059",

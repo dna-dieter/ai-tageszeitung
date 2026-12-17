@@ -1,5 +1,101 @@
 [
   {
+    "id": "51d2e749ad1c",
+    "title": "Moosbilder, Krimis, Tierpatenschaft: Weihnachten im Oberbergischen",
+    "summary": "Von Moosbildern über Krimis bis zur Tierpatenschaft: Im Oberbergischen finden sich viele Ideen für Weihnachtsgeschenke aus der Region.",
+    "link": "https://www.ksta.de/region/oberberg/oberbergischer-kreis-geschenke-aus-der-region-1442747",
+    "published": "Thu, 17 Dec 2026 15:06:06 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-17T15:17:55.240197",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b7173087343e",
+    "title": "Wipperfürther Stadtrat: Streit um Millionen für den Fluss",
+    "summary": "SPD und CDU verteidigen im Wipperfürther Stadtrat das Regionale-Projekt an der Wupper gegen die Kritik der AfD an den hohen Kosten.",
+    "link": "https://www.ksta.de/region/oberberg/wipperfuerth/wipperfuerth-streit-im-stadtrat-um-wupper-projekt-1442745",
+    "published": "Thu, 17 Dec 2026 15:04:07 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-17T15:17:55.240350",
+    "feed_kommunen": []
+  },
+  {
+    "id": "93a18b2ab068",
+    "title": "Hunde-Dating per App: Webdesigner aus Niedernhagen vernetzt Halter",
+    "summary": "Der Niedernhagener Webdesigner Andreas Rudolph will Hundehalter mit „WuffConnect“ vernetzen und zu gemeinsamen Spaziergängen bringen.",
+    "link": "https://www.ksta.de/region/oberberg/wuffconnect-entwickler-aus-niedernhagen-startet-hunde-app-1442732",
+    "published": "Thu, 17 Dec 2026 15:02:26 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-17T15:17:55.240510",
+    "feed_kommunen": []
+  },
+  {
+    "id": "18acf70912ae",
+    "title": "HC-Handballer wollen mit „maximal gutem Gefühl“ in die Weihnachtspause",
+    "summary": "Gummersbach - In der Regionalliga empfängt Gelpe/Strombach den TV Korschenbroich zum Topspiel - Oberliga: Löwen müssen stark ersatzgeschwächt nach Birkesdorf - Nümbrecht hofft in Weiden auf Ende der Negativserie - VfL-Reserve muss beim Titelfavoriten gefordert.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbrlol---------a-141883",
+    "published": "Thu, 17 Dec 2026 15:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach",
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-17T15:17:56.492150",
+    "feed_kommunen": []
+  },
+  {
+    "id": "02424d5cf86d",
+    "title": "Betriebszeiten der OVAG an Weihnachten und Silvester",
+    "summary": "Oberberg - Informationen rund um den ÖPNV zwischen den Tagen.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/betriebszeiten-der-ovag-an-weihnachten-und-silvester-a-141942",
+    "published": "Thu, 17 Dec 2026 14:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-17T15:17:56.492253",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0d6cd0fe4518",
+    "title": "Was muss ich wo beantragen? Das Nordrhein-Westfalen-Portal hilft weiter.",
+    "summary": "Beschreiben Sie Ihr Anliegen in Ihren Worten und finden Sie passende Informationen zu Verwaltungsleistungen sowie verfügbare Online-Anträge.",
+    "link": "https://www.nuembrecht.de/buergerinfo/?tx_news_pi1%5Bnews%5D=2030&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=9bf13a18acf06f70fd986ff17b82a9e3",
+    "published": "Thu, 17 Dec 2026 14:39:46 +0100",
+    "source": "Gemeinde Nümbrecht (offiziell)",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-17T15:18:03.695766",
+    "feed_kommunen": [
+      "nuembrecht"
+    ]
+  },
+  {
+    "id": "280161bff59f",
+    "title": "Leise Töne, großer Applaus:„Der Buchspazierer“ begeistert auf der Bühne",
+    "summary": "„Der Buchspazierer“ begeisterte am Mittwochabend im Bürgerhaus. Das Westfälische Landestheater überzeugte mit tollem Ensemble.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/leise-toene-grosser-applaus-der-buchspazierer-begeistert-auf-der-buehne-Z3QK6QC4NREBT5OR7YLEGVWREE.html",
+    "published": "Thu, 17 Dec 2026 14:28:50 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-17T15:17:52.870179",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "7a669cc7b0d1",
     "title": "VfL-Handballer beschenken kleine Patienten",
     "summary": "Gummersbach - Fans hatten bei den Heimspielen wieder viele Geschenke für die Kinderstation am Kreiskrankenhaus gespendet - Nun wurden die Pakete überreicht.",
@@ -67453,6 +67549,21 @@
       "wiehl"
     ],
     "fetched": "2026-12-17T11:17:42.046041",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "6f117c90ee1e",
+    "title": "Straßenwärter/in gesucht",
+    "summary": "Die Stadt Wiehl sucht zum nächstmöglichen Zeitpunkt eine/einen Straßenwärterin / Straßenwärter (m/w/d). Es handelt sich um eine unbefristete Vollzeitstelle. Eine Ausgestaltung der Stelle in Teilzeit ist möglich.",
+    "link": "https://www.wiehl.de/aktuelles/stellenausschreibungen/9660-strassenwaerter-in-gesucht.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-17T15:17:58.628601",
     "feed_kommunen": [
       "wiehl"
     ]
