@@ -1,15 +1,30 @@
 [
   {
-    "id": "2b749627fc7a",
-    "title": "„Zeit für Weihnachtsgrüße – Wir wünschen frohe Festtage und einen guten Start ins neue Jahr!“",
-    "summary": "Hinweis zu unserer Erreichbarkeit",
+    "id": "5a1c842c6c49",
+    "title": "Versand der Ablesekarten durch das Abwasserwerk der Stadt Bergisch Gladbach",
+    "summary": "Die Ablesekarten werden seit dem 4. Dezember 2026 verschickt. Neben den Frischwasserzählern sind auch die Zählerstände gegebenenfalls vorhandener Brauchwasser- und Zwischenzähler anzugeben. Um Überzahlungen und nachträgliche Korrekturen zu vermeiden, sollten die tatsächlichen Zählerstände sowie das Ablesedatum mitgeteilt werden. Zählerstände bequem online melden Die Zählerstände können schnell und",
+    "link": "http://www.bergischgladbach.de/Newsdetails.aspx?NewsId=52934",
+    "published": "2026-12-18 09:09:07",
+    "source": "Stadt Bergisch Gladbach (offiziell)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-18T09:16:10.009474",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "2732cf293bf5",
+    "title": "Frohe Festtage und einen guten Start ins neue Jahr!",
+    "summary": "Die RBW bleibt vom 24. Dezember bis einschließlich 31. Dezember 2026 geschlossen.",
     "link": "https://rbw.de/zeit-fuer-weihnachtsgruesse-wir-wuenschen-frohe-festtage-und-einen-guten-start-ins-neue-jahr/",
     "published": "Fri, 18 Dec 2026 07:00:02 +0000",
     "source": "Rheinisch-Bergische Wirtschaftsförderung (RBW)",
     "kommunen": [
       "kreisweite-nachrichten"
     ],
-    "fetched": "2026-12-18T08:16:17.824519",
+    "fetched": "2026-12-18T09:16:14.142786",
     "feed_kommunen": []
   },
   {
@@ -49,6 +64,19 @@
       "bergisch-gladbach"
     ],
     "fetched": "2026-12-18T08:16:11.378521",
+    "feed_kommunen": []
+  },
+  {
+    "id": "92be347d35d0",
+    "title": "Personal und Gewerbe: Wie die Stadt Leichlingen aus der Haushaltskrise kommen will",
+    "summary": "Angesichts eines wachsenden Haushaltslochs plant die Stadt Leichlingen, durch Einsparungen beim Personal und neue Gewerbeflächen gegenzusteuern.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/haushalt-in-leichlingen-stadt-plant-sparmassnahmen-1442777",
+    "published": "Fri, 18 Dec 2026 07:26:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-18T09:16:10.249327",
     "feed_kommunen": []
   },
   {
