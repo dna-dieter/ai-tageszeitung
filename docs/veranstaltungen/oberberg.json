@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Adventstreff Rathausplatz",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T15:00:00+01:00",
-    "ort": "Rathausplatz, Bahnhofstraße 1, 51674 Wiehl",
-    "preis": "",
-    "link": "http://www.wiehl.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Wir laden Euch zum verweilen ein:Pfälzer WinzerglühweineGlühmetFruchtpunsch aus eigener HerstellungHeisse MarilleKaltgetränkeHeisse Speisen"
-  },
-  {
     "titel": "Nachts im Museum",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T17:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/16481?date_id=94622",
     "quelle": "Das Bergische",
     "teaser": "Der Strom kommt aus der Steckdose – klar. Aber wie kommt er dort hin, wie wird er erzeugt und was bedeutet das für unsere Umwelt und den Geldbeutel? Schaffen es die Teilnehmenden, in einem Spiel ein stabiles Stromnetz zu"
+  },
+  {
+    "titel": "Jörg Runge: „Unglück ist auch harte Arbeit“",
+    "datum": "14. Apr 2027",
+    "datum_raw": "2027-04-14T20:00:00+02:00",
+    "ort": "Krawinkel-Saal, Kölner Straße 260, 51702 Bergneustadt",
+    "preis": "ab 30 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Jörg Runge - der Mann, den viele seit Jahren als die beliebte Kultfigur „Dä Tuppes vum Land“ aus dem rheinischen Karneval kennen, präsentiert eine weitere Facette seines künstlerischen Schaffens. Humorvoll, pointiert und"
   }
 ]
