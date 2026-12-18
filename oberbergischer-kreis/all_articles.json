@@ -1,5 +1,96 @@
 [
   {
+    "id": "f7ced821d7c9",
+    "title": "Nümbrecht: Kabarett-Abo 2027 vereint vier Bühnenprogramme",
+    "summary": "Vier Bühnenprogramme bietet das Kabarett-Abo 2027 in Nümbrecht mit Jess Jochimsen, Lioba Albus, Philipp Weber und Inka Meyer ab 89 Euro.",
+    "link": "https://www.news-on-tour.de/348723/nuembrecht-kabarett-abo-2027/",
+    "published": "Fri, 18 Dec 2026 10:13:09 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T11:18:13.999883",
+    "feed_kommunen": []
+  },
+  {
+    "id": "83019e55a720",
+    "title": "Auto überschlägt sich und kommt im Graben zum Stehen",
+    "summary": "Marienheide – 26-Jähriger blieb nach Alleinunfall auf der Lepppestraße unverletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/auto---berschl--gt-sich-und-kommt-im-graben-zum-stehen-a-141969",
+    "published": "Fri, 18 Dec 2026 11:10:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-18T11:18:21.053962",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d7afeb2d9354",
+    "title": "12-Jährige angesprochen: Die Polizei ermittelt",
+    "summary": "Hückeswagen – Aktuell kursieren in den sozialen Netzwerken Warnmeldungen – Demnach soll ein unbekannter Mann in Hückeswagen ein Mädchen aus einem Auto heraus angesprochen haben.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/---j--hrige-angesprochen--die-polizei-ermittelt-a-141968",
+    "published": "Fri, 18 Dec 2026 11:03:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-18T11:18:21.054094",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e6ac41b51435",
+    "title": "IG Metall freut sich über Tarifergebnis bei Kind & Co",
+    "summary": "Gummersbach - Delegiertenversammlung der Gewerkschaft fand in der Halle 32 statt - Unterstützung eines Appells von 155 Betriebsräten an die Bundesregierung in Sachen Rente.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/ig-metall-freut-sich---ber-tarifergebnis-bei-kind---co--a-141898",
+    "published": "Fri, 18 Dec 2026 11:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T11:18:21.054213",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b9a8f8771996",
+    "title": "Gummersbach: Zwei Abgänge – Einarsson und Biosca verlassen den VfL",
+    "summary": "Zwei Spieler verlassen den VfL Gummersbach im Sommer: Teitur Einarsson geht zu den Rhein-Neckar Löwen, Ignacio Biosca zum HC Erlangen.",
+    "link": "https://www.news-on-tour.de/348987/gummersbach-abgaenge-vfl/",
+    "published": "Fri, 18 Dec 2026 09:51:32 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T11:18:14.000003",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4fce9190e84e",
+    "title": "POL-GM: Unbekannter spricht Mädchen in Hückeswagen an",
+    "summary": "Hückeswagen (ots) - Aktuell kursieren in den sozialen Netzwerken Warnmeldungen, die sich auf das Ansprechen einer 12-Jährigen in Hückeswagen vom 17. Dezember (Donnerstag) beziehen. Die oberbergische Polizei hat die Ermittlungen aufgenommen und ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412983",
+    "published": "Fri, 18 Dec 2026 10:35:41 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-18T11:18:19.580051",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c562ff7fb528",
+    "title": "POL-GM: Auto überschlägt sich und kommt im Graben zum Stehen",
+    "summary": "Marienheide (ots) - Bei einem Alleinunfall auf der Leppestraße in Marienheide hat sich am Freitagmorgen (18. Dezember) ein Auto überschlagen. Ein 26-jähriger Marienheider war gegen 6:35 Uhr mit seinem Hyundai aus Richtung Erlinghagen in ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6412980",
+    "published": "Fri, 18 Dec 2026 10:35:10 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-18T11:18:19.580223",
+    "feed_kommunen": []
+  },
+  {
     "id": "ea58731d55ad",
     "title": "VfL-Personalkarussell: Gummersbach vermeldet zwei Abgänge",
     "summary": "Gummersbach – Teitur Einarsson verlängert seinen auslaufenden Vertrag nicht – Ignacio Biosca verlässt den Club nach nur einer Saison bereits wieder Gerüchteküche brodelt - 'RPP - Ambulantes Therapie- und Reha-Zentrum' und AggerEnergie präsentieren die Berichterstattung über den VfL Gummersbach.",
@@ -127,16 +218,16 @@
     ]
   },
   {
-    "id": "a11f5fa25ae3",
-    "title": "Marienheide: Auto überschlägt sich auf der Leppestraße – Straße voll gesperrt",
-    "summary": "In Marienheide hat sich auf der Leppestraße an der Einmündung der Schlossstraße ein Auto überschlagen. Die Leppestraße ist voll gesperrt.",
+    "id": "909c02ba9537",
+    "title": "(Update 2) Marienheide: Auto überschlägt sich auf der Leppestraße – Fahrer unverletzt",
+    "summary": "Update: Auf der Leppestraße in Marienheide hat sich ein Auto überschlagen. Der 26-jährige Fahrer blieb unverletzt, die Straße war gesperrt.",
     "link": "https://www.news-on-tour.de/348983/marienheide-leppestrasse-auto-ueberschlagen/",
     "published": "Fri, 18 Dec 2026 06:01:55 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
       "marienheide"
     ],
-    "fetched": "2026-12-18T07:19:33.867307",
+    "fetched": "2026-12-18T11:18:14.000339",
     "feed_kommunen": []
   },
   {
