@@ -1,5 +1,31 @@
 [
   {
+    "id": "2e30af2d8a0e",
+    "title": "Einsatz mit Hubschrauber: Mutmaßliche Motorraddiebe in Köln-Nippes auf frischer Tat gefasst",
+    "summary": "Nach einem Motorraddiebstahl in Köln-Nippes hat die Polizei zwei Tatverdächtige festgenommen. Ortungsgeräte und ein Hubschrauber halfen bei der Fahndung.",
+    "link": "https://www.ksta.de/koeln/nippes/nippes-veedel/einsatz-in-koeln-nippes-mutmassliche-motorraddiebe-gefasst-1443679",
+    "published": "Fri, 18 Dec 2026 15:24:24 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T16:18:49.706893",
+    "feed_kommunen": []
+  },
+  {
+    "id": "18bb5fb88fcd",
+    "title": "Sicheres Feiern, Krise kleiner Clubs: Das beschäftigt die Kölner Klubkomm und ihren neuen Vorstand",
+    "summary": "Der neue Vorstand der Kölner Klubkomm plant, sich in den kommenden zwei Jahren verstärkt für den Erhalt kleiner Musikstätten und Demokratie einzusetzen.",
+    "link": "https://www.ksta.de/koeln/koeln-klubkomm-waehlt-neuen-vorstand-um-paulina-rduch-1443607",
+    "published": "Fri, 18 Dec 2026 15:22:33 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T16:18:49.706914",
+    "feed_kommunen": []
+  },
+  {
     "id": "6db3e5b7e7e9",
     "title": "Bezirksregierung genehmigt Haushalt: Stadt Köln darf Schulden machen – aber nicht ohne Bedingungen",
     "summary": "Die Bezirksregierung Köln hat den städtischen Haushalt für 2027 und 2028 trotz hoher geplanter Verluste unter Auflagen genehmigt.",
@@ -10,6 +36,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-18T15:18:48.602841",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e34c1d625d56",
+    "title": "Ämter und Stadtbezirke",
+    "summary": "18. Dezember 2026, 14:55",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-18",
+    "published": "Fri, 18 Dec 2026 14:55:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T16:18:49.555052",
     "feed_kommunen": []
   },
   {

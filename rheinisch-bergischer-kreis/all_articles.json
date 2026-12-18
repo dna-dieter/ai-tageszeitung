@@ -1,5 +1,79 @@
 [
   {
+    "id": "56bc77460058",
+    "title": "Norbert Knappe: Odenthaler Autor schreibt über Trostwald, Abt und Mordfall",
+    "summary": "Der Autor Norbert Knappe hat drei Bücher veröffentlicht: über den Trostwald, einen prunkliebenden Abt und einen Mordfall.",
+    "link": "https://www.ksta.de/region/rhein-berg/odenthal/odenthal-autor-norbert-knappe-bringt-drei-buecher-heraus-1443735",
+    "published": "Fri, 18 Dec 2026 15:49:42 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-18T16:16:00.889207",
+    "feed_kommunen": []
+  },
+  {
+    "id": "891a86aca331",
+    "title": "Nach Hinweis: Juwelier fasst mutmaßliche Einbrecher selbst",
+    "summary": "Camer Can Demircan, Schwiegersohn von Wolfgang Bosbach, wartet im Restaurant nebenan und fasst mutmaßliche Einbrecher in Gladbach.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-juwelier-fasst-mutmassliche-einbrecher-1443732",
+    "published": "Fri, 18 Dec 2026 15:46:31 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T16:16:00.889317",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6d159e598d30",
+    "title": "Acht Kommunen lehnen geplante Erhöhung der Kreisumlage geschlossen ab",
+    "summary": "Die acht Städte und Gemeinden des Rheinisch-Bergischen Kreises lehnen die geplante Erhöhung der Kreisumlage für die Jahre 2027 und 2028 geschlossen ab. Gemeinsam mit ihren Kämmerern haben die Bürgermeisterin und die Bürgermeister aus Bergisch Gladbach, Burscheid, Kürten, Leichlingen, Odenthal, Overath, Rösrath und Wermelskirchen in einer gemeinsamen Stellungnahme an Landrat und Kreiskämmerer forme",
+    "link": "http://www.bergischgladbach.de/Newsdetails.aspx?NewsId=52937",
+    "published": "2026-12-18 15:41:55",
+    "source": "Stadt Bergisch Gladbach (offiziell)",
+    "kommunen": [
+      "overath",
+      "odenthal",
+      "wermelskirchen",
+      "leichlingen",
+      "burscheid",
+      "kuerten",
+      "roesrath",
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-18T16:16:00.803039",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "6b480b49f942",
+    "title": "Angebliche Amazon-Abbuchung: Betrüger rufen Senioren an",
+    "summary": "Nach Anrufen bei Senioren in Lindlar und Odenthal warnt die Volksbank Berg vor Trickbetrug am Telefon und lädt im April zu einem Theaterstück ein.",
+    "link": "https://www.ksta.de/region/oberberg/volksbank-berg-warnt-vor-telefonbetrug-bei-senioren-1443617",
+    "published": "Fri, 18 Dec 2026 15:40:46 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal"
+    ],
+    "fetched": "2026-12-18T16:16:00.889511",
+    "feed_kommunen": []
+  },
+  {
+    "id": "eb261a2d3211",
+    "title": "Carsharing Rhein-Berg: Kreis spart bei Zuschuss und Stationen",
+    "summary": "Der Kreistag führt das Carsharing bis Ende 2031 fort, kürzt aber den Zuschuss und lässt das Streichen schwach genutzter Stationen zu.",
+    "link": "https://www.ksta.de/region/rhein-berg/carsharing-in-rhein-berg-kreis-spart-bei-wupsi-stationen-1443719",
+    "published": "Fri, 18 Dec 2026 15:34:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T16:16:00.889618",
+    "feed_kommunen": []
+  },
+  {
     "id": "0cf544da6bfb",
     "title": "Politik in Leichlingen: CDU will Sportförderung trotz Haushaltssperre",
     "summary": "Die finanzielle Förderung der Sportvereine ist eine freiwillige kommunale Leistung und damit in der Haushaltssperre und ohne gültigen Haushalt 2027 nicht zulässig.",
