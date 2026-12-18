@@ -1,5 +1,83 @@
 [
   {
+    "id": "6db3e5b7e7e9",
+    "title": "Bezirksregierung genehmigt Haushalt: Stadt Köln darf Schulden machen – aber nicht ohne Bedingungen",
+    "summary": "Die Bezirksregierung Köln hat den städtischen Haushalt für 2027 und 2028 trotz hoher geplanter Verluste unter Auflagen genehmigt.",
+    "link": "https://www.ksta.de/koeln/haushalt-der-stadt-koeln-mit-auflagen-genehmigt-1443359",
+    "published": "Fri, 18 Dec 2026 15:06:42 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.602841",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cd36a82d887b",
+    "title": "Bezirksregierung genehmigt Doppelhaushalt 2027/2028 der Stadt Köln",
+    "summary": "18. Dezember 2026, 14:26",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/bezirksregierung-genehmigt-doppelhaushalt-20272028-der-stadt-koeln",
+    "published": "Fri, 18 Dec 2026 14:26:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.433172",
+    "feed_kommunen": []
+  },
+  {
+    "id": "33292efba1b0",
+    "title": "Fast 50 Kilo Rauschmittel gebunkert: Polizei Köln entdeckt nach Einbruch Drogendepot und Schusswaffe",
+    "summary": "Nach einem Einbruch in Köln-Ossendorf stieß die Polizei auf eine mutmaßliche Bunkerwohnung. Sichergestellt wurden über 48 Kilo Drogen und eine Schusswaffe.",
+    "link": "https://www.ksta.de/koeln/ehrenfeld/ossendorf/koeln-ossendorf-polizei-entdeckt-drogen-und-schusswaffe-nach-einbruch-1443555",
+    "published": "Fri, 18 Dec 2026 14:13:08 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.602862",
+    "feed_kommunen": []
+  },
+  {
+    "id": "fe90fdfa65e7",
+    "title": "6.000-Euro-Spende an „wir helfen e.V.“: Das soziale Gewissen des Maritim Köln-Hotels",
+    "summary": "Das Maritim-Hotel Köln unterstützt den Hilfsverein wir helfen e.V. mit einer Spende von 6.000 Euro aus seiner nachhaltigen Pro Tomorrow-Aktion",
+    "link": "https://www.ksta.de/wir-helfen/koeln-maritim-spendet-6000-euro-an-wir-helfen-1443577",
+    "published": "Fri, 18 Dec 2026 14:09:45 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.602874",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b738acb2bd15",
+    "title": "Falscher Tankanschluss: Vorfall in Kölner Hafen – Öl fließt von Schiff in den Rhein",
+    "summary": "Im Hafen Köln-Deutz ist wegen eines falschen Tankanschlusses Öl von einem Schiff in den Rhein gelangt. Feuerwehr und Wasserschutzpolizei waren im Einsatz.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/deutz/hafen-koeln-deutz-oel-gelangt-von-schiff-in-den-rhein-1443570",
+    "published": "Fri, 18 Dec 2026 14:02:38 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.602886",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e8453c507fc5",
+    "title": "Übers Internet angeheuert: Prozess um Schüsse auf Ex-Rocker in Köln beginnt",
+    "summary": "Prozess am Kölner Landgericht: 29-Jähriger soll im Auftrag auf einen 37-Jährigen in Köln geschossen haben.",
+    "link": "https://www.ksta.de/koeln/koeln-prozess-um-schuesse-auf-ex-rocker-beginnt-1443574",
+    "published": "Fri, 18 Dec 2026 13:54:40 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:18:48.602896",
+    "feed_kommunen": []
+  },
+  {
     "id": "8259396fc3a3",
     "title": "Hinweis auf Weihnachtsmarkt-Anschlag: 38-jähriger Kölner bleibt wegen Terrorverdacht in Gewahrsam",
     "summary": "Mutmaßlicher Anschlagsplan auf Kölner Weihnachtsmarkt: Richter verlängert Gewahrsam, Ermittlungen dauern an.",

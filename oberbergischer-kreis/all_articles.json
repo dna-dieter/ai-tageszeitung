@@ -1,5 +1,98 @@
 [
   {
+    "id": "a94f7a4b2694",
+    "title": "Versteckte Elektrogeräte zur Weihnachtszeit – richtig entsorgen und Ressourcen schonen",
+    "summary": "Leuchtende Weihnachtsdekoration, singende Weihnachtsmänner, beheizbare Kleidung, beleuchtete Mützen oder elektrische Handwärmer – gerade in der Weihnachts- und Winterzeit begegnen uns zahlreiche Produkte, die auf den ersten Blick nicht als Elektrogeräte […]",
+    "link": "https://www.waldbroel.de/versteckte-elektrogeraete-zur-weihnachtszeit-richtig-entsorgen-und-ressourcen-schonen/",
+    "published": "Fri, 18 Dec 2026 14:15:47 +0000",
+    "source": "Stadt Waldbröl (offiziell)",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-18T15:17:35.269964",
+    "feed_kommunen": [
+      "waldbroel"
+    ]
+  },
+  {
+    "id": "73d4254d51ef",
+    "title": "Engelsstift in Nümbrecht: Altes Radio weckt Erinnerungen bei Demenzkranken",
+    "summary": "Im Engelsstift in Nümbrecht verbindet ein restauriertes Röhrenradio mit Bluetooth Erinnerungen, Technik und Menschen im Demenzbereich.",
+    "link": "https://www.ksta.de/region/oberberg/nuembrecht/nuembrecht-roehrenradio-mit-bluetooth-fuer-demenzkranke-1443676",
+    "published": "Fri, 18 Dec 2026 15:09:45 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T15:17:30.669316",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3a930f2cbd76",
+    "title": "Quietscheentchen und Heizelemente: Waldbröl kürt Siegerbäume",
+    "summary": "In Waldbröl sind die Sieger des Wettbewerbs gekürt: Über 650 Menschen stimmten ab, GC-heat, Roseggerschule und DLRG holten die Titel.",
+    "link": "https://www.ksta.de/region/oberberg/waldbroel/waldbroel-siegerbaeume-bei-panarbora-gekuert-1443650",
+    "published": "Fri, 18 Dec 2026 15:03:44 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-18T15:17:30.669429",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1a2837c7319f",
+    "title": "Der FLiP2Go-Bus macht Halt in der Kreisstadt",
+    "summary": "Gummersbach - Mit dem deutschlandweit ersten interaktiven FLiP2Go-Bus gab es gestern ein neues Angebot am Lindengymnasium.",
+    "link": "http://www.oberberg-aktuell.de/junge-leute/der-flip-go-bus-macht-halt-in-gummersbach-a-141985",
+    "published": "Fri, 18 Dec 2026 15:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T15:17:31.860810",
+    "feed_kommunen": []
+  },
+  {
+    "id": "824d4796bb2f",
+    "title": "Rollende Werkstätten: Wie Sabo Industrieanlagen am Laufen hält",
+    "summary": "Die Marienhagener Firma Sabo Armaturen-Service ist ein gefragter Spezialist für Wartung und Reparatur industrieller Armaturen.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl-sabo-armaturen-service-repariert-industrieanlagen-1443628",
+    "published": "Fri, 18 Dec 2026 14:42:36 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T15:17:30.669529",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7238296d2c6a",
+    "title": "Unser täglich Brot: Warum so viele Menschen Weizen nicht vertragen – auch ohne Zöliakie",
+    "summary": "Gummersbach - Der Gesundheitstipp von Dr. med. Jürgen Grunwald, Diabetologe und Adiposiologe aus Gummersbach.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/unser-t--glich-brot--warum-so-viele-menschen-weizen-nicht-vertragen-----auch-ohne-z--liakie-a-141980",
+    "published": "Fri, 18 Dec 2026 14:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T15:17:31.860915",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7017f5a77b44",
+    "title": "VfL Gummersbach: Fan-Geschenke für die Kinderklinik",
+    "summary": "Die Handballer des VfL Gummersbach kamen erneut kurz vor Weihnachten zur Bescherung in die Klinik und überraschten dort Kinder.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/vfl-gummersbach-profis-bringen-geschenke-in-kinderklinik-1443608",
+    "published": "Fri, 18 Dec 2026 14:25:44 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T15:17:30.669617",
+    "feed_kommunen": []
+  },
+  {
     "id": "5ffe764808bf",
     "title": "Autofahrerin fährt nach Zusammenstoß mit Kind weiter",
     "summary": "Wipperfürth – Polizei sucht nach Zeugen nach Unfall mit Neunjährigem.",
@@ -10,6 +103,19 @@
       "wipperfuerth"
     ],
     "fetched": "2026-12-18T14:17:55.483276",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0af3dcfeee0a",
+    "title": "POL-GM: Autofahrerin fährt nach Zusammenstoß mit Kind weiter - Polizei sucht nach Zeugen",
+    "summary": "Wipperfürth (ots) - Bei einem Verkehrsunfall in Wipperfürth ist am Freitagmorgen (18. Dezember) ein neunjähriger Junge aus Wipperfürth leicht verletzt worden. Gegen 7:40 Uhr überquerte der Junge einen Zebrastreifen im Kreuzungsbereich ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6413271",
+    "published": "Fri, 18 Dec 2026 14:05:01 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-18T15:17:30.586659",
     "feed_kommunen": []
   },
   {
