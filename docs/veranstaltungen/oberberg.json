@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "17. Dez 2026",
-    "datum_raw": "2026-12-17T17:30:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
     "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T11:00:00+02:00",
@@ -48,6 +38,16 @@
     "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
     "quelle": "Das Bergische",
     "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "18. Dez 2026",
+    "datum_raw": "2026-12-18T17:30:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "Winterbrunch im Panarbora",
