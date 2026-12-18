@@ -1,5 +1,72 @@
 [
   {
+    "id": "9cabc71d15f2",
+    "title": "Lindengymnasium: Basar beschert große Spendensumme",
+    "summary": "Gummersbach – Beim diesjährigen Lindenbasar kam ein Betrag von über 15.000 Euro zusammen, welcher vier Institutionen und dem Schülerfonds zugutekommt.",
+    "link": "http://www.oberberg-aktuell.de/soziales/lindengymnasium--basar-beschert-gro--e-spendensumme-a-141972",
+    "published": "Fri, 18 Dec 2026 13:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-18T13:17:55.872404",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9a607613f706",
+    "title": "Kurz vor knapp: Absage von Christian Welsch",
+    "summary": "Reichshof – Zum 1. Januar 2027 sollte Christian Welsch die Stelle als Kämmerer der Gemeinde Reichshof antreten – Kündigung vor dem Arbeitsantritt.",
+    "link": "http://www.oberberg-aktuell.de/lokales/kurz-vor-knapp--absage-von-christian-welsch-a-141974",
+    "published": "Fri, 18 Dec 2026 12:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-18T13:17:55.872731",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4d6c94411b36",
+    "title": "müller & klein-Cup: Titelverteidiger doch dabei",
+    "summary": "Nümbrecht – Am kommenden Wochenende beschließt der SSV Homburg-Nümbrecht das Fußballjahr mit seinen Hallenturnieren - Nach einer Absage springt Bergisch Gladbach ein (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/m--ller---klein-cup--vom-sportplatz-in-die-halle-a-141809",
+    "published": "Fri, 18 Dec 2026 12:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T13:17:55.872907",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ffad4b60c24d",
+    "title": "SSV-Reserve wird mit Trio verstärkt",
+    "summary": "Nümbrecht – Die 2. Mannschaft des SSV Homburg-Nümbrecht erhält in der Winterpause Zuwachs.",
+    "link": "http://www.oberberg-aktuell.de/fussball/ssv-reserve-wird-mit-trio-verst--rkt-a-141973",
+    "published": "Fri, 18 Dec 2026 12:36:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T13:17:55.873009",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3d2a958f5572",
+    "title": "Unbekannter spricht Mädchen an",
+    "summary": "Gestern kursierten in sozialen Netzwerken Warnmeldungen, die sich auf das Ansprechen einer Zwölfjährigen in Hückeswagen am vergangenen Donnerstag beziehen. Die oberbergische Polizei ermittel dazu.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/unbekannter-spricht-maedchen-an-IJYZUVNDLSNQ4XASURHDOFGPKA.html",
+    "published": "Fri, 18 Dec 2026 12:14:02 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-18T13:17:51.332802",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
     "id": "2bb988282858",
     "title": "Rebecca Dißmann erobert die nationale Spitze im Ninja-Sport",
     "summary": "Marienheide – Deutsche Meisterin bei den Frauen, zweifache EM-Bronzemedaillengewinnerin und zweitbeste Frau bei Ninja Warrior Germany.",
@@ -1456,19 +1523,6 @@
       "wiehl"
     ],
     "fetched": "2026-12-16T10:17:33.564813",
-    "feed_kommunen": []
-  },
-  {
-    "id": "0c5e7d858611",
-    "title": "müller & klein-Cup: Vom Sportplatz in die Halle",
-    "summary": "Nümbrecht – Am kommenden Wochenende beschließt der SSV Homburg-Nümbrecht das Fußballjahr mit seinen Hallenturnieren.",
-    "link": "http://www.oberberg-aktuell.de/fussball/m--ller---klein-cup--vom-sportplatz-in-die-halle-a-141809",
-    "published": "Wed, 16 Dec 2026 09:00:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "nuembrecht"
-    ],
-    "fetched": "2026-12-16T09:17:26.510959",
     "feed_kommunen": []
   },
   {

@@ -1,5 +1,31 @@
 [
   {
+    "id": "4d6c94411b36",
+    "title": "müller & klein-Cup: Titelverteidiger doch dabei",
+    "summary": "Nümbrecht – Am kommenden Wochenende beschließt der SSV Homburg-Nümbrecht das Fußballjahr mit seinen Hallenturnieren - Nach einer Absage springt Bergisch Gladbach ein (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/fussball/m--ller---klein-cup--vom-sportplatz-in-die-halle-a-141809",
+    "published": "Fri, 18 Dec 2026 12:45:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T13:17:55.872907",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ffad4b60c24d",
+    "title": "SSV-Reserve wird mit Trio verstärkt",
+    "summary": "Nümbrecht – Die 2. Mannschaft des SSV Homburg-Nümbrecht erhält in der Winterpause Zuwachs.",
+    "link": "http://www.oberberg-aktuell.de/fussball/ssv-reserve-wird-mit-trio-verst--rkt-a-141973",
+    "published": "Fri, 18 Dec 2026 12:36:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-18T13:17:55.873009",
+    "feed_kommunen": []
+  },
+  {
     "id": "f7ced821d7c9",
     "title": "Nümbrecht: Kabarett-Abo 2027 vereint vier Bühnenprogramme",
     "summary": "Vier Bühnenprogramme bietet das Kabarett-Abo 2027 in Nümbrecht mit Jess Jochimsen, Lioba Albus, Philipp Weber und Inka Meyer ab 89 Euro.",
@@ -136,19 +162,6 @@
     "feed_kommunen": [
       "nuembrecht"
     ]
-  },
-  {
-    "id": "0c5e7d858611",
-    "title": "müller & klein-Cup: Vom Sportplatz in die Halle",
-    "summary": "Nümbrecht – Am kommenden Wochenende beschließt der SSV Homburg-Nümbrecht das Fußballjahr mit seinen Hallenturnieren.",
-    "link": "http://www.oberberg-aktuell.de/fussball/m--ller---klein-cup--vom-sportplatz-in-die-halle-a-141809",
-    "published": "Wed, 16 Dec 2026 09:00:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "nuembrecht"
-    ],
-    "fetched": "2026-12-16T09:17:26.510959",
-    "feed_kommunen": []
   },
   {
     "id": "38ab0e3f9f7a",

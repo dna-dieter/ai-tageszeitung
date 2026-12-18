@@ -1199,6 +1199,17 @@
     "teaser": "16:30 bis 18 Uhr · Bunt, bunter, Buttons: Basteln in der Stadtteilbibliothek Porz."
   },
   {
+    "titel": "Bestrafen wir die Falschen? Kriminalität zwischen Mangel und Macht",
+    "datum": "21. Jan 2027",
+    "datum_raw": "2027-01-21T00:00:00",
+    "datum_bis": "",
+    "ort": "Kölner VHS-Forum im Museum am Neumarkt, Altstadt/Süd",
+    "preis": "Kostenfrei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41885/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "18:30 bis 20 Uhr · Gespräch mit Anne Brorhilker, Gina Wollinger und Nicole Bögelein."
+  },
+  {
     "titel": "Nippeser Strickmamsellcher",
     "datum": "22. Jan 2027",
     "datum_raw": "2027-01-22T00:00:00",
@@ -1362,6 +1373,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41787/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 17 Uhr · Vorlesen und Basteln für Kinder von 4 bis 6 Jahren in der Stadtteilbibliothek Chorweiler."
+  },
+  {
+    "titel": "Wie geht es weiter mit dem Gazastreifen?",
+    "datum": "26. Jan 2027",
+    "datum_raw": "2027-01-26T00:00:00",
+    "datum_bis": "",
+    "ort": "VHS-Studienhaus am Neumarkt, Altstadt/Süd",
+    "preis": "7 Euro",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41886/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "20 bis 21:30 Uhr · Vortrag mit Diskussion zu aktuellen Entwicklungen, den wichtigsten Akteuren und möglichen Szenarien"
   },
   {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
