@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Nachts im Museum",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T17:00:00+01:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "http://www.schloss-homburg.de/cms200schloss/veranstaltung/374160/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Wenn es draußen dunkel wird schalten wir die Taschenlampen an und gehen auf Entdeckungstour durchs dunkle Schloss und die große PLAYMOBIL Ausstellung. Warum waren die Betten früher eigentlich so klein? Ist es gemütlich i"
-  },
-  {
     "titel": "Manufaktur Winterland",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T17:30:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Jörg Runge - der Mann, den viele seit Jahren als die beliebte Kultfigur „Dä Tuppes vum Land“ aus dem rheinischen Karneval kennen, präsentiert eine weitere Facette seines künstlerischen Schaffens. Humorvoll, pointiert und"
+  },
+  {
+    "titel": "Kreativ am Abend - Schachteln bauen mit Eva Schönefeld",
+    "datum": "16. Apr 2027",
+    "datum_raw": "2027-04-16T18:00:00+02:00",
+    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
+    "preis": "ab 22 €",
+    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/14844?date_id=93941",
+    "quelle": "Das Bergische",
+    "teaser": "Entwerfe in entspannter Atmosphäre gemeinsam mit Eva Schönefeld Deine persönlichen Schatullen und Schachteln und verziere sie aus einer Auswahl an schönen Papieren und anderen Materialien.Kosten: 22,50 € inkl. Eintritt u"
   }
 ]
