@@ -342,6 +342,17 @@
   },
   {
     "titel": "Köln hört zu!",
+    "datum": "28. Dez 2026",
+    "datum_raw": "2026-12-28T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41891/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "15 bis 16 Uhr · Das Projekt Zuhören draußen im Interim der Zentralbibliothek."
+  },
+  {
+    "titel": "Köln hört zu!",
     "datum": "29. Dez 2026",
     "datum_raw": "2026-12-29T00:00:00",
     "datum_bis": "",
@@ -383,6 +394,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41679/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "11:30 bis 12 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Ben und die Energie",
+    "datum": "3. Jan 2027",
+    "datum_raw": "2027-01-03T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41884/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "15 bis 16 Uhr · Eine Mitmach-Lesung für Kinder ab 8 Jahren. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
   },
   {
     "titel": "Vorgärten Afrikaviertel in Köln-Nippes",
@@ -506,17 +528,6 @@
     "teaser": "11 bis 12:30 Uhr · Jeden Donnerstag außerhalb der Ferien trifft sich der Chor Kanti – im Interim der Zentralbibliothek."
   },
   {
-    "titel": "Storytime at the Library",
-    "datum": "7. Jan 2027",
-    "datum_raw": "2027-01-07T00:00:00",
-    "datum_bis": "",
-    "ort": "Stadtteilbibliothek Sülz, Sülz",
-    "preis": "Die Teilnahme ist kostenlos. Attendance is free of charge.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41684/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15:30 bis 16 Uhr · Bilderbuchgeschichten auf Englisch für Kinder ab 3 Jahren in der Stadtteilbibliothek Sülz. Picture Books for children aged 3 and older in the district library Sülz."
-  },
-  {
     "titel": "Hand in Hand",
     "datum": "7. Jan 2027",
     "datum_raw": "2027-01-07T00:00:00",
@@ -537,6 +548,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41725/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 18 Uhr · Stricken und Häkeln – in der Stadtteilbibliothek Chorweiler."
+  },
+  {
+    "titel": "Storytime at the Library",
+    "datum": "7. Jan 2027",
+    "datum_raw": "2027-01-07T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Sülz, Sülz",
+    "preis": "Die Teilnahme ist kostenlos. Attendance is free of charge.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41684/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "16:30 bis 17 Uhr · Bilderbuchgeschichten auf Englisch für Kinder ab 3 Jahren in der Stadtteilbibliothek Sülz. Picture Books for children aged 3 and older in the district library Sülz."
   },
   {
     "titel": "Vorlesen mit dem Kamishibai – Erzähltheater",
@@ -724,6 +746,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41664/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Ein Ritter namens Rost – Blech und Schwefel",
+    "datum": "10. Jan 2027",
+    "datum_raw": "2027-01-10T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41887/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "15 bis 16 Uhr · Erfolgsautor Jörg Hilbert präsentiert sein neuestes Buch. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
   },
   {
     "titel": "AIS.chat im Schulalltag für Schulen der Primarstufe",
@@ -1010,6 +1043,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41665/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Olympia träumt von Olympia",
+    "datum": "17. Jan 2027",
+    "datum_raw": "2027-01-17T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41888/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "15 bis 16 Uhr · Eine bewegte Kinderlesung mit Ex-Leistungssportlerin Victoria von Eynatten. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
   },
   {
     "titel": "Einführung für Schulen in die Anwendung Edumaps",
@@ -1331,6 +1375,17 @@
     "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
   },
   {
+    "titel": "Wörterwunder! Sätzezunder!",
+    "datum": "24. Jan 2027",
+    "datum_raw": "2027-01-24T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41889/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "15 bis 16 Uhr · Mitmach-Lesung mit Klara Zimtschnecke. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
+  },
+  {
     "titel": "Edumaps in der Praxis – Offene Sprechstunde für Schulen",
     "datum": "25. Jan 2027",
     "datum_raw": "2027-01-25T00:00:00",
@@ -1571,6 +1626,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41683/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "11:30 bis 12 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Offener Puzzle-Treff",
+    "datum": "31. Jan 2027",
+    "datum_raw": "2027-01-31T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41890/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "14 bis 17 Uhr · Puzzeln für alle mit dem Puzzleverein Deutschland e. V. im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
   },
   {
     "titel": "MINT-Workshop am Sonntag",
