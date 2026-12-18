@@ -1,5 +1,61 @@
 [
   {
+    "id": "b7a96726a809",
+    "title": "Weihnachtsgruß des Bürgermeisters",
+    "summary": "Liebe Morsbacherinnen und Morsbacher, in unseren Straßen und Dörfern leuchten die Weihnachtslichter, und das Jahr geht langsam zu Ende. Noch gibt es manches vorzubereiten und zu erledigen. Zugleich wächst bei vielen die Vorfreude auf die Feiertage – auf ein Wiedersehen mit vertrauten Menschen, auf gemeinsame Stunden und auf etwas Ruhe nach einem anstrengendem Jahr. Jede […] The post Weihnachtsgruß",
+    "link": "https://www.morsbach.de/blog/homepage/weihnachtsgruss-des-buergermeisters/",
+    "published": "Fri, 18 Dec 2026 07:00:26 +0000",
+    "source": "Gemeinde Morsbach (offiziell)",
+    "kommunen": [
+      "morsbach"
+    ],
+    "fetched": "2026-12-18T08:18:04.157924",
+    "feed_kommunen": [
+      "morsbach"
+    ]
+  },
+  {
+    "id": "1f4d98d0cbd2",
+    "title": "Biggesee",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/biggesee---------a-141875",
+    "published": "Fri, 18 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-18T08:17:58.905379",
+    "feed_kommunen": []
+  },
+  {
+    "id": "2dc5929c5b6f",
+    "title": "(Update 2) Waffenbehörde Oberberg: Polizei nennt 216 Widerrufe",
+    "summary": "Update: Die Kreispolizeibehörde antwortet auf die Vorwürfe der Sportschützen Reichshof und nennt 216 widerrufene Waffenerlaubnisse im Jahr 2026.",
+    "link": "https://www.news-on-tour.de/348851/waffenbehoerde-oberberg-sportschuetzen/",
+    "published": "Fri, 18 Dec 2026 06:49:12 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-18T08:17:53.405131",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d4ffb9e6d964",
+    "title": "Heimische Geschenkideen",
+    "summary": "Handbemalte Kugel, Panorama-Teelicht, Pralinen und Himmelstee: In Radevormwald gibt es eine Vielzahl an hübschen Präsenten mit Ortsbezug, die für Freude sorgen.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/heimische-geschenkideen-EPC7Z3BEPWSX224YUIRQFW7WVQ.html",
+    "published": "Fri, 18 Dec 2026 07:35:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-18T08:17:54.490908",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "a11f5fa25ae3",
     "title": "Marienheide: Auto überschlägt sich auf der Leppestraße – Straße voll gesperrt",
     "summary": "In Marienheide hat sich auf der Leppestraße an der Einmündung der Schlossstraße ein Auto überschlagen. Die Leppestraße ist voll gesperrt.",
@@ -681,19 +737,6 @@
     "feed_kommunen": [
       "radevormwald"
     ]
-  },
-  {
-    "id": "3ea65063a800",
-    "title": "Oberberg: Sportschützen kritisieren Waffenbehörde",
-    "summary": "Die Sportschützen Reichshof erheben Vorwürfe gegen die oberbergische Waffenbehörde und fordern eine unabhängige Überprüfung der Maßnahmen.",
-    "link": "https://www.news-on-tour.de/348851/waffenbehoerde-oberberg-sportschuetzen/",
-    "published": "Thu, 17 Dec 2026 05:13:22 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "reichshof"
-    ],
-    "fetched": "2026-12-17T06:18:01.791397",
-    "feed_kommunen": []
   },
   {
     "id": "11077fe5a8ad",

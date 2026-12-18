@@ -1,5 +1,18 @@
 [
   {
+    "id": "2dc5929c5b6f",
+    "title": "(Update 2) Waffenbehörde Oberberg: Polizei nennt 216 Widerrufe",
+    "summary": "Update: Die Kreispolizeibehörde antwortet auf die Vorwürfe der Sportschützen Reichshof und nennt 216 widerrufene Waffenerlaubnisse im Jahr 2026.",
+    "link": "https://www.news-on-tour.de/348851/waffenbehoerde-oberberg-sportschuetzen/",
+    "published": "Fri, 18 Dec 2026 06:49:12 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-18T08:17:53.405131",
+    "feed_kommunen": []
+  },
+  {
     "id": "368a5ff5e457",
     "title": "Reichshof: Nordic-Walking-Touren enden nach 15 Jahren",
     "summary": "Nordic-Walking in Reichshof: Christa Grolms und Erika Krämer bieten ihre Touren nach 15 Jahren ab 2027 aus Altersgründen nicht mehr an.",
@@ -10,19 +23,6 @@
       "reichshof"
     ],
     "fetched": "2026-12-17T16:17:51.818366",
-    "feed_kommunen": []
-  },
-  {
-    "id": "3ea65063a800",
-    "title": "Oberberg: Sportschützen kritisieren Waffenbehörde",
-    "summary": "Die Sportschützen Reichshof erheben Vorwürfe gegen die oberbergische Waffenbehörde und fordern eine unabhängige Überprüfung der Maßnahmen.",
-    "link": "https://www.news-on-tour.de/348851/waffenbehoerde-oberberg-sportschuetzen/",
-    "published": "Thu, 17 Dec 2026 05:13:22 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "reichshof"
-    ],
-    "fetched": "2026-12-17T06:18:01.791397",
     "feed_kommunen": []
   },
   {
