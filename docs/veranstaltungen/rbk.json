@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T17:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
-    "titel": "Glühweinfest in Odenthal-Holz",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T17:00:00+01:00",
-    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
-    "quelle": "Das Bergische",
-    "teaser": "Auch in diesem Jahr gibt es im überdachten Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "18. Dez 2026",
     "datum_raw": "2026-12-18T19:00:00+01:00",
@@ -38,6 +18,16 @@
     "link": "https://www.weihnachtsmarkt-bergischgladbach.de/",
     "quelle": "Das Bergische",
     "teaser": "Der Weihnachtsmarkt in Bergisch Gladbach zentral auf dem Konrad-Adenauer-Platz gehört zu den größten im Rheinisch-Bergischen Kreis. Obwohl viele sagen: „Das ist doch jedes Jahr das Gleiche!“ stimmt es in gewisser Weise, "
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T11:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "Zanders Zauber 2026",
@@ -88,6 +78,16 @@
     "link": "https://weihnachtsmarkt-burscheid.de/",
     "quelle": "Das Bergische",
     "teaser": "Glühwein, frische Quarkbällchen, heiße Rostbratwurst, knisterndes Feuer und der Duft von Tannengrün. Tief einatmen und bei weihnachtlicher Atmosphäre Schlürfen, schlemmen und abschalten. Freut Euch auf ausgewählte Ausste"
+  },
+  {
+    "titel": "Glühweinfest in Odenthal-Holz",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T16:00:00+01:00",
+    "ort": "Restaurant Cramer Stuben, Bergstraße 165, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.facebook.com/events/1145594298046900/1145594301380233/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
+    "quelle": "Das Bergische",
+    "teaser": "Auch in diesem Jahr gibt es im überdachten Biergarten der Gaststätte Cramer Stuben wieder ein gemütliches Glühweinfest. Es gibt leckeren Glühwein, heißen Kakao, Bratwürste vom Grill und viele weitere Köstlichkeiten."
   },
   {
     "titel": "GLÜHWEIN-Wanderung",
