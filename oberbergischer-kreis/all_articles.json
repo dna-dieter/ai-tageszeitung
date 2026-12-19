@@ -1,5 +1,18 @@
 [
   {
+    "id": "20a68dea09ba",
+    "title": "Oberberg: OVAG-Busse an Feiertagen – an Heiligabend entfallen Fahrten ab 18 Uhr",
+    "summary": "Feiertage bei der OVAG: An Heiligabend und Silvester fahren die Busse in Oberberg nach Samstagsfahrplan, ab 18 bzw. 22 Uhr entfallen Fahrten.",
+    "link": "https://www.news-on-tour.de/349190/oberberg-ovag-feiertage/",
+    "published": "Sat, 19 Dec 2026 17:43:02 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-19T19:17:29.370319",
+    "feed_kommunen": []
+  },
+  {
     "id": "a6ad98fa99d4",
     "title": "Gummersbach & Marienheide: Gleisarbeiten ab 21. Dezember – nachts droht Lärm",
     "summary": "Gleisarbeiten zwischen Marienheide und Gummersbach: In höchstens drei Nächten von Montag, 21., bis Donnerstag, 24. Dezember, ist in Däinghausen nachts Lärm möglich.",
@@ -60,7 +73,8 @@
     "published": "Sat, 19 Dec 2026 17:07:51 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
-      "gummersbach"
+      "gummersbach",
+      "bergneustadt"
     ],
     "fetched": "2026-12-19T18:17:42.713693",
     "feed_kommunen": []
