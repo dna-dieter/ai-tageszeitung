@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Manufaktur Winterland",
-    "datum": "18. Dez 2026",
-    "datum_raw": "2026-12-18T17:30:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
     "titel": "Winterbrunch im Panarbora",
     "datum": "19. Dez 2026",
     "datum_raw": "2026-12-19T10:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Rund um das Burghaus in Bielstein findet wieder traditionell am vierten Adventswochenende der Weihnachtsmarkt - bei weihnachtlicher Live-Musik, kulinarisch-vielfältigem Angebot sowie Handwerklichem und mehr in den urigen"
+  },
+  {
+    "titel": "Manufaktur Winterland",
+    "datum": "19. Dez 2026",
+    "datum_raw": "2026-12-19T15:00:00+01:00",
+    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
+    "quelle": "Das Bergische",
+    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
   },
   {
     "titel": "SSV Weihnachtsmarkt",
