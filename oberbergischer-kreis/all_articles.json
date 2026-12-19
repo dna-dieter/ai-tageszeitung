@@ -1,5 +1,84 @@
 [
   {
+    "id": "a6ad98fa99d4",
+    "title": "Gummersbach & Marienheide: Gleisarbeiten ab 21. Dezember – nachts droht Lärm",
+    "summary": "Gleisarbeiten zwischen Marienheide und Gummersbach: In höchstens drei Nächten von Montag, 21., bis Donnerstag, 24. Dezember, ist in Däinghausen nachts Lärm möglich.",
+    "link": "https://www.news-on-tour.de/349180/laerm-gummersbach-gleisarbeiten/",
+    "published": "Sat, 19 Dec 2026 17:17:04 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach",
+      "marienheide"
+    ],
+    "fetched": "2026-12-19T18:17:42.713203",
+    "feed_kommunen": []
+  },
+  {
+    "id": "efa7d8d30e78",
+    "title": "Lindlar: ABO Energy verkauft Windpark am Vogelberg an Infrastrukturfonds",
+    "summary": "ABO Energy hat den Windpark am Lindlarer Vogelberg an einen Infrastrukturfonds verkauft; die drei Windräder sollen Ende 2027 ans Netz gehen.",
+    "link": "https://www.news-on-tour.de/349177/lindlar-windpark-vogelberg/",
+    "published": "Sat, 19 Dec 2026 17:17:02 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-19T18:17:42.713332",
+    "feed_kommunen": []
+  },
+  {
+    "id": "883bd65408d5",
+    "title": "Waldbröl: Spender packen rund 800 Weihnachtskisten – Wildgulasch für Tafelgäste",
+    "summary": "Rund 800 Weihnachtskisten haben Spender für die Tafel Oberberg-Süd gepackt – in Waldbröl gab es zur Ausgabe Wildgulasch von Hase bis Mufflon.",
+    "link": "https://www.news-on-tour.de/349178/waldbroel-weihnachtskisten-tafel/",
+    "published": "Sat, 19 Dec 2026 17:17:00 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-19T18:17:42.713458",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bdc6535dba77",
+    "title": "Gummersbach: IG Metall begrüßt Tarifergebnis bei Kind & Co. nach sechs Jahren",
+    "summary": "Tarifergebnis bei Kind & Co. nach sechs Jahren: Die Delegierten der IG Metall in Gummersbach freuten sich – und kritisierten die Rentenpläne.",
+    "link": "https://www.news-on-tour.de/349179/gummersbach-tarifergebnis-kind-co/",
+    "published": "Sat, 19 Dec 2026 17:16:55 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-19T18:17:42.713583",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cc97e7875c02",
+    "title": "Gummersbach: Friedhofsgebühren 2027 – Gräber teurer, Sargbeisetzung günstiger",
+    "summary": "Ab 1. Januar 2027 gelten in Gummersbach neue Friedhofsgebühren: Grabstätten werden teurer, Sargbeisetzungen und Umbettungen günstiger.",
+    "link": "https://www.news-on-tour.de/349175/gummersbach-friedhofsgebuehren-nachtrag/",
+    "published": "Sat, 19 Dec 2026 17:07:51 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-19T18:17:42.713693",
+    "feed_kommunen": []
+  },
+  {
+    "id": "42ef067ef0ff",
+    "title": "Gummersbach: VfL-Profis besuchten Kinderklinik – Fans spendeten Geschenke",
+    "summary": "Beim Weihnachtsbesuch in der Kinderklinik in Gummersbach brachten vier VfL-Handballer und Maskottchen Gummi den Kindern Geschenke der Fans mit.",
+    "link": "https://www.news-on-tour.de/349176/gummersbach-kinderklinik-vfl/",
+    "published": "Sat, 19 Dec 2026 17:05:23 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-19T18:17:42.713803",
+    "feed_kommunen": []
+  },
+  {
     "id": "cb686944700c",
     "title": "Radevormwald: SPD kritisiert rechte Aufkleber auf seiner Schaufensterscheibe Dritter Weg Nazi Nationalsozialismus",
     "summary": "Auf das Glas mitten über dem Plakat mit dem Gesicht der Landtagskandidatin für Rade und Remscheid, Christine Krupp, haben Unbekannte das Symbol einer rechtsextremen Splitterpartei geklebt. So reagiert die SPD darauf.",
@@ -22,7 +101,7 @@
     "published": "Sat, 19 Dec 2026 15:29:31 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
-      "kreisweite-nachrichten"
+      "bergneustadt"
     ],
     "fetched": "2026-12-19T17:17:48.620006",
     "feed_kommunen": []
