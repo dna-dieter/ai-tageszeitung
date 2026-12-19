@@ -1,15 +1,5 @@
 [
   {
-    "titel": "SSV Weihnachtsmarkt",
-    "datum": "19. Dez 2026",
-    "datum_raw": "2026-12-19T18:00:00+01:00",
-    "ort": "Weller Ranch, Welper Siefen 1, 51580 Reichshof",
-    "preis": "",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Weihnachstmarkt, verschiedene Essensstände sowie Getränkestände mit Glühwein. Auch findet jeweils eine Tombola mit tollen Preisen statt."
-  },
-  {
     "titel": "Winterbrunch im Panarbora",
     "datum": "20. Dez 2026",
     "datum_raw": "2026-12-20T10:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/14844?date_id=93941",
     "quelle": "Das Bergische",
     "teaser": "Entwerfe in entspannter Atmosphäre gemeinsam mit Eva Schönefeld Deine persönlichen Schatullen und Schachteln und verziere sie aus einer Auswahl an schönen Papieren und anderen Materialien.Kosten: 22,50 € inkl. Eintritt u"
+  },
+  {
+    "titel": "80s/90s Flashback Musikvideoparty in der PM1, Homburger Papiermühle!",
+    "datum": "17. Apr 2027",
+    "datum_raw": "2027-04-17T19:00:00+02:00",
+    "ort": "Homburger Papiermühle, PM1, Homburger Papiermühle 1, 51588 Nümbrecht",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Die 80’s/90s Flashback Rock ‘n Pop Party führt euch auf einer musikalischen Reise zurück in die revolutionären 80er und 90er Jahre. Euch erwarten 100% Musik- und Video-Clips zu den typischen Hits und zeitlosen Klassikern"
   }
 ]
