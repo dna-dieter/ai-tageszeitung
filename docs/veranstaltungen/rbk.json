@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Öffentliche Führung \"Papier – vom Handwerk zum Massenprodukt\"",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T14:00:00+01:00",
-    "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
-    "preis": "ab 6 €",
-    "link": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/programm/veranstaltungskalender/",
-    "quelle": "Das Bergische",
-    "teaser": "Bei dieser Führung geht es um die Herstellung und den Gebrauch von Papier früher und heute. Highlight des Rundgangs ist die Vorführung der Labor-Papiermaschine. Die Teilnehmenden erfahren, wie Papier in Vergangenheit und"
-  },
-  {
     "titel": "Glühweinfest in Odenthal-Holz",
     "datum": "20. Dez 2026",
     "datum_raw": "2026-12-20T16:00:00+01:00",
@@ -328,6 +318,16 @@
     "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/#termine",
     "quelle": "Das Bergische",
     "teaser": "Nach der eindrucksvollen sechswöchigen Spielzeit des Cirque Buffon entfaltet das Spiegelzelt Altenberg weiterhin seinen besonderen Zauber. Der feine Hauch internationalen Zirkusflairs verbindet sich nun mit kulinarischem"
+  },
+  {
+    "titel": "Öffentliche Führung \"Papier – vom Handwerk zum Massenprodukt\"",
+    "datum": "17. Jan 2027",
+    "datum_raw": "2027-01-17T14:00:00+01:00",
+    "ort": "LVR-Industriemuseum Papiermühle Alte Dombach, Alte Dombach 1 (an der Kürtener Str.), 51465 Bergisch Gladbach",
+    "preis": "ab 6 €",
+    "link": "https://www.lvr.de/industriemuseum/papiermuehle-alte-dombach/programm/veranstaltungskalender/",
+    "quelle": "Das Bergische",
+    "teaser": "Bei dieser Führung geht es um die Herstellung und den Gebrauch von Papier früher und heute. Highlight des Rundgangs ist die Vorführung der Labor-Papiermaschine. Die Teilnehmenden erfahren, wie Papier in Vergangenheit und"
   },
   {
     "titel": "READING PARTY – Bücher, Wein & gemütliche Stunden",
