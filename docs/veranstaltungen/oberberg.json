@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Winterdorf Gummersbach",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T12:00:00+01:00",
-    "ort": "Steinmüllerallee, 51643 Gummersbach",
-    "preis": "",
-    "link": "http://www.winterdorf-gummersbach.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
-  },
-  {
-    "titel": "Manufaktur Winterland",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T12:00:00+01:00",
-    "ort": "ManuFaktur - Das Restaurant, Hauptstraße 42, 51588 Nümbrecht",
-    "preis": "",
-    "link": "https://manufaktur-das-restaurant.de/winterland-weihnachtsmarkt-nuembrecht/",
-    "quelle": "Das Bergische",
-    "teaser": "Endlich ist es soweit! Das ManuFaktur Winterland ist zurück! Der kleine aber feine Weihnachtsmarkt in Nümbrecht ist wieder da! Es gibt heißen Glühwein, Punsch und Hot Aperol zum Wärmen. Bei gemütlicher Atmosphäre läuten "
-  },
-  {
     "titel": "Oberberg singt",
     "datum": "20. Dez 2026",
     "datum_raw": "2026-12-20T16:00:00+01:00",
@@ -28,6 +8,16 @@
     "link": "http://www.oberbergsingt.de/",
     "quelle": "Das Bergische",
     "teaser": "Wenn deine Stimme auf Gänsehaut trifft, ist es wieder so weit: Oberberg singt! Tauch in ein weihnachtliches Mitsing-Erlebnis voller Musik, Kreativität und Emotionen ein. Gönn dir eine vorweihnachtliche Auszeit: mit besin"
+  },
+  {
+    "titel": "Winterdorf Gummersbach",
+    "datum": "21. Dez 2026",
+    "datum_raw": "2026-12-21T12:00:00+01:00",
+    "ort": "Steinmüllerallee, 51643 Gummersbach",
+    "preis": "",
+    "link": "http://www.winterdorf-gummersbach.de/",
+    "quelle": "Das Bergische",
+    "teaser": "Seid zu Gast in unserer unnachahmlichen Weihnachtswelt und genieße eine Stimmung wie sie es früher und nicht nur im Märchen einmal gab. Vom 12.11.26 bis zum 23.12.26 tauchen wir das Herz der Gummersbacher Steinmülleralle"
   },
   {
     "titel": "Traditionelles Glühweinkonzert mit der Engelsbläser Oldtime Jazzband in Engelskirchen",
