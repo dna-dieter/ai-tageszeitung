@@ -1,71 +1,5 @@
 [
   {
-    "titel": "MINT-Workshop am Sonntag",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Veranstaltung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41543/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
-  },
-  {
-    "titel": "Fang den Bösen!",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Teilnahme ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41420/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "15 bis 16 Uhr · Krimiratespiel für Kinder im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
-  },
-  {
-    "titel": "Sternengasse in Köln-Altstadt/Süd",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "21. Dez 2026",
-    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
-  },
-  {
-    "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "30. Dez 2026",
-    "ort": "Ebertplatz, Neustadt/Nord",
-    "preis": "",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
-  },
-  {
-    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "6. Jan 2027",
-    "ort": "Sankt Gertrud, Neustadt/Nord",
-    "preis": "Eintritt ist frei",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
-  },
-  {
-    "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T00:00:00",
-    "datum_bis": "4. Apr 2027",
-    "ort": "Skulpturenpark Köln, Neustadt/Nord",
-    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
-  },
-  {
     "titel": "Köln hört zu!",
     "datum": "21. Dez 2026",
     "datum_raw": "2026-12-21T00:00:00",
@@ -75,6 +9,50 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41816/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "15 bis 16 Uhr · Das Projekt Zuhören draußen im Interim der Zentralbibliothek."
+  },
+  {
+    "titel": "Sternengasse in Köln-Altstadt/Süd",
+    "datum": "21. Dez 2026",
+    "datum_raw": "2026-12-21T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtplanungsamt – Öffentlichkeitsbeteiligung, Deutz",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41714/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Montag bis Donnerstag, 9 bis 15 Uhr, Freitag, 9 bis 13 Uhr. · Informieren Sie sich über die Planung und geben Sie eine Stellungnahme ab."
+  },
+  {
+    "titel": "Winterprogramm Ebertplatz 2026",
+    "datum": "21. Dez 2026",
+    "datum_raw": "2026-12-21T00:00:00",
+    "datum_bis": "30. Dez 2026",
+    "ort": "Ebertplatz, Neustadt/Nord",
+    "preis": "",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41754/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Auch dieses Jahr bieten wir Ihnen ein vielfältiges Winterprogramm auf dem Ebertplatz"
+  },
+  {
+    "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
+    "datum": "21. Dez 2026",
+    "datum_raw": "2026-12-21T00:00:00",
+    "datum_bis": "6. Jan 2027",
+    "ort": "Sankt Gertrud, Neustadt/Nord",
+    "preis": "Eintritt ist frei",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41806/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Donnerstags bis Sonntags: 10 bis 18 Uhr · Großformatige Fotoausstellung macht Casa Batlló in Köln erlebbar"
+  },
+  {
+    "titel": "Führung durch den Skulpturenpark Köln",
+    "datum": "21. Dez 2026",
+    "datum_raw": "2026-12-21T00:00:00",
+    "datum_bis": "4. Apr 2027",
+    "ort": "Skulpturenpark Köln, Neustadt/Nord",
+    "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/39535/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Jeden ersten Sonntag im Monat von 15 bis 16 Uhr · Im Skulpturenpark zeigen wir eine große Bandbreite moderner zeitgenössischer Außenskulpturen unter freiem Himmel."
   },
   {
     "titel": "Spieletester*innen",
