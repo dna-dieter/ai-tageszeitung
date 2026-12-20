@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Winterbrunch im Panarbora",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T10:00:00+01:00",
-    "ort": "Baumwipfelpfad Panarbora, Nutscheidstr. 1, 51545 Waldbröl",
-    "preis": "ab 30 €",
-    "link": "https://panarbora.de/feiern-in-panarbora",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 08. November bis 20. Dezember 2026 findet jeden Samstag und Sonntag von 10:00 bis 14:00 Uhr ein beliebter Winterbrunch im Panarbora statt. Verbringe einen entspannten Morgen in gemütlicher Atmosphäre und genieße ein "
-  },
-  {
     "titel": "Bielsteiner Weihnachtsmarkt rund um die Burg",
     "datum": "20. Dez 2026",
     "datum_raw": "2026-12-20T11:00:00+01:00",
@@ -18,16 +8,6 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Rund um das Burghaus in Bielstein findet wieder traditionell am vierten Adventswochenende der Weihnachtsmarkt - bei weihnachtlicher Live-Musik, kulinarisch-vielfältigem Angebot sowie Handwerklichem und mehr in den urigen"
-  },
-  {
-    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
-    "datum": "20. Dez 2026",
-    "datum_raw": "2026-12-20T11:00:00+02:00",
-    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
-    "preis": "ab 6 €",
-    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
-    "quelle": "Das Bergische",
-    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
     "titel": "Winterdorf Gummersbach",
@@ -68,6 +48,16 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Das inzwischen zur Tradition gewordene Glühweinkonzert der Engelsbläser Oldtime Jazzband unter Leitung von Oskar Kliewe findet in diesem Jahr am Montag, den 21.12.26 um 19.00 Uhr statt. Das Konzert findet, wie letztes Ja"
+  },
+  {
+    "titel": "Geschichte(n) erleben 2  auf Schloss Homburg  PLAYMOBIL Diorama Artist Oliver Schaffer",
+    "datum": "22. Dez 2026",
+    "datum_raw": "2026-12-22T11:00:00+02:00",
+    "ort": "Museum und Forum Schloss Homburg - Tradition und Moderne, Schloss Homburg 1, 51588 Nümbrecht",
+    "preis": "ab 6 €",
+    "link": "https://www.schloss-homburg.de/cms200schloss/museum/sonderausstellungen/vorschau/index.shtml.de",
+    "quelle": "Das Bergische",
+    "teaser": "Kleine Figuren erzählen große Geschichten! Das 100-jährige Jubiläum des Museums auf Schloss Homburg wird mit einer großen Sonderausstellung gefeiert. In faszinierenden Miniaturwelten werden regionale Geschichte und Gesch"
   },
   {
     "titel": "Südafrikanische Weihnachtsklänge in Bierenbachtal",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Die 80’s/90s Flashback Rock ‘n Pop Party führt euch auf einer musikalischen Reise zurück in die revolutionären 80er und 90er Jahre. Euch erwarten 100% Musik- und Video-Clips zu den typischen Hits und zeitlosen Klassikern"
+  },
+  {
+    "titel": "Energie! Spürnasen-Rallye für Familien",
+    "datum": "18. Apr 2027",
+    "datum_raw": "2027-04-18T11:00:00+02:00",
+    "ort": "LVR-Industriemuseum Kraftwerk Ermen & Engels, Engels-Platz 2, 51766 Engelskirchen",
+    "preis": "ab 6 €",
+    "link": "https://www.shop.industriemuseum.lvr.de/#/product/event/16467?date_id=94388",
+    "quelle": "Das Bergische",
+    "teaser": "Große und kleine Detektiv*innen sind Strom und Energie bei einer Rallye durch das Kraftwerk auf der Spur. Wie kann Energie erzeugt werden und was passiert mit dem Wasser, wenn die Temperatur steigt? An verschiedenen Stat"
   }
 ]
