@@ -1,5 +1,31 @@
 [
   {
+    "id": "87d159b5cc57",
+    "title": "Auf den Gala-Auftritt folgt der Stimmungskiller",
+    "summary": "Gummersbach – 50 Minuten lang sieht Gelpe/Strombach im Topspiel der Handball-Regionalliga gegen Korschenbroich wie der sichere Sieger aus, muss sich dann aber mit einem Punkt begnügen.",
+    "link": "http://www.oberberg-aktuell.de/handball/hbrl---------a-142038",
+    "published": "Sun, 20 Dec 2026 02:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-20T03:20:59.654849",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ed06f1353d1b",
+    "title": "Bergneustadt: Turmblasen – Juri Eckhoff kraxelt in den Zwiebelturm (mit Video)",
+    "summary": "Unser Video zeigt den halsbrecherischen Weg durch den Zwiebelturm, aus dessen Laterne Juri Eckhoff beim Turmblasen in Bergneustadt Trompete spielte.",
+    "link": "https://www.news-on-tour.de/349201/bergneustadt-turmblasen-2026/",
+    "published": "Sun, 20 Dec 2026 01:28:58 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-20T03:20:53.584491",
+    "feed_kommunen": []
+  },
+  {
     "id": "964947b1831e",
     "title": "Nümbrecht verabschiedet sich mit 24:44-Debakel in die Winterpause",
     "summary": "Oberberg - In der Schlussphase geben sich die SSV-Handballer in Weiden vollkommen auf - Auch Gummersbach verliert deutlich - Löwen-Trainer Basic spricht nach Niederlage von einem gefühlten Sieg - 'Sportsbar Lutter' präsentiert die Handball-Oberliga.",
@@ -37,19 +63,6 @@
       "hueckeswagen"
     ],
     "fetched": "2026-12-20T01:18:04.181862",
-    "feed_kommunen": []
-  },
-  {
-    "id": "2c8ba31c6c17",
-    "title": "Bergneustadt: Turmblasen – Juri Eckhoff kraxelt in den Zwiebelturm (Video folgt)",
-    "summary": "Mehrere Hundert Menschen sangen beim Turmblasen auf dem Kirchplatz, oben spielte Juri Eckhoff Trompete aus der Laterne des Zwiebelturms.",
-    "link": "https://www.news-on-tour.de/349201/bergneustadt-turmblasen-2026/",
-    "published": "Sat, 19 Dec 2026 23:16:39 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "bergneustadt"
-    ],
-    "fetched": "2026-12-20T00:17:49.687678",
     "feed_kommunen": []
   },
   {
