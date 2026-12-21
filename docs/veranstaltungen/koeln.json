@@ -154,6 +154,17 @@
     "teaser": "15:30 bis 17:30 Uhr · Stricken und Klönen in der Stadtteilbibliothek Nippes."
   },
   {
+    "titel": "3D-Druck am Samstag",
+    "datum": "2. Jan 2027",
+    "datum_raw": "2027-01-02T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenfrei.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41914/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "10 bis 15 Uhr · Drucken Sie Ihre mitgebrachten 3D-Dateien kostenlos aus – im Interim der Zentralbibliothek."
+  },
+  {
     "titel": "Vorlesezeit",
     "datum": "2. Jan 2027",
     "datum_raw": "2027-01-02T00:00:00",
@@ -429,6 +440,17 @@
     "teaser": "16 bis 17 Uhr · Bücher und Experimente für neugierige Kinder – in der Stadtteilbibliothek Haus Balchem."
   },
   {
+    "titel": "Lizenz für Lasercutter",
+    "datum": "8. Jan 2027",
+    "datum_raw": "2027-01-08T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Porz, Porz",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41919/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "16 bis 18 Uhr · Durch diesen Workshop erhalten Sie die Möglichkeit, den Lasercutter der Stadtbibliothek Porz selbstständig zu nutzen."
+  },
+  {
     "titel": "Craft Training",
     "datum": "8. Jan 2027",
     "datum_raw": "2027-01-08T00:00:00",
@@ -471,6 +493,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41860/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "Montag, 14 bis 21 Uhr, Dienstag bis Donnerstag, 10 bis 21 Uhr, Freitag bis Sonntag, 10 bis 18 Uhr · Die Kunst- und Museumsbibliothek präsentiert in der Ausstellung „Dialogisch“ Buchobjekte des Künstlers Axel Heibel."
+  },
+  {
+    "titel": "3D-Druck am Samstag",
+    "datum": "9. Jan 2027",
+    "datum_raw": "2027-01-09T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenfrei.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41915/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "10 bis 15 Uhr · Drucken Sie Ihre mitgebrachten 3D-Dateien kostenlos aus – im Interim der Zentralbibliothek."
   },
   {
     "titel": "Vorlesezeit",
@@ -559,6 +592,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41691/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "15:30 bis 17:30 Uhr · Stricken und Klönen in der Stadtteilbibliothek Nippes."
+  },
+  {
+    "titel": "Digitalsprechstunde",
+    "datum": "12. Jan 2027",
+    "datum_raw": "2027-01-12T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Mülheim, Mülheim",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41900/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "3 Termine:, 14 bis 14:30 Uhr, 14:30 bis 15 Uhr, 15 bis 15:30 Uhr · Hilfestellung zu digitalen Themen – eine Veranstaltung aus der Reihe Digitale Werkstatt in der Stadtteilbibliothek Mülheim."
   },
   {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
@@ -671,7 +715,7 @@
     "teaser": "16 bis 18 Uhr · Ein Nachmittag mit Lieblingsbüchern und anderen lesebegeisterten Kindern – im Interim der Zentralbibliothek."
   },
   {
-    "titel": "Quiltingtreff",
+    "titel": "Kreatives Nähtreffen",
     "datum": "14. Jan 2027",
     "datum_raw": "2027-01-14T00:00:00",
     "datum_bis": "",
@@ -679,7 +723,7 @@
     "preis": "Die Teilnahme ist kostenlos.",
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41742/index.html",
     "quelle": "Stadt Köln (Open Data)",
-    "teaser": "16 bis 18 Uhr · Nähkunst mit der Hand – gemeinsam Quilten in der Stadtteilbibliothek Haus Balchem."
+    "teaser": "16 bis 18 Uhr · Nähkunst mit der Hand – in der Stadtteilbibliothek Haus Balchem."
   },
   {
     "titel": "Bilderbuchkreativzeit",
@@ -790,6 +834,28 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41764/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 17 Uhr, Saat 16.00’dan 17.00’a kadar · Große Geschichten für kleine Leute. Zweisprachige Lesung in der Stadtteilbibliothek Mülheim. Küçük İnsanlar için Büyük Hikâyeler. İki dilde hikâye okuma Stadtteilbibliothek Mülheim'da."
+  },
+  {
+    "titel": "Workshop Digitales Zeichnen",
+    "datum": "15. Jan 2027",
+    "datum_raw": "2027-01-15T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Porz, Porz",
+    "preis": "Der Eintritt ist frei.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41907/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "16 bis 18 Uhr · Ein digitaler Zeichen-Workshop zum Programm TagTool, mit dem man eine Wand gestalten kann – in der Stadtteilbibliothek Porz"
+  },
+  {
+    "titel": "3D-Druck am Samstag",
+    "datum": "16. Jan 2027",
+    "datum_raw": "2027-01-16T00:00:00",
+    "datum_bis": "",
+    "ort": "Interim Zentralbibliothek",
+    "preis": "Die Veranstaltung ist kostenfrei.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41916/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "10 bis 15 Uhr · Drucken Sie Ihre mitgebrachten 3D-Dateien kostenlos aus – im Interim der Zentralbibliothek."
   },
   {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
@@ -911,6 +977,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41878/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "17 bis 18 Uhr · Finde gute Quellen – eine Sprechstunde für die Facharbeit in der Stadtteilbibliothek Porz."
+  },
+  {
+    "titel": "Digitalsprechstunde",
+    "datum": "19. Jan 2027",
+    "datum_raw": "2027-01-19T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Mülheim, Mülheim",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41901/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "3 Termine:, 14 bis 14:30 Uhr, 14:30 bis 15 Uhr, 15 bis 15:30 Uhr · Hilfestellung zu digitalen Themen – eine Veranstaltung aus der Reihe Digitale Werkstatt in der Stadtteilbibliothek Mülheim."
   },
   {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
@@ -1254,6 +1331,17 @@
     "teaser": "20 bis 21:30 Uhr · Vortrag mit Diskussion zu aktuellen Entwicklungen, den wichtigsten Akteuren und möglichen Szenarien"
   },
   {
+    "titel": "Digitalsprechstunde",
+    "datum": "26. Jan 2027",
+    "datum_raw": "2027-01-26T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Mülheim, Mülheim",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41902/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "3 Termine:, 14 bis 14:30 Uhr, 14:30 bis 15 Uhr, 15 bis 15:30 Uhr · Hilfestellung zu digitalen Themen – eine Veranstaltung aus der Reihe Digitale Werkstatt in der Stadtteilbibliothek Mülheim."
+  },
+  {
     "titel": "Bücherbabys – die literarische Krabbelgruppe",
     "datum": "26. Jan 2027",
     "datum_raw": "2027-01-26T00:00:00",
@@ -1406,6 +1494,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41729/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16 bis 17 Uhr · Bilderbuchgeschichten für Kinder ab 3 Jahren in der Stadtteilbibliothek Nippes."
+  },
+  {
+    "titel": "Lizenz für 3D-Druck",
+    "datum": "29. Jan 2027",
+    "datum_raw": "2027-01-29T00:00:00",
+    "datum_bis": "",
+    "ort": "Stadtteilbibliothek Porz, Porz",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41917/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "16 bis 18 Uhr · Ein Workshop im Rahmen von Maker Porz."
   },
   {
     "titel": "Mach MI(N)T!",

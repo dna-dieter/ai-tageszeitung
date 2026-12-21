@@ -1,5 +1,96 @@
 [
   {
+    "id": "8d88b4209595",
+    "title": "Neue Sporthalle in Overath: Unbekannte richten Schäden an",
+    "summary": "Wer verwüstet die frisch sanierte Cyriax-Sporthalle? Ein Vereinstrainer kontrolliert die Außentüren, weil er einen Verdacht hat.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/overath-schaeden-in-frisch-sanierter-cyriax-sporthalle-1445735",
+    "published": "Mon, 21 Dec 2026 16:09:33 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-21T16:16:10.842308",
+    "feed_kommunen": []
+  },
+  {
+    "id": "4b0b9b24bbce",
+    "title": "Prüfauftrag: Steht demnächst „Blütenstadt Leichlingen (Rheinland)“ im Ausweis?",
+    "summary": "Der Leichlinger Rat lässt prüfen, ob der offizielle Zusatz Blütenstadt künftig in Personalausweisen und Reisepässen erscheinen soll.",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/leichlingen-zusatz-bluetenstadt-im-ausweis-wird-geprueft-1445467",
+    "published": "Mon, 21 Dec 2026 15:59:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-21T16:16:10.842448",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e235a6231bd1",
+    "title": "Hohe Kreisumlage: Acht Kommunen wehren sich gegen 92-Millionen-Plus",
+    "summary": "Die acht Kommunen im Rheinisch-Bergischen Kreis wollen die höhere Kreisumlage nicht zahlen: Bis 2028 drohen ihnen 92 Millionen Euro Mehrkosten.",
+    "link": "https://www.ksta.de/region/rhein-berg/rheinisch-bergischer-kreis-protest-gegen-kreisumlage-1445731",
+    "published": "Mon, 21 Dec 2026 15:58:05 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-21T16:16:10.842578",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9224a0e8dc2b",
+    "title": "Gut Eichthal: Dämmung und neue Fenster ab Mitte Januar",
+    "summary": "Mitte Januar rücken die Handwerker an: Die Stadt Overath saniert das Gut für 600.000 Euro energetisch, auch für die LVR-Archäologen.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath-sanierung-von-gut-eichthal-startet-im-januar-1445722",
+    "published": "Mon, 21 Dec 2026 15:54:24 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "overath"
+    ],
+    "fetched": "2026-12-21T16:16:10.842688",
+    "feed_kommunen": []
+  },
+  {
+    "id": "eb94570ffa22",
+    "title": "Der Überblick: Weihnachtsgottesdienste in Bergisch Gladbach",
+    "summary": "Wann und wo Gemeinden zur Feier der Geburt Jesu einladen: Die Gottesdienste an Heiligabend und den Weihnachtstagen in Bergisch Gladbach im Überblick.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach-weihnachtsgottesdienste-im-ueberblick-1445716",
+    "published": "Mon, 21 Dec 2026 15:52:11 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-21T16:16:10.842786",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bd74d71453df",
+    "title": "Stromsteuer sinkt: Entlastung kommt erst mit der Jahresabrechnung",
+    "summary": "Die Stromsteuer sinkt zum Jahreswechsel, doch Belkaw und Aggerenergie verrechnen die Ersparnis erst mit der Jahresabrechnung, nicht sofort.",
+    "link": "https://www.ksta.de/region/rhein-berg/stromsteuer-belkaw-verrechnet-rabatt-bei-jahresabrechnung-1445708",
+    "published": "Mon, 21 Dec 2026 15:48:59 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-21T16:16:10.842910",
+    "feed_kommunen": []
+  },
+  {
+    "id": "27c5cd9f8a88",
+    "title": "Bergisch Gladbach: Inklusionsplan bis 2031 beschlossen",
+    "summary": "Bergisch Gladbachs neuer Aktionsplan Inklusion zeigt, wo Menschen mit Behinderung im Alltag scheitern – von Treppen bis zur Bushaltestelle.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-neuer-aktionsplan-inklusion-beschlossen-1445701",
+    "published": "Mon, 21 Dec 2026 15:46:45 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-21T16:16:10.843008",
+    "feed_kommunen": []
+  },
+  {
     "id": "614c91054714",
     "title": "Blaulicht: Unbekannte stehlen Geländewagen in Leichlingen",
     "summary": "In Leichlingen haben Unbekannte einen schwarzen Dodge Durango gestohlen. Die Polizei sucht nach Zeugen für den Diebstahl des Geländewagens.",

@@ -1,5 +1,18 @@
 [
   {
+    "id": "74d73de324d8",
+    "title": "Kreissportbund stellt Jahresprogramm vor",
+    "summary": "Oberberg - Von Wassergymnastik über Yoga bis zum Rehasport: Viele Angebote sind dabei.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/kreissportbund-stellt-jahresprogramm-vor-a-142110",
+    "published": "Mon, 21 Dec 2026 15:35:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-21T16:17:45.570330",
+    "feed_kommunen": []
+  },
+  {
     "id": "0eb813e76520",
     "title": "Heart Strings Duet: Kölner bringen Weihnachtsklassiker ins Schauspielhaus",
     "summary": "Das Kölner Heart Strings Duet spielte im Bergneustädter Schauspielhaus internationale Weihnachtslieder und erklärte ihre Geschichte.",
@@ -140,6 +153,20 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-18T08:17:58.905379",
+    "feed_kommunen": []
+  },
+  {
+    "id": "97c70139b68e",
+    "title": "(Update 3) Waffenbehörde Oberberg: Polizei verneint gezieltes Vorgehen",
+    "summary": "Update: Die Waffenbehörde der Kreispolizei Oberberg geht nach eigenen Angaben nicht gezielt gegen legale Waffenbesitzer vor, zum Waffenregister äußert sie sich wegen eines laufenden Verfahrens nicht.",
+    "link": "https://www.news-on-tour.de/348851/waffenbehoerde-oberberg-sportschuetzen/",
+    "published": "Fri, 18 Dec 2026 06:49:12 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten",
+      "reichshof"
+    ],
+    "fetched": "2026-12-21T16:17:40.548161",
     "feed_kommunen": []
   },
   {
