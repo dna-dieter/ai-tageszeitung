@@ -605,6 +605,17 @@
     "teaser": "16:30 bis 17 Uhr · Wir lesen und erzählen mit dem Kamishibai – in der Stadtteilbibliothek Sülz."
   },
   {
+    "titel": "Führung: Zu Besuch bei den verloren geglaubten Puzzlefragmenten",
+    "datum": "13. Jan 2027",
+    "datum_raw": "2027-01-13T00:00:00",
+    "datum_bis": "",
+    "ort": "Historisches Archiv mit Rheinischem Bildarchiv, Neustadt/Süd",
+    "preis": "Die Führung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41881/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "17 bis 18 Uhr · Was haben Schnürsenkel, ein Sicherheitsschuh und ein Fragment aus einer ehemaligen Akte gemeinsam?"
+  },
+  {
     "titel": "Stricken und Klönen",
     "datum": "14. Jan 2027",
     "datum_raw": "2027-01-14T00:00:00",
@@ -966,6 +977,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41644/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "16:30 bis 17:30 Uhr · Führung durch die Ausstellung Hungerleben - Lebenshunger. Köln 1946/47"
+  },
+  {
+    "titel": "Literarischer Abend zu Heinrich Böll",
+    "datum": "20. Jan 2027",
+    "datum_raw": "2027-01-20T00:00:00",
+    "datum_bis": "",
+    "ort": "Historisches Archiv mit Rheinischem Bildarchiv, Neustadt/Süd",
+    "preis": "Der Eintritt ist frei.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41862/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "18 bis 19:30 Uhr · Im Rahmen der Ausstellung Hungerleben/Lebenshunger – Köln 1946/47 laden wir zu einem literarischen Abend mit Werken des Kölner Schriftstellers und Nobelpreisträgers Heinrich Böll ein."
   },
   {
     "titel": "Wer denkt, wenn die KI antwortet?",

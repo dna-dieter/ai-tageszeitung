@@ -1,5 +1,46 @@
 [
   {
+    "id": "62a20142edda",
+    "title": "POL-RBK: Bergisch Gladbach - Zwei Einbrüche am Sonntag",
+    "summary": "Bergisch Gladbach (ots) - Unbekannte sind gestern (20.12.) in eine Wohnung im Stadtteil Paffrath und in ein Einfamilienhaus im Stadtteil Lückerath eingebrochen. Gestern Abend (20.12.), gegen 22:25 Uhr, wurde die Polizei wegen eines Einbruchs in die ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6414072",
+    "published": "Mon, 21 Dec 2026 09:43:41 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-21T10:16:28.084394",
+    "feed_kommunen": []
+  },
+  {
+    "id": "aff712770108",
+    "title": "POL-RBK: Bergisch Gladbach - Pkw nach Verfolgungsfahrt verunfallt - Fahrer stellt sich einen Tag später",
+    "summary": "Bergisch Gladbach (ots) - Am Freitag (18.12.) beabsichtigten Polizeibeamte der Autobahnpolizei, den Fahrer eines schwarzen BMW im Rahmen einer Verkehrskontrolle anzuhalten. Dieser missachtete jedoch die Anhaltezeichen der Polizisten, beschleunigte ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/62459/6414068",
+    "published": "Mon, 21 Dec 2026 09:42:09 +0100",
+    "source": "Presseportal Polizei RBK",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-21T10:16:28.084548",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a6acb43519f4",
+    "title": "Schlechte Nachrichten für Wermelskirchener Schwimmer: Stadt ändert Öffnungszeiten fürs Quellenbad",
+    "summary": "Die Probleme bei der Stadt Wermelskirchen im Hallenbad dauern an. Zu wenig Personal und zu viele Ausfälle führen jetzt zu unangenehmen Konsequenzen am Quellenweg.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/wermelskirchen/schlechte-nachrichten-fuer-wermelskirchener-schwimmer-stadt-aendert-oeffnungszeiten-fuers-quellenbad-JTEQ366YONCNNDAXTVQ5XU24WA.html",
+    "published": "Mon, 21 Dec 2026 09:42:01 +0100",
+    "source": "RGA Wermelskirchen",
+    "kommunen": [
+      "wermelskirchen"
+    ],
+    "fetched": "2026-12-21T10:16:25.903404",
+    "feed_kommunen": [
+      "wermelskirchen"
+    ]
+  },
+  {
     "id": "6aeaef37f60e",
     "title": "Gäste sparen – aber nicht zum Weihnachtsfest",
     "summary": "Sogar für Heiligabend gibt es Anfragen. Trotz der Konsumzurückhaltung, die sich in der heimischen Gastronomie bemerkbar macht, gehen viele Wermelskirchener auch an den Feiertagen gerne aus.",
@@ -25,6 +66,19 @@
       "leichlingen"
     ],
     "fetched": "2026-12-21T09:16:13.131463",
+    "feed_kommunen": []
+  },
+  {
+    "id": "433a1e2aa3d8",
+    "title": "Gastronomie: Café La France will „Leichtigkeit und Nonchalance“ nach Leichlingen bringen",
+    "summary": "Layth Alhashemi und Lesia Kucheriava bringen mit ihrem Café La France französisches Lebensgefühl und Pâtisserie-Spezialitäten nach Leichlingen",
+    "link": "https://www.ksta.de/region/leverkusen/leichlingen/caf-la-france-in-leichlingen-franzoesisches-gebaeck-1435533",
+    "published": "Mon, 21 Dec 2026 07:28:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-21T10:16:29.895730",
     "feed_kommunen": []
   },
   {
