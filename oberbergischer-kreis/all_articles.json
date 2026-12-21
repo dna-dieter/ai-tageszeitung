@@ -1,5 +1,18 @@
 [
   {
+    "id": "1ca924f74e38",
+    "title": "Mama kann (gar nicht) schwimmen!",
+    "summary": "Oberberg – Der Kreissportbund hat in Kooperation mit dem Caritasverband im Oberbergischen Kreis und der Gleichstellungsstelle der Stadt Gummersbach drei Schwimmkurse für Frauen durchgeführt.",
+    "link": "http://www.oberberg-aktuell.de/lokales/mama-kann--gar-nicht--schwimmen--a-141893",
+    "published": "Mon, 21 Dec 2026 16:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-21T17:17:33.922929",
+    "feed_kommunen": []
+  },
+  {
     "id": "0b28167028b1",
     "title": "Oberberg: Wintersonnenwende bringt kürzesten Tag – Supermond an Heiligabend",
     "summary": "Wintersonnenwende am 21. Dezember 2026: Gummersbach hat nur 7 Stunden und 54 Minuten Tageslicht, in der Nacht zu Heiligabend folgt der Supermond.",
@@ -1889,7 +1902,6 @@
     "published": "Fri, 18 Dec 2026 06:49:12 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
-      "kreisweite-nachrichten",
       "reichshof"
     ],
     "fetched": "2026-12-21T16:17:40.548161",
