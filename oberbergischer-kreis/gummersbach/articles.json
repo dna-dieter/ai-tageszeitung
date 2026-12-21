@@ -1,5 +1,57 @@
 [
   {
+    "id": "c7ba0cf5bd56",
+    "title": "Nationales Ernährungsmonitoring: So ernährt sich Gummersbacher",
+    "summary": "Das Nationale Ernährungsmonitoring untersucht im Januar, was die Menschen in der Kreisstadt essen und wie gut sie versorgt sind.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-ernaehrungsstudie-nemo-untersucht-buerger-1445623",
+    "published": "Mon, 21 Dec 2026 14:58:08 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-21T15:18:00.458663",
+    "feed_kommunen": []
+  },
+  {
+    "id": "bdbd7b8ad531",
+    "title": "Honigverkauf im Regen: 1500 Euro für Verein „nina+nico“",
+    "summary": "Der Honigverkauf der Volksbank Oberberg im Gummersbacher Winterdorf brachte trotz Regens 1500 Euro für den Verein „nina+nico“ ein.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach-1500-euro-fuer-verein-nina-nico-gesammelt-1445577",
+    "published": "Mon, 21 Dec 2026 14:09:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-21T15:18:00.458809",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3c2934be1073",
+    "title": "Elsa, Olaf und Ziegen: Der Weihnachtszirkus in Dieringhausen",
+    "summary": "Der Weihnachtszirkus der Familie Bügler in Gummersbach-Dieringhausen bietet bis zum 3. Januar Akrobatik, Dressur und Clownerie.",
+    "link": "https://www.ksta.de/region/oberberg/dieringhausen-weihnachtszirkus-der-familie-buegler-1445557",
+    "published": "Mon, 21 Dec 2026 13:59:41 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-21T15:18:00.458942",
+    "feed_kommunen": []
+  },
+  {
+    "id": "741ee7ddd860",
+    "title": "Advents-Shopping: Händler in Gummersbach klagen über schwachen Umsatz",
+    "summary": "Auch am vierten Adventswochenende ziehen die Einzelhändler in Gummersbach eine eher negative Bilanz: Die Kauflust bleibt zurückhaltend.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-haendler-beklagen-schwaches-weihnachtsgeschaeft-1445535",
+    "published": "Mon, 21 Dec 2026 13:47:22 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-21T15:18:00.459520",
+    "feed_kommunen": []
+  },
+  {
     "id": "5518d58638e9",
     "title": "VfL dreht das Spiel in Hamburg – und freut sich auf Berlin",
     "summary": "Der VfL Gummersbach bleibt auf Erfolgskurs: Beim HC Hamburg feierten die Oberbergischen am Samstagabend einen 33:27-Erfolg und damit ihren neunten Sieg in Serie in der Handball-Bundesliga. Dabei sah es für die Mannschaft von Trainer Gudjon Valur Sigurdsson zunächst alles andere als gut aus. Nach acht Minuten lag der VfL bereits mit 2:6 zurück. Im Angriff fehlte die Genauigkeit, in der Abwehr die n",
