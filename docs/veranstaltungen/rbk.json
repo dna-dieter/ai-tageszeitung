@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Wandern & Workout",
-    "datum": "21. Dez 2026",
-    "datum_raw": "2026-12-21T12:30:00+02:00",
-    "ort": "Wanderparkplatz Eifgen, Eifgen 8, 42929 Wermelskirchen",
-    "preis": "ab 15 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
-  },
-  {
     "titel": "Refrather Weihnachtsdorf",
     "datum": "21. Dez 2026",
     "datum_raw": "2026-12-21T15:00:00+01:00",
@@ -98,6 +88,16 @@
     "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/restaurants-und-bars/schlossrestaurant-jan-wellem/tea-elegance-im-jan-wellem",
     "quelle": "Das Bergische",
     "teaser": "Der besondere Afternoon Tea am Sonntagnachmittag im Restaurant Jan Wellem. Wir laden Sie in das Restaurant Jan Wellem zu einem stilvollen Nachmittag voller Genuss, Eleganz und kulinarischer Raffinesse ein. Ganz im Geiste"
+  },
+  {
+    "titel": "Wandern & Workout",
+    "datum": "28. Dez 2026",
+    "datum_raw": "2026-12-28T12:30:00+02:00",
+    "ort": "Wanderparkplatz Eifgen, Eifgen 8, 42929 Wermelskirchen",
+    "preis": "ab 15 €",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
   },
   {
     "titel": "ZENsation",
