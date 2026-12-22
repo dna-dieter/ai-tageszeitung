@@ -1,5 +1,33 @@
 [
   {
+    "id": "f72fe301846f",
+    "title": "„Tiere sind keine Geschenke“",
+    "summary": "Im Tierheim für Remscheid und Radevormwald landen Tiere, immer häufiger mit verschwiegener Krankheit. Das Team nimmt sie auf, auch wenn nur noch das Einschläfern bleibt.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/tiere-sind-keine-geschenke-KKUMFHFY7NNPGXG7AJ6VBPQSOA.html",
+    "published": "Tue, 22 Dec 2026 08:13:52 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-22T08:17:56.866602",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "a84ba32252ed",
+    "title": "Verästelt",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/ver--stelt-a-141901",
+    "published": "Tue, 22 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T08:18:01.350650",
+    "feed_kommunen": []
+  },
+  {
     "id": "db0bee7ffa2e",
     "title": "Das ändert sich 2027 in Oberberg",
     "summary": "Müllgebühren, Deutschlandticket und Porto steigen 2027 im Oberbergischen Kreis, die Stromsteuer sinkt und eine Führerschein-Frist läuft ab.",
