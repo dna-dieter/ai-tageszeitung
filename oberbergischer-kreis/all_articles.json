@@ -1,18 +1,31 @@
 [
   {
-    "id": "7b2a7844fd9e",
+    "id": "6a5c79d24cda",
     "title": "Amtliche Bekanntmachung",
-    "summary": "Hundesteuersatzung",
-    "link": "https://wipperfuerth.de/fileadmin/redaktion/_Nachrichten_TopThemen/Bekanntmachungen_Anlagen/2026/Erste_AEnderung_der_Hundesteuersatzung_der_Hansestadt_Wipperfuerth_AEnderung_01_2027.pdf",
-    "published": "Tue, 22 Dec 2026 14:15:31 +0100",
+    "summary": "Nutzung städtische Wohnmobilstellplätze",
+    "link": "https://wipperfuerth.de/fileadmin/redaktion/_Nachrichten_TopThemen/Bekanntmachungen_Anlagen/2026/Erste_AEnderung_der_Satzung_der_Hansestadt_Wipperfuerth_ueber_die_Nutzung_von_staedtischen_Wohnmobilstellplaetzen-AEnderung_01_2027.pdf",
+    "published": "Wed, 23 Dec 2026 07:00:00 +0100",
     "source": "Stadt Wipperfürth (offiziell)",
     "kommunen": [
       "wipperfuerth"
     ],
-    "fetched": "2026-12-22T14:18:05.875033",
+    "fetched": "2026-12-22T15:17:15.304238",
     "feed_kommunen": [
       "wipperfuerth"
     ]
+  },
+  {
+    "id": "43dc2aa61fb4",
+    "title": "Über 3.000 Menschen beim Mitsingkonzert",
+    "summary": "Gummersbach - „Oberberg singt“ in der Schwalbe Arena am vierten Advent stimmte auf Weihnachten ein.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/--ber-------menschen-beim-mitsingkonzert-a-142148",
+    "published": "Tue, 22 Dec 2026 14:22:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-22T15:17:18.335436",
+    "feed_kommunen": []
   },
   {
     "id": "0b611d6bd259",
