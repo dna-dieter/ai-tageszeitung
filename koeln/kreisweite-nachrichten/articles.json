@@ -1,5 +1,18 @@
 [
   {
+    "id": "9d1ad10f405d",
+    "title": "Rocksteady-Christmas: Kölns Reggae-Star Patrice lud in die Philharmonie",
+    "summary": "Patrice lud in die Kölner Philharmonie, um gemeinsam mit jamaikanischen Musiklegenden und weiteren Gästen ein besonderes Weihnachtsfest zu feiern.",
+    "link": "https://www.ksta.de/kultur-medien/patrice-in-koeln-rocksteady-christmas-in-der-philharmonie-1446714",
+    "published": "Tue, 22 Dec 2026 15:51:38 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T17:19:27.744421",
+    "feed_kommunen": []
+  },
+  {
     "id": "9415c83ad956",
     "title": "Roncalliplatz: So soll die Kölner Lichtinszenierung an Silvester aussehen",
     "summary": "Mit einer Lichtinszenierung am Roncalliplatz will die Stadt Köln zum Jahreswechsel ein Zeichen für Verständigung und Gemeinschaft setzen",
@@ -10,6 +23,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-22T16:20:39.492591",
+    "feed_kommunen": []
+  },
+  {
+    "id": "214d8ec6d0a2",
+    "title": "Anstiftung zum versuchten Mord: Ex-Bandidos-Präsident in Köln zu hoher Haftstrafe verurteilt",
+    "summary": "Das Landgericht Köln hat einen ehemaligen Bandidos-Präsidenten wegen Anstiftung zum versuchten Mord zu einer mehrjährigen Haftstrafe verurteilt.",
+    "link": "https://www.ksta.de/koeln/koeln-versuchter-mord-ex-bandidos-boss-zu-haftstrafe-verurteilt-1446683",
+    "published": "Tue, 22 Dec 2026 15:16:02 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T17:19:27.744450",
     "feed_kommunen": []
   },
   {
