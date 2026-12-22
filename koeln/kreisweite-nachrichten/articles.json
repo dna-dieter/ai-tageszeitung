@@ -1,5 +1,70 @@
 [
   {
+    "id": "c72ce304b385",
+    "title": "Barrierefreiheit an der KVB-Haltestelle \"Friesenplatz\"",
+    "summary": "22. Dezember 2026, 11:01Neue Aufzüge und Treppen und Anpassung der Bahnsteigkanten geplant",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/barrierefreiheit-der-kvb-haltestelle-friesenplatz",
+    "published": "Tue, 22 Dec 2026 11:01:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.293901",
+    "feed_kommunen": []
+  },
+  {
+    "id": "63538487be4d",
+    "title": "Defekte Sicherheitsbeleuchtung: Stadt setzt am Apostelgymnasium Evakuierungshelfer ein",
+    "summary": "Wegen defekter Sicherheitsbeleuchtung in der Aula des Apostelgymnasiums setzt die Stadt Köln Evakuierungshelfer ein, da eine Reparatur noch offen ist",
+    "link": "https://www.ksta.de/koeln/apostelgymnasium-koeln-aula-licht-defekt-helfer-vor-ort-1442637",
+    "published": "Tue, 22 Dec 2026 10:51:34 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.594716",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0b16b93111c8",
+    "title": "Stau in Köln und ganz NRW: Hier wird es am Dienstag richtig voll – Großereignis sorgt für Druck",
+    "summary": "Letzter Schultag, Feierabend und die ersten Urlauber: Am Dienstag droht auf NRWs Autobahnen die größte Staugefahr vor Weihnachten.",
+    "link": "https://www.ksta.de/region/stau-in-koeln-und-ganz-nrw-hier-wird-es-am-dienstag-richtig-voll-1446325",
+    "published": "Tue, 22 Dec 2026 10:42:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.594740",
+    "feed_kommunen": []
+  },
+  {
+    "id": "26a412711bad",
+    "title": "Abschied in Köln-Porz: Kantor gestaltet sein letztes großes Konzert",
+    "summary": "Vor seiner Pensionierung leitete Kantor Thomas Wegst in der Markuskirche sein letztes großes Konzert mit einer Aufführung von Mendelssohns Lobgesang",
+    "link": "https://www.ksta.de/koeln/porz/eil/koeln-porz-kantor-thomas-wegst-gibt-abschiedskonzert-1445347",
+    "published": "Tue, 22 Dec 2026 10:27:07 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.594752",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6c68feaa6e15",
+    "title": "Die botanischen Termine der Stadt Köln im Januar 2027",
+    "summary": "22. Dezember 2026, 10:02",
+    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/die-botanischen-termine-der-stadt-koeln-im-januar-2027",
+    "published": "Tue, 22 Dec 2026 10:02:00 +0100",
+    "source": "Stadt Köln Pressemeldungen",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.293917",
+    "feed_kommunen": []
+  },
+  {
     "id": "fe0b203ab9fe",
     "title": "Nach Flucht in Köln: Details zur Festnahme von Sexualstraftäter – Land kündigt Aufarbeitung an",
     "summary": "Der 53-Jährige hatte Unterschlupf in Bonn gefunden. Zeugen griffen ihn mit Pfefferspray an, bevor die Polizei ihn festnahm.",
@@ -49,6 +114,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-22T06:19:34.719110",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d9b334301d3b",
+    "title": "Durchbruch, mehr Plätze: Kölner Nhas-Chicken- Filiale wird größer",
+    "summary": "Der Hähnchen-Hype in Köln wird zum Platzproblem. Omar Nhas hat laut Instagram den Laden nebenan gekauft, der Umbau läuft schon. Was dort entstehen soll, hat es in sich.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/altstadt-nord/nhas-city-chicken-in-koeln-filiale-wird-vergroessert-1446288",
+    "published": "Mon, 21 Dec 2026 23:46:27 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T11:18:59.594795",
     "feed_kommunen": []
   },
   {
