@@ -13,6 +13,19 @@
     "feed_kommunen": []
   },
   {
+    "id": "838b7fe8a466",
+    "title": "Ampel ausgefallen, Vorfahrt missachtet, Unfall gebaut",
+    "summary": "Seit einigen Tagen hat die Ampel an der Paffrather Straße zur Handstraße Probleme, mehrfach ist sie ausgefallen. So auch am Dienstagmorgen. Ein Autofahrer achtete offenbar nicht auf die Ersatzschilder und es kam zum Unfall.",
+    "link": "https://in-gl.de/2026/12/22/ampel-ausgefallen-vorfahrt-missachtet-unfall-gebaut/",
+    "published": "Tue, 22 Dec 2026 17:03:00 +0000",
+    "source": "iGL Bürgerportal Bergisch Gladbach",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-22T21:15:44.604725",
+    "feed_kommunen": []
+  },
+  {
     "id": "8eafc38e0e93",
     "title": "Peter Grade: Ehrung für 20 Jahre Engagement",
     "summary": "Seit mehr als 20 Jahren engagiert sich Peter Grade im Vorstand des PROgymnasium Bensberg und hat sich darüber hinaus in der Seniorenarbeit aktiv gemacht. Anlässlich seines 80. Geburtstags haben Bürgermeister Marcel Kreutz und Vereinsvorsitzender Manfred Klein ihm für seinen langjährigen Einsatz gedankt.",
@@ -3636,8 +3649,7 @@
     "published": "Mon, 16 Nov 2026 13:48:14 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "bergisch-gladbach",
-      "kreisweite-nachrichten"
+      "bergisch-gladbach"
     ],
     "fetched": "2026-11-20T18:15:38.343503",
     "feed_kommunen": []
