@@ -1,5 +1,105 @@
 [
   {
+    "id": "89a5ea3e39f6",
+    "title": "Anlaufstellen in Leichlingen: Hier gibt´s Hilfe, wenn Weihnachten schiefläuft",
+    "summary": "Der Weihnachtsbraten ist im Ofen, die Familie sitzt am Tisch – und plötzlich bekommt jemand heftige Zahnschmerzen. Oder der Strom fällt aus, es riecht nach Gas. Ein Überblick über wichtige Notdienste und Telefonnummern.",
+    "link": "https://rp-online.de/nrw/staedte/leichlingen/leichlingen-hier-gibt-s-hilfe-wenn-weihnachten-schieflaeuft_aid-160031941",
+    "published": "Tue, 22 Dec 2026 16:00:00 +0100",
+    "source": "Rheinische Post Leichlingen",
+    "kommunen": [
+      "leichlingen"
+    ],
+    "fetched": "2026-12-22T16:16:24.974772",
+    "feed_kommunen": [
+      "leichlingen"
+    ]
+  },
+  {
+    "id": "47ccb005ce6c",
+    "title": "Stadtentwicklung in Gronau: Bergisch Gladbach ruft Bürger zur Beteiligung auf",
+    "summary": "Die Stadt Bergisch Gladbach arbeitet an einem energetischen Quartierskonzept für Gronau entlang der Mülheimer Straße. Bürgerinnen und Bürger können bis zum 14. Februar 2027 ihre Ideen und Anregungen einbringen. Mit dem integrierten energetischen Quartierskonzept möchte die Stadt Möglichkeiten zur Senkung des Energieverbrauchs und zur Verbesserung des Wohnumfelds aufzeigen. Dabei sollen insbesonder",
+    "link": "https://www.glaktuell.net/stadtentwicklung-in-gronau-bergisch-gladbach-ruft-buerger-zur-beteiligung-auf/",
+    "published": "Tue, 22 Dec 2026 14:43:45 +0000",
+    "source": "GL Aktuell (Gesamt)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-22T16:16:01.008699",
+    "feed_kommunen": [
+      "bergisch-gladbach"
+    ]
+  },
+  {
+    "id": "447fb9be9da5",
+    "title": "Welche Lesungen die Buchhandlung Ute Hentschel 2027 plant – von Mann bis Thriller",
+    "summary": "Von Thomas Mann über historische Romane bis zum feministischen Kampftag: Die Buchhandlung Ute Hentschel bietet im ersten Halbjahr 2027 ein vielfältiges Kulturprogramm. Auch ein besonderes Geschenk ist dabei: eine ganze Buchhandlung nach Ladenschluss nur für sich.",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/welche-lesungen-die-buchhandlung-ute-hentschel-2027-plant-von-mann-bis-thriller-XVRG7NIDIVHXDHKUJONLKUTAWA.html",
+    "published": "Tue, 22 Dec 2026 15:30:00 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-22T16:16:18.440481",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
+    "id": "39c0cb99c451",
+    "title": "Christmetten und Krippenspiele: Gottesdienste zu Weihnachten in Rhein-Berg",
+    "summary": "Zweiter Teil unserer Übersicht: Alle Gottesdienste an Heiligabend und den Weihnachtstagen in Overath, Rösrath, Kürten und Odenthal im Überblick.",
+    "link": "https://www.ksta.de/region/rhein-berg/rhein-berg-gottesdienste-an-weihnachten-im-ueberblick-1446647",
+    "published": "Tue, 22 Dec 2026 15:01:10 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "odenthal",
+      "roesrath",
+      "overath",
+      "kuerten"
+    ],
+    "fetched": "2026-12-22T16:16:23.392750",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6260df6ac1fb",
+    "title": "Nach Schließung: Geschwister holen die Fischermühle zurück",
+    "summary": "Nach 18 Monaten Schließung wollen Pauline und Tom Hollinder die Fischermühle im Naafbachtal mit dem ersten „Mühlenzauber“ als Eventlocation beleben.",
+    "link": "https://www.ksta.de/region/rhein-berg/overath/fischermuehle-in-overath-geschwister-beleben-gasthaus-neu-1446640",
+    "published": "Tue, 22 Dec 2026 14:57:52 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T16:16:23.392939",
+    "feed_kommunen": []
+  },
+  {
+    "id": "901415470b9d",
+    "title": "Rhein-Berg: Berufskollegs wollen Azubis bei Sprache stützen",
+    "summary": "Zwei Berufskollegs und der Kreis gründen ein Bildungszentrum, das Auszubildende mit Sprachförderung und besserer Abstimmung im Beruf halten soll.",
+    "link": "https://www.ksta.de/region/rhein-berg/rhein-berg-bildungszentrum-soll-azubis-bei-sprache-stuetzen-1446628",
+    "published": "Tue, 22 Dec 2026 14:51:14 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T16:16:23.393132",
+    "feed_kommunen": []
+  },
+  {
+    "id": "94108f5dc785",
+    "title": "Bergisch Gladbach-Gronau: Stadt befragt Anwohner zu Energie und Wohnumfeld",
+    "summary": "Bis zum 14. Februar 2027 können Anwohner der Mülheimer Straße in einer Umfrage sagen, was sie in ihrem Viertel verbessern würden.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergisch-gladbach-umfrage-zu-energie-und-wohnen-in-gronau-1446623",
+    "published": "Tue, 22 Dec 2026 14:43:41 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-22T16:16:23.393271",
+    "feed_kommunen": []
+  },
+  {
     "id": "7adf4f92b341",
     "title": "Handballer stirbt mit 48 – sein Verein sammelt nun 20.000 Euro für die Familie",
     "summary": "Die Verantwortlichen beim Wermelskirchener TV haben eine Aktion ins Leben gerufen, um die Familie des kürzlich verstorbenen Handballers, Trainers und Vorstandsmitgliedes zu unterstützen. Die Reaktionen sind überwältigend.",
@@ -13,6 +113,19 @@
     "feed_kommunen": [
       "wermelskirchen"
     ]
+  },
+  {
+    "id": "964c5f83ad37",
+    "title": "Bergisch Gladbach: Peter Grade für jahrzehntelanges Ehrenamt zum 80. Geburtstag geehrt",
+    "summary": "Für seinen langjährigen ehrenamtlichen Einsatz und sein Engagement für die digitale Teilhabe älterer Menschen ist Peter Grade anlässlich seines 80. Geburtstags ausgezeichnet worden. Bürgermeister Marcel Kreutz und Manfred Klein, Vorsitzender des PROgymnasium Bensberg e. V., besuchten den Jubilar am 16. Dezember 2026 persönlich, gratulierten ihm zu seinem Geburtstag und überreichten ihm eine gemein",
+    "link": "https://www.glaktuell.net/bergisch-gladbach-peter-grade-fuer-jahrzehntelanges-ehrenamt-zum-80-geburtstag-geehrt/",
+    "published": "Tue, 22 Dec 2026 13:18:12 +0000",
+    "source": "GL Aktuell (Gesamt)",
+    "kommunen": [
+      "bergisch-gladbach"
+    ],
+    "fetched": "2026-12-22T16:16:01.009157",
+    "feed_kommunen": []
   },
   {
     "id": "9460425df95a",

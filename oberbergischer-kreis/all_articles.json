@@ -15,6 +15,102 @@
     ]
   },
   {
+    "id": "4edc39f783ff",
+    "title": "Nach Brand: Dachstuhl soll kontrolliert abgetragen werden",
+    "summary": "Nümbrecht - Ein Zwei-Familienhaus ist zunächst nicht bewohnbar - Eine Person verletzte sich schwer - Einsatz geht noch bis in den Abend - THW Waldbröl kommt zur Unterstützung (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-verletzte-fast-----einsatzkraefte-bei-dachstuhlbrand-im-einsatz-a-142149",
+    "published": "Tue, 22 Dec 2026 15:50:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-22T16:18:24.738925",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6a55e86883c0",
+    "title": "Oberberg: Gaspreise der Grundversorgung steigen 2027 in elf Kommunen",
+    "summary": "In elf von 13 Kommunen in Oberberg steigen am 1. Januar 2027 die Gaspreise der Grundversorgung, den größten Aufschlag gibt es in Nümbrecht.",
+    "link": "https://www.news-on-tour.de/349325/oberberg-gaspreise-2027/",
+    "published": "Tue, 22 Dec 2026 14:47:57 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-22T16:18:17.757689",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9c45553fae7d",
+    "title": "Wipperfürth: Land übergibt Förderbescheid über 987.374 Euro",
+    "summary": "NRW-Heimatministerin Ina Scharrenbach übergab in Wipperfürth-Kreuzberg den Förderbescheid über 987.374 Euro für das von Mering Heim.",
+    "link": "https://www.news-on-tour.de/349320/wipperfuerth-foerderbescheid-kreuzberg/",
+    "published": "Tue, 22 Dec 2026 14:47:53 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-22T16:18:17.757861",
+    "feed_kommunen": []
+  },
+  {
+    "id": "01bf9ca4bc84",
+    "title": "Wiehl: Waldhotel – Pächter ziehen sich zum Jahresende zurück",
+    "summary": "Im Waldhotel in Wiehl ziehen sich die Pächter zurück. Der Betrieb läuft bis zum 31. Dezember 2026 weiter, die Stadt sucht neue Gastronomen.",
+    "link": "https://www.news-on-tour.de/349321/wiehl-waldhotel-paechter-rueckzug/",
+    "published": "Tue, 22 Dec 2026 14:47:51 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-22T16:18:17.758019",
+    "feed_kommunen": []
+  },
+  {
+    "id": "a95c310e6a0a",
+    "title": "Radevormwald, Wipperfürth & Hückeswagen: Solarberatung sucht Verstärkung",
+    "summary": "Für die Solarberatung in Radevormwald, Wipperfürth und Hückeswagen beginnt am Dienstag, 26. Januar 2027, die zweite Schulungsrunde.",
+    "link": "https://www.news-on-tour.de/349317/radevormwald-solarberatung-schulung/",
+    "published": "Tue, 22 Dec 2026 14:47:49 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "radevormwald",
+      "wipperfuerth",
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-22T16:18:17.758167",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1d5a938eeece",
+    "title": "Wiehl: Rollerfahrer bei Unfall leicht verletzt – fünf weitere Polizeimeldungen",
+    "summary": "Ein Rollerfahrer und eine Autofahrerin wurden in Wiehl leicht verletzt – außerdem Diebstähle in Lindlar und Gummersbach sowie Schockanrufe.",
+    "link": "https://www.news-on-tour.de/349319/wiehl-rollerfahrer-kleinkraftrad/",
+    "published": "Tue, 22 Dec 2026 14:37:40 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "lindlar",
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-22T16:18:17.758327",
+    "feed_kommunen": []
+  },
+  {
+    "id": "d6f395d35d16",
+    "title": "Nümbrecht: Dachstuhlbrand in Spreitgen – Haus laut Berichten unbewohnbar",
+    "summary": "Beim Dachstuhlbrand in Nümbrecht-Spreitgen wurden Berichten zufolge zwei Bewohner leicht verletzt, rund 90 Einsatzkräfte waren vor Ort.",
+    "link": "https://www.news-on-tour.de/349312/nuembrecht-dachstuhlbrand-in-spreitgen/",
+    "published": "Tue, 22 Dec 2026 14:21:26 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-22T16:18:17.758506",
+    "feed_kommunen": []
+  },
+  {
     "id": "43dc2aa61fb4",
     "title": "Über 3.000 Menschen beim Mitsingkonzert",
     "summary": "Gummersbach - „Oberberg singt“ in der Schwalbe Arena am vierten Advent stimmte auf Weihnachten ein.",
@@ -77,19 +173,6 @@
       "marienheide"
     ],
     "fetched": "2026-12-22T14:18:07.485227",
-    "feed_kommunen": []
-  },
-  {
-    "id": "84828d52fa2d",
-    "title": "Zwei Verletzte: Fast 100 Einsatzkräfte bei Dachstuhlbrand im Einsatz",
-    "summary": "Nümbrecht - Ein Zwei-Familienhaus ist zunächst nicht bewohnbar - Feuerwehr hat Notdach angefordert - Einsatz geht noch bis in den frühen Abend.",
-    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-verletzte-fast-----einsatzkraefte-bei-dachstuhlbrand-im-einsatz-a-142149",
-    "published": "Tue, 22 Dec 2026 13:38:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "nuembrecht"
-    ],
-    "fetched": "2026-12-22T14:18:08.345095",
     "feed_kommunen": []
   },
   {
@@ -434,16 +517,17 @@
     "feed_kommunen": []
   },
   {
-    "id": "db0bee7ffa2e",
-    "title": "Das ändert sich 2027 in Oberberg",
-    "summary": "Müllgebühren, Deutschlandticket und Porto steigen 2027 im Oberbergischen Kreis, die Stromsteuer sinkt und eine Führerschein-Frist läuft ab.",
+    "id": "d105af68ea31",
+    "title": "(Update 2) Das ändert sich 2027 in Oberberg",
+    "summary": "Update: Müllgebühren, Deutschlandticket und Porto steigen 2027 im Oberbergischen Kreis, die Stromsteuer sinkt und eine Führerschein-Frist läuft ab.",
     "link": "https://www.news-on-tour.de/349302/das-aendert-sich-2027-in-oberberg/",
     "published": "Tue, 22 Dec 2026 02:30:21 +0000",
     "source": "NEWS-on-Tour Oberberg",
     "kommunen": [
+      "kreisweite-nachrichten",
       "gummersbach"
     ],
-    "fetched": "2026-12-22T04:17:53.605518",
+    "fetched": "2026-12-22T16:18:17.758670",
     "feed_kommunen": []
   },
   {
