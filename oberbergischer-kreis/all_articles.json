@@ -1,5 +1,126 @@
 [
   {
+    "id": "7b2a7844fd9e",
+    "title": "Amtliche Bekanntmachung",
+    "summary": "Hundesteuersatzung",
+    "link": "https://wipperfuerth.de/fileadmin/redaktion/_Nachrichten_TopThemen/Bekanntmachungen_Anlagen/2026/Erste_AEnderung_der_Hundesteuersatzung_der_Hansestadt_Wipperfuerth_AEnderung_01_2027.pdf",
+    "published": "Tue, 22 Dec 2026 14:15:31 +0100",
+    "source": "Stadt Wipperfürth (offiziell)",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-22T14:18:05.875033",
+    "feed_kommunen": [
+      "wipperfuerth"
+    ]
+  },
+  {
+    "id": "0b611d6bd259",
+    "title": "Der Runzelbruder: Warum Moos im Rasen nützlich ist",
+    "summary": "Serie „Lebendiges Oberberg“: Der Sparrige Runzelbruder ist als Wasserspeicher, Feinstaubfilter und Lebensraum ein kleines Ökowunder.",
+    "link": "https://www.ksta.de/region/oberberg/moos-im-rasen-warum-der-runzelbruder-so-nuetzlich-ist-1446569",
+    "published": "Tue, 22 Dec 2026 13:46:34 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-22T14:18:07.484757",
+    "feed_kommunen": []
+  },
+  {
+    "id": "792efbad7b54",
+    "title": "„Kirche für Oberberg“: Die Schwalbe-Arena in Gummersbach wird zum Chor",
+    "summary": "Zum fünften Mal lud die „Kirche für Oberberg“ zu „Oberberg singt“ in die Gummersbacher Schwalbe-Arena ein, und etwa 3500 Gäste sangen mit.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-3500-gaeste-bei-oberberg-singt-in-schwalbe-arena-1446564",
+    "published": "Tue, 22 Dec 2026 13:44:22 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-22T14:18:07.484936",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8f65d5e02452",
+    "title": "MS-Kontaktkreis: In Waldbröler Kita ein neues Zuhause gefunden",
+    "summary": "Die Selbsthilfegruppe mit 24 Mitgliedern aus dem ganzen Kreis trifft sich jeden Monat in der evangelischen Kita Sonnenstrahl in Waldbröl.",
+    "link": "https://www.ksta.de/region/oberberg/waldbroel/waldbroel-ms-kontaktkreis-findet-raum-in-kita-1446560",
+    "published": "Tue, 22 Dec 2026 13:41:53 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-22T14:18:07.485082",
+    "feed_kommunen": []
+  },
+  {
+    "id": "dbe7ee5cc812",
+    "title": "Bach bis Lennon: Die Räuber singen zum vierten Advent",
+    "summary": "Der Räuber-Chor und seine Gäste ließen beim Weihnachtskonzert in der Marienheider Monfortkirche alle Facetten des Fests erklingen.",
+    "link": "https://www.ksta.de/region/oberberg/marienheide/marienheide-weihnachtskonzert-des-chors-die-raeuber-1446557",
+    "published": "Tue, 22 Dec 2026 13:39:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-22T14:18:07.485227",
+    "feed_kommunen": []
+  },
+  {
+    "id": "84828d52fa2d",
+    "title": "Zwei Verletzte: Fast 100 Einsatzkräfte bei Dachstuhlbrand im Einsatz",
+    "summary": "Nümbrecht - Ein Zwei-Familienhaus ist zunächst nicht bewohnbar - Feuerwehr hat Notdach angefordert - Einsatz geht noch bis in den frühen Abend.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-verletzte-fast-----einsatzkraefte-bei-dachstuhlbrand-im-einsatz-a-142149",
+    "published": "Tue, 22 Dec 2026 13:38:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-22T14:18:08.345095",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7b201fcb1618",
+    "title": "Kreiskrankenhaus Waldbröl: Neues Knie mit Robotik-Hilfe für 500.000 Euro",
+    "summary": "Das Kreiskrankenhaus Waldbröl setzt bei künstlichen Kniegelenken auf das System „Cori“ und erhofft sich davon Vorteile für Patienten.",
+    "link": "https://www.ksta.de/region/oberberg/kreiskrankenhaus-waldbroel-op-roboter-fuer-kniegelenke-1446551",
+    "published": "Tue, 22 Dec 2026 13:32:44 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-22T14:18:07.485394",
+    "feed_kommunen": []
+  },
+  {
+    "id": "74c5a1a07020",
+    "title": "Steit eskaliert am Busbahnhof",
+    "summary": "Nach einer körperlichen Auseinandersetzung in der Schloßmacherstraße ermittelt die Polizei wegen Beleidigung und Körperverletzung.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/steit-eskaliert-am-busbahnhof-FCUGSPLEK5MWEF366KCEI2DKS4.html",
+    "published": "Tue, 22 Dec 2026 13:28:06 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-22T14:18:03.547270",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "02e85e983b94",
+    "title": "Paul Drux: „Der VfL gehört zu den Top-Clubs“",
+    "summary": "Der Ex-Gummersbacher Paul Drux spricht vor dem Spiel in Köln über seine Zukunft bei den Füchsen Berlin und über den VfL.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/paul-drux-ueber-vfl-gummersbach-und-fuechse-berlin-1446540",
+    "published": "Tue, 22 Dec 2026 13:22:07 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-22T14:18:07.485529",
+    "feed_kommunen": []
+  },
+  {
     "id": "e9f0dedb2ad3",
     "title": "Ablenkungsmanöver: Drei Frauen bestehlen Hausbewohnerin",
     "summary": "Lindlar - Die Unbekannten wollten Möbel besichtigen, die die Lindlarerin verkaufen wollte.",
