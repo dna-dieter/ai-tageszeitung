@@ -1,5 +1,46 @@
 [
   {
+    "id": "c809c7c86638",
+    "title": "Wipperwagen spielt turbulente Komödie",
+    "summary": "Das Amateurtheater feiert mit turbulenter Komödie 50-jähriges Bühnenjubiläum. Am 16. Januar steht ein Gastspiel im Radevormwalder Bürgerhaus an.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/wipperwagen-spielt-turbulente-komoedie-CK4A5XA6D42TYZZHU6M4XGJQJU.html",
+    "published": "Wed, 23 Dec 2026 14:56:18 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-23T15:17:49.554138",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "29d5f0fb67b3",
+    "title": "Fußgängerin bei Verkehrsunfall schwer verletzt",
+    "summary": "Engelskirchen – 22-Jährige kollidierte in Höhe der Ründerother Grundschule mit einer Frau.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/fussgaengerin-bei-verkehrsunfall-schwer-verletzt-a-142206",
+    "published": "Wed, 23 Dec 2026 14:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-23T15:17:56.578516",
+    "feed_kommunen": []
+  },
+  {
+    "id": "df4f5f06d7d1",
+    "title": "(Update 2) Engelskirchen: Fußgängerin (22) angefahren – L307 wieder frei",
+    "summary": "Update: Eine Fußgängerin (22) wurde in Engelskirchen-Ründeroth angefahren und schwer verletzt, die L307 ist seit etwa 13.30 Uhr wieder frei.",
+    "link": "https://www.news-on-tour.de/349448/engelskirchen-fussgaenger-angefahren/",
+    "published": "Wed, 23 Dec 2026 13:25:03 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-23T15:17:48.092063",
+    "feed_kommunen": []
+  },
+  {
     "id": "cd06cc73ec5f",
     "title": "Hückeswagen: Gewerbegebiet Gleisdreieck – drei Städte planen Zweckverband",
     "summary": "Hückeswagen, Remscheid und Wermelskirchen wollen das Gewerbegebiet Gleisdreieck per Zweckverband planen – die Räte sollen Ende 2027 entscheiden.",
@@ -49,19 +90,6 @@
       "wipperfuerth"
     ],
     "fetched": "2026-12-23T14:17:44.279069",
-    "feed_kommunen": []
-  },
-  {
-    "id": "5f5daa0de9b5",
-    "title": "Engelskirchen: Fußgänger am Schulzentrum angefahren – Vollsperrung",
-    "summary": "Ein Fußgänger wurde in Engelskirchen angefahren und nach derzeitigen Erkenntnissen schwer verletzt. Am Schulzentrum besteht Vollsperrung.",
-    "link": "https://www.news-on-tour.de/349448/engelskirchen-fussgaenger-angefahren/",
-    "published": "Wed, 23 Dec 2026 12:27:38 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "engelskirchen"
-    ],
-    "fetched": "2026-12-23T14:17:40.064929",
     "feed_kommunen": []
   },
   {
