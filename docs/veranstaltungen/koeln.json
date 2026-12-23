@@ -1,19 +1,8 @@
 [
   {
-    "titel": "Bücherbabys – die literarische Krabbelgruppe",
-    "datum": "23. Dez 2026",
-    "datum_raw": "2026-12-23T00:00:00",
-    "datum_bis": "",
-    "ort": "Interim Zentralbibliothek",
-    "preis": "Die Veranstaltung ist kostenlos.",
-    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41586/index.html",
-    "quelle": "Stadt Köln (Open Data)",
-    "teaser": "10:15 bis 10:45 Uhr · Im Zentrum steht die Sprach- und Sinnesförderung der Kleinsten – im Interim Zentralbibliothek."
-  },
-  {
     "titel": "Winterprogramm Ebertplatz 2026",
-    "datum": "23. Dez 2026",
-    "datum_raw": "2026-12-23T00:00:00",
+    "datum": "24. Dez 2026",
+    "datum_raw": "2026-12-24T00:00:00",
     "datum_bis": "30. Dez 2026",
     "ort": "Ebertplatz, Neustadt/Nord",
     "preis": "",
@@ -23,8 +12,8 @@
   },
   {
     "titel": "Antoni Gaudí in der Kulturkirche St. Gertrud",
-    "datum": "23. Dez 2026",
-    "datum_raw": "2026-12-23T00:00:00",
+    "datum": "24. Dez 2026",
+    "datum_raw": "2026-12-24T00:00:00",
     "datum_bis": "6. Jan 2027",
     "ort": "Sankt Gertrud, Neustadt/Nord",
     "preis": "Eintritt ist frei",
@@ -34,8 +23,8 @@
   },
   {
     "titel": "Führung durch den Skulpturenpark Köln",
-    "datum": "23. Dez 2026",
-    "datum_raw": "2026-12-23T00:00:00",
+    "datum": "24. Dez 2026",
+    "datum_raw": "2026-12-24T00:00:00",
     "datum_bis": "4. Apr 2027",
     "ort": "Skulpturenpark Köln, Neustadt/Nord",
     "preis": "Der Eintritt in den Park ist frei. Kosten für die Führungen: Erwachsene: 8 Euro,",
