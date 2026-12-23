@@ -704,6 +704,17 @@
     "teaser": "19 Uhr · Der Autor im Gespräch mit Gert Scobel. Im Rahmen unseres Kulturprogramms im Interim Zentralbibliothek."
   },
   {
+    "titel": "Kamelienausstellung",
+    "datum": "14. Jan 2027",
+    "datum_raw": "2027-01-14T00:00:00",
+    "datum_bis": "29. Mär 2027",
+    "ort": "Flora und Botanischer Garten, Riehl",
+    "preis": "Die Ausstellung ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/34710/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "10 bis 16 Uhr · Königin der Winterblüte - rund 400 Sorten sind im Botanischen Garten zu bewundern"
+  },
+  {
     "titel": "Digi:Snack Online: Deepfakes – wie KI die Wahrnehmung beeinflusst",
     "datum": "15. Jan 2027",
     "datum_raw": "2027-01-15T00:00:00",
@@ -856,6 +867,17 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41888/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "15 bis 16 Uhr · Eine bewegte Kinderlesung mit Ex-Leistungssportlerin Victoria von Eynatten. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
+  },
+  {
+    "titel": "Palmen im Winter",
+    "datum": "17. Jan 2027",
+    "datum_raw": "2027-01-17T00:00:00",
+    "datum_bis": "",
+    "ort": "Flora und Botanischer Garten, Riehl",
+    "preis": "7 Euro für Erwachsene  4 Euro ermäßigt (Kinder, Schüler*innen, Studierende, Mitg",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41895/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Um 11 Uhr · Botanische Themenführung"
   },
   {
     "titel": "Einführung für Schulen in die Anwendung Edumaps",
@@ -1210,6 +1232,28 @@
     "teaser": "15 bis 16 Uhr · Mitmach-Lesung mit Klara Zimtschnecke. Im Rahmen von Sonntags in der Bibliothek im Interim der Zentralbibliothek."
   },
   {
+    "titel": "Impulse für Natur, Wald und Stadt",
+    "datum": "24. Jan 2027",
+    "datum_raw": "2027-01-24T00:00:00",
+    "datum_bis": "",
+    "ort": "Freundeskreis Haus des Waldes e. V., Eil",
+    "preis": "Die Teilnahme ist kostenlos.",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41899/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "ab 11 Uhr · Die Schutzgemeinschaft Deutscher Wald e. V. lädt zu den Leidenhausener Gesprächen ein"
+  },
+  {
+    "titel": "Was machen die Pflanzen im Winter?",
+    "datum": "24. Jan 2027",
+    "datum_raw": "2027-01-24T00:00:00",
+    "datum_bis": "",
+    "ort": "Flora und Botanischer Garten, Riehl",
+    "preis": "7 Euro für Erwachsene  4 Euro ermäßigt (Kinder, Schüler*innen, Studierende, Mitg",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41897/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Um 11 Uhr · Botanische Themenführung"
+  },
+  {
     "titel": "Edumaps in der Praxis – Offene Sprechstunde für Schulen",
     "datum": "25. Jan 2027",
     "datum_raw": "2027-01-25T00:00:00",
@@ -1494,5 +1538,16 @@
     "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41667/index.html",
     "quelle": "Stadt Köln (Open Data)",
     "teaser": "14 bis 17 Uhr · Die fjmk bastelt und programmiert mit euch im Rahmen von Sonntags in der Bibliothek im Interim Zentralbibliothek."
+  },
+  {
+    "titel": "Kamelien - Rosen des Winters",
+    "datum": "31. Jan 2027",
+    "datum_raw": "2027-01-31T00:00:00",
+    "datum_bis": "",
+    "ort": "Flora und Botanischer Garten, Riehl",
+    "preis": "7 Euro für Erwachsene  4 Euro ermäßigt (Kinder, Schüler*innen, Studierende, Mitg",
+    "link": "https://www.stadt-koeln.de/leben-in-koeln/veranstaltungen/daten/41898/index.html",
+    "quelle": "Stadt Köln (Open Data)",
+    "teaser": "Um 11 Uhr · Botanische Themenführung"
   }
 ]

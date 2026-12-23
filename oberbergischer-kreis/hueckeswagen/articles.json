@@ -1,5 +1,18 @@
 [
   {
+    "id": "cd06cc73ec5f",
+    "title": "Hückeswagen: Gewerbegebiet Gleisdreieck – drei Städte planen Zweckverband",
+    "summary": "Hückeswagen, Remscheid und Wermelskirchen wollen das Gewerbegebiet Gleisdreieck per Zweckverband planen – die Räte sollen Ende 2027 entscheiden.",
+    "link": "https://www.news-on-tour.de/349457/hueckeswagen-gleisdreieck-gewerbegebiet/",
+    "published": "Wed, 23 Dec 2026 13:10:53 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-23T14:17:40.064635",
+    "feed_kommunen": []
+  },
+  {
     "id": "58f1282b818d",
     "title": "Hückeswagen: Schlossumbau schreitet voran – Arbeiten an Dach und Rohbau",
     "summary": "Beim Schlossumbau in Hückeswagen kamen eine verborgene Treppe und eine alte Flaschenpost zum Vorschein; Ende 2028 soll der Umbau fertig sein.",
@@ -11,6 +24,21 @@
     ],
     "fetched": "2026-12-23T13:17:58.387532",
     "feed_kommunen": []
+  },
+  {
+    "id": "8fc064bdcbd6",
+    "title": "Drei Städte, ein gemeinsames Gewerbegebiet: Zweckverband für das Gleisdreieck geplant",
+    "summary": "Hückeswagen, Remscheid und Wermelskirchen wollen bei der Entwicklung des interkommunalen Gewerbegebiets Gleisdreieck in Bergisch Born künftig noch enger zusammenarbeiten.",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/drei-staedte-ein-gemeinsames-gewerbegebiet-zweckverband-fuer-das-gleisdreieck-geplant-900000784-37660.html?rubrik=900000003",
+    "published": "Wed, 23 Dec 2026 11:40:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-23T14:17:49.478616",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
   },
   {
     "id": "b7b6e2d32160",

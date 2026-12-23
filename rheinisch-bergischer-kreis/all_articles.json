@@ -1,5 +1,59 @@
 [
   {
+    "id": "2fe35e1e4444",
+    "title": "„Fährst du, obwohl wir alle zusammen sind?“ – Ein Feuerwehrmann über Weihnachten",
+    "summary": "An Weihnachten will niemand ausrücken müssen – denn ein Einsatz bedeutet, dass jemand in Not ist. Jens Knipper von der Freiwilligen Feuerwehr Burscheid über Heiligabend im Dienst. Und die Frage: „Fährst du, obwohl wir alle zusammen sind?“",
+    "link": "https://www.rga.de/lokales/rheinisch-bergischer-kreis/burscheid/faehrst-du-obwohl-wir-alle-zusammen-sind-ein-feuerwehrmann-ueber-weihnachten-FQOAJDXTDRBDRECR746TMQYBWI.html",
+    "published": "Wed, 23 Dec 2026 13:30:00 +0100",
+    "source": "RGA Burscheid",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2026-12-23T14:16:11.408436",
+    "feed_kommunen": [
+      "burscheid"
+    ]
+  },
+  {
+    "id": "07bbff9b334e",
+    "title": "„In letzter Sekunde“: Ballettschule tanzt eigenes Weihnachtsmärchen",
+    "summary": "Die Ballettschule „Assemblé“ bringt mit „In letzter Sekunde“ ein eigenes Weihnachtsmärchen auf die Bühne des Bergischen Löwen.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/bergischer-loewe-ballettschule-assembl-zeigt-maerchen-1447418",
+    "published": "Wed, 23 Dec 2026 12:49:22 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-23T14:16:13.706280",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ef8d03d8f77a",
+    "title": "Sülzbrücke voll gesperrt: Hoffnungsthal ab April 2027 eine Sackgasse",
+    "summary": "Ab dem 27. April 2027 ist die Sülzbrücke voll gesperrt, womöglich bis Sommer 2028. Eng wird es, wenn die Brücke in Lehmbach nicht rechtzeitig fertig ist.",
+    "link": "https://www.ksta.de/region/rhein-berg/roesrath-suelzbruecke-ab-april-2027-voll-gesperrt-1447412",
+    "published": "Wed, 23 Dec 2026 12:44:35 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "roesrath"
+    ],
+    "fetched": "2026-12-23T14:16:13.706433",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c8f83376b216",
+    "title": "Erste Hallen fallen: Rat will mindestens 400 Mieter bis Ende 2030",
+    "summary": "Auf dem früheren Fabrikgelände fallen die ersten von 18 Gebäuden, und der Stadtrat will, dass dort bis Ende 2030 mindestens 400 Menschen wohnen.",
+    "link": "https://www.ksta.de/region/rhein-berg/bergisch-gladbach/zanders-gelaende-rat-plant-400-mieter-bis-ende-2030-1447397",
+    "published": "Wed, 23 Dec 2026 12:40:34 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-23T14:16:13.706576",
+    "feed_kommunen": []
+  },
+  {
     "id": "b394c7401a8d",
     "title": "POL-RBK: Bergisch Gladbach - Einbruch in Schuhgeschäft",
     "summary": "Bergisch Gladbach (ots) - Am Dienstagabend (22.12) versuchten bislang unbekannte Täter gegen 21:47 Uhr in ein Schuhgeschäft an der Hauptstraße in der Innenstadt einzubrechen. Durch Auslösung einer Alarmanlage wurden die Täter vermutlich ...",
