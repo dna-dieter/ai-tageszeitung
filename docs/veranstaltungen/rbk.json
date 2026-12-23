@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Refrather Weihnachtsdorf",
-    "datum": "23. Dez 2026",
-    "datum_raw": "2026-12-23T15:00:00+01:00",
-    "ort": "Peter Bürling, Peter-Bürling Platz, 51427 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.refrather-weihnachtsdorf.de/",
-    "quelle": "Das Bergische",
-    "teaser": "Vom 16. November bis 23. Dezember 2026 öffnet das Refrather Weihnachtsdorf seine Pforten. Feiern und genießen mitten im Herzen Refraths: Euch erwartet ein stimmungsvoller Markt mit kulinarischen Advents-Klassikern und li"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "23. Dez 2026",
     "datum_raw": "2026-12-23T17:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Leichte Rundwanderung ab Bergisch Gladbach-Paffrath. Wir gehen auf naturnahen Wegen mit wenig Steigung, machen an Haltepunkten Beweglichkeitsübungen und vermitteln Wissenswertes rund um unsere Gesundheit. Wanderführer: M"
+  },
+  {
+    "titel": "Yoga im Waldhotel",
+    "datum": "4. Feb 2027",
+    "datum_raw": "2027-02-04T00:00:00+01:00",
+    "ort": "Romantik Waldhotel Mangold, Am Milchbornbach 39-43, 51429 Bergisch Gladbach",
+    "preis": "ab 526 €",
+    "link": "https://waldhotel.de/yoga-retreat#yoga-programm",
+    "quelle": "Das Bergische",
+    "teaser": "Morgens auf die Yogamatte, danach in Ruhe frühstücken. Draußen wartet der Wald, abends ein schönes Menü. Und dazwischen bleibt Zeit für Dich. Von Weiberfastnacht bis Karnevalssonntag lädt das Waldhotel Mangold zum ersten"
   }
 ]
