@@ -1,5 +1,33 @@
 [
   {
+    "id": "0a9cea954051",
+    "title": "Amtliche Bekanntmachung",
+    "summary": "Änderungssatzung über die Straßenreinigung und die Erhebung von Straßenreinigungsgebühren",
+    "link": "https://wipperfuerth.de/fileadmin/redaktion/_Nachrichten_TopThemen/Bekanntmachungen_Anlagen/2026/V._AEnderungssatzung_ueber_die_Strassenreinigung_und_die_Erhebung_von_Strassenreinigungsgebuehren_AEnderung_01_2027.pdf",
+    "published": "Wed, 23 Dec 2026 10:50:07 +0100",
+    "source": "Stadt Wipperfürth (offiziell)",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-23T11:17:50.288497",
+    "feed_kommunen": [
+      "wipperfuerth"
+    ]
+  },
+  {
+    "id": "08609660c128",
+    "title": "Einbrecher plündern mehrere Kellerabteile",
+    "summary": "Wiehl - Unbekannte stiegen in ein Mehrfamilienhaus in der Oberwiehler Straße ein.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/einbrecher-pl--ndern-mehrere-kellerabteile-a-142181",
+    "published": "Wed, 23 Dec 2026 10:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:53.380892",
+    "feed_kommunen": []
+  },
+  {
     "id": "27ac22f93661",
     "title": "Weihnachtsgruß der Bürgermeisterin Larissa Weber",
     "summary": "Liebe Waldbrölerinnen und Waldbröler, wenn die Lichter in unseren Straßen und Fenstern erstrahlen, weihnachtliche Düfte in der Luft liegen und die Vorfreude auf das Fest wächst, beginnt eine besondere Zeit […]",
@@ -26,6 +54,21 @@
     ],
     "fetched": "2026-12-23T10:17:43.758668",
     "feed_kommunen": []
+  },
+  {
+    "id": "b7b6e2d32160",
+    "title": "Wochenmarkt findet auch Heiligabend und Neujahr statt",
+    "summary": "An den Donnerstagen 24. Dezember und 31. Dezember findet in Hückeswagen der Wochenmarkt statt.",
+    "link": "https://www.hueckeswagen.de/portal/meldungen/wochenmarkt-findet-auch-heiligabend-und-neujahr-statt-900000782-37660.html?rubrik=900000001",
+    "published": "Wed, 23 Dec 2026 10:09:00 +0100",
+    "source": "Schloss-Stadt Hückeswagen (offiziell)",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-23T11:17:59.247741",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
   },
   {
     "id": "3f0db9168aeb",
@@ -208,21 +251,6 @@
     ],
     "fetched": "2026-12-23T08:17:47.455355",
     "feed_kommunen": []
-  },
-  {
-    "id": "99ae06ee3ce0",
-    "title": "Amtliche Bekanntmachung",
-    "summary": "Widmung von Straßen und Wegen für den öffentlichen Verkehr",
-    "link": "https://wipperfuerth.de/fileadmin/redaktion/_Nachrichten_TopThemen/Bekanntmachungen_Anlagen/2026/OEffentliche_Bekanntmachung_digital_mit_Karte.pdf",
-    "published": "Wed, 23 Dec 2026 07:55:24 +0100",
-    "source": "Stadt Wipperfürth (offiziell)",
-    "kommunen": [
-      "wipperfuerth"
-    ],
-    "fetched": "2026-12-23T08:17:44.308063",
-    "feed_kommunen": [
-      "wipperfuerth"
-    ]
   },
   {
     "id": "d943cdfff0cd",
@@ -70758,6 +70786,36 @@
       "wiehl"
     ],
     "fetched": "2026-12-17T15:17:58.628601",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "e79cd9101808",
+    "title": "Parken und per Handy zahlen",
+    "summary": "Einen Parkplatz gefunden, aber kein Kleingeld für den Automaten zur Hand? Ab dem neuen Jahr in Wiehl kein Problem mehr: Dann können Parkgebühren per Mobiltelefon bezahlt werden.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9661-parken-und-per-handy-zahlen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:55.524382",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "d39b0553902e",
+    "title": "Bilderbuch-Kino mit dem kleinen Siebenschläfer",
+    "summary": "Beim ersten Vorlesenachmittag des neuen Jahres in der Stadtbücherei Wiehl geht es am 13. Januar 2027 um zwei Bücher zum Thema Freundschaft. Eingeladen sind Vier- bis Sechsjährige.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9649-bilderbuch_kino-mit-dem-kleinen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:55.524504",
     "feed_kommunen": [
       "wiehl"
     ]

@@ -1,5 +1,18 @@
 [
   {
+    "id": "08609660c128",
+    "title": "Einbrecher plündern mehrere Kellerabteile",
+    "summary": "Wiehl - Unbekannte stiegen in ein Mehrfamilienhaus in der Oberwiehler Straße ein.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/einbrecher-pl--ndern-mehrere-kellerabteile-a-142181",
+    "published": "Wed, 23 Dec 2026 10:30:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:53.380892",
+    "feed_kommunen": []
+  },
+  {
     "id": "bd1bcc1ac57b",
     "title": "Radevormwald & Wiehl: Auto mit Farbe besprüht – Einbrecher plündern Keller",
     "summary": "Unbekannte besprühten in Radevormwald einen geparkten Ford Mondeo mit schwarzer Farbe, in Wiehl plünderten Einbrecher mehrere Kellerabteile.",
@@ -7369,6 +7382,36 @@
       "wiehl"
     ],
     "fetched": "2026-12-17T15:17:58.628601",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "e79cd9101808",
+    "title": "Parken und per Handy zahlen",
+    "summary": "Einen Parkplatz gefunden, aber kein Kleingeld für den Automaten zur Hand? Ab dem neuen Jahr in Wiehl kein Problem mehr: Dann können Parkgebühren per Mobiltelefon bezahlt werden.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9661-parken-und-per-handy-zahlen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:55.524382",
+    "feed_kommunen": [
+      "wiehl"
+    ]
+  },
+  {
+    "id": "d39b0553902e",
+    "title": "Bilderbuch-Kino mit dem kleinen Siebenschläfer",
+    "summary": "Beim ersten Vorlesenachmittag des neuen Jahres in der Stadtbücherei Wiehl geht es am 13. Januar 2027 um zwei Bücher zum Thema Freundschaft. Eingeladen sind Vier- bis Sechsjährige.",
+    "link": "https://www.wiehl.de/aktuelles/nachrichten/9649-bilderbuch_kino-mit-dem-kleinen.html",
+    "published": "",
+    "source": "Stadt Wiehl (offiziell)",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-23T11:17:55.524504",
     "feed_kommunen": [
       "wiehl"
     ]
