@@ -1,5 +1,44 @@
 [
   {
+    "id": "e3f78db71111",
+    "title": "(Update 2) Nümbrecht: Dachstuhlbrand in Spreitgen – wohl technischer Defekt",
+    "summary": "Update: Ursache des Dachstuhlbrands in Nümbrecht-Spreitgen war nach ersten Erkenntnissen der Polizei ein Defekt an einem Sicherungskasten.",
+    "link": "https://www.news-on-tour.de/349312/nuembrecht-dachstuhlbrand-in-spreitgen/",
+    "published": "Wed, 23 Dec 2026 12:04:58 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "nuembrecht"
+    ],
+    "fetched": "2026-12-23T13:17:58.387387",
+    "feed_kommunen": []
+  },
+  {
+    "id": "58f1282b818d",
+    "title": "Hückeswagen: Schlossumbau schreitet voran – Arbeiten an Dach und Rohbau",
+    "summary": "Beim Schlossumbau in Hückeswagen kamen eine verborgene Treppe und eine alte Flaschenpost zum Vorschein; Ende 2028 soll der Umbau fertig sein.",
+    "link": "https://www.news-on-tour.de/349441/hueckeswagen-schlossumbau/",
+    "published": "Wed, 23 Dec 2026 12:03:35 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-23T13:17:58.387532",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8eb1fbea3526",
+    "title": "2027 wird ein ganz besonderes Jahr!",
+    "summary": "Lindlar – Frohe Weihnachten und auf ein besonderes Jubiläumsjahr 2027!",
+    "link": "http://www.oberberg-aktuell.de/hausbau/-----wird-ein-ganz-besonderes-jahr--a-142184",
+    "published": "Wed, 23 Dec 2026 12:38:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-23T13:18:04.398624",
+    "feed_kommunen": []
+  },
+  {
     "id": "b02ce38be079",
     "title": "Erfolgreiche Prüflinge beim TV Becketal",
     "summary": "Gummersbach - Alle angetretenen Sportler durften ihren nächsthöheren Gürtel in Empfang nehmen.",
@@ -504,19 +543,6 @@
       "gummersbach"
     ],
     "fetched": "2026-12-22T16:18:17.758327",
-    "feed_kommunen": []
-  },
-  {
-    "id": "d6f395d35d16",
-    "title": "Nümbrecht: Dachstuhlbrand in Spreitgen – Haus laut Berichten unbewohnbar",
-    "summary": "Beim Dachstuhlbrand in Nümbrecht-Spreitgen wurden Berichten zufolge zwei Bewohner leicht verletzt, rund 90 Einsatzkräfte waren vor Ort.",
-    "link": "https://www.news-on-tour.de/349312/nuembrecht-dachstuhlbrand-in-spreitgen/",
-    "published": "Tue, 22 Dec 2026 14:21:26 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "nuembrecht"
-    ],
-    "fetched": "2026-12-22T16:18:17.758506",
     "feed_kommunen": []
   },
   {
