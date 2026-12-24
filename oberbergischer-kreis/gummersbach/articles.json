@@ -1,5 +1,44 @@
 [
   {
+    "id": "0a9ff0746b72",
+    "title": "Notfälle: Feuerwehr zieht an Heiligabend Pferd aus Schlammwiese",
+    "summary": "Schweres Gerät und beruhigende Worte: In Gummersbach helfen Feuerwehr und Besitzer einem Pferd aus misslicher Lage. Geschwächt, aber unverletzt kommt das Tier frei.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/feuerwehr-zieht-an-heiligabend-pferd-aus-schlammwiese-1448099",
+    "published": "Thu, 24 Dec 2026 16:11:28 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-24T16:17:40.309834",
+    "feed_kommunen": []
+  },
+  {
+    "id": "ac2885e837b8",
+    "title": "Pferd im Schlamm: Tierrettung an Heiligabend in Gummersbach",
+    "summary": "An Heiligabend befreite die Feuerwehr in Gummersbach ein Pferd aus einer schlammigen Weide. Der Besitzer hofft nun auf eine gute Genesung.",
+    "link": "https://www.ksta.de/region/oberberg/gummersbach/gummersbach-feuerwehr-rettet-pferd-aus-schlamm-1448095",
+    "published": "Thu, 24 Dec 2026 16:07:24 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-24T16:17:40.309957",
+    "feed_kommunen": []
+  },
+  {
+    "id": "38e28cc5f498",
+    "title": "Tierrettung an Heiligabend: Pferd steckte tief im Schlamm fest",
+    "summary": "Gummersbach - Das Tier konnte aus der misslichen Lage befreit werden, war aber sehr erschöpft.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/tierrettung-an-heiligabend--pferd-steckte-tief-im-schlamm-fest-a-142246",
+    "published": "Thu, 24 Dec 2026 15:32:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-24T16:17:41.353193",
+    "feed_kommunen": []
+  },
+  {
     "id": "fa79566428be",
     "title": "VfL Gummersbach: Operation:WM-Aus für Häseler und Roganovic",
     "summary": "Der VfL Gummersbach muss nach schweren Fußverletzungen im Spiel gegen Berlin auf Roganovic und Häseler verzichten, die operiert werden müssen.",
