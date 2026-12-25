@@ -10,16 +10,6 @@
     "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
-    "titel": "Natale Italiano - Weihnachten zwischen Dolce Vita und Pop",
-    "datum": "25. Dez 2026",
-    "datum_raw": "2026-12-25T18:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 269 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/1-weihnachtsfeiertag",
-    "quelle": "Das Bergische",
-    "teaser": "Erlebe einen besonderen Weihnachtsabend voller Rhythmus, Genuss & festlichem Weihnachtszauber! Der gebürtige Italiener Joyello begeistert mit seiner unverwechselbaren Stimme, seiner Bühnenpräsenz und einem Repertoire, da"
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "25. Dez 2026",
     "datum_raw": "2026-12-25T19:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Theologie für Alle - Theologisches Wochenende im Kardinal Schulte Haus „Wenn und wie alles zu Ende geht“ Themen und Perspektiven der biblischen Apokalyptik und der christlichen Erwartung Referent: Pfarrer Jonas Marquardt"
+  },
+  {
+    "titel": "Sportlich auf den Spuren des Bergbaus um Rösrath ",
+    "datum": "7. Feb 2027",
+    "datum_raw": "2027-02-07T10:00:00+01:00",
+    "ort": "Bahnhof Rösrath-Hoffnungsthal, Rotdornallee, 51503 Rösrath",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Die Wanderung führt uns auf dem Bergbauweg von Hoffnungsthal über den Lüderich nach Bleifeld und zurück.Gästeführer: Marcus AligTreffpunkt: 10:00 Bahnhof Rösrath-HoffnungsthalAnmeldung: bis 06.02.2027 18:00 nur per Mail "
   }
 ]
