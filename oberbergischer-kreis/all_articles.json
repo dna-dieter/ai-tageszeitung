@@ -1,5 +1,97 @@
 [
   {
+    "id": "aa8428ca7591",
+    "title": "Der Frust ist dem Weihnachtsfrieden gewichen",
+    "summary": "Waldbröl - Zwei junge Männer mussten sich vor dem Amtsgericht verantworten – Disput an Tankstelle eskalierte.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/der-frust-ist-dem-weihnachtsfrieden-gewichen-a-142119",
+    "published": "Fri, 25 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-25T12:18:05.556498",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0997202ad428",
+    "title": "Am Steuer eingeschlafen: Auto kollidiert mit Brücke",
+    "summary": "Gummersbach – 48-Jähriger wird bei Unfall auf der L 323 schwer verletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/am-steuer-eingeschlafen--auto-kollidiert-mit-br--cke-a-142276",
+    "published": "Fri, 25 Dec 2026 11:39:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-25T12:18:05.556595",
+    "feed_kommunen": []
+  },
+  {
+    "id": "acaeffdb8993",
+    "title": "POL-GM: 48-Jähriger bei Autounfall schwer verletzt",
+    "summary": "Gummersbach (ots) - Ein 48-Jähriger aus Gummersbach fuhr am Donnerstag (24. Dezember) gegen 01:10 Uhr auf der L323. In Höhe der Ortschaft Drieberhausen, im Bereich einer Linkskurve, kam er von der Straße ab und kollidierte mit einer Brücke. Bei ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416271",
+    "published": "Fri, 25 Dec 2026 11:15:07 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2026-12-25T12:18:04.267374",
+    "feed_kommunen": []
+  },
+  {
+    "id": "df76b3c95a61",
+    "title": "POL-GM: Terrassentür eingeschlagen",
+    "summary": "Waldbröl (ots) - Einbrecher haben sich am Mittwoch (23. Dezember) gegen 18:35 Uhr Zugang zu einem Einfamilienhaus im Bitzenweg verschafft. Die Unbekannten deckten eine Überwachungskamera ab, schlugen dann eine Terrassentür ein. Nach aktuellem ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416270",
+    "published": "Fri, 25 Dec 2026 11:15:04 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-25T12:18:04.267552",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8a318e5d72ac",
+    "title": "POL-GM: Schmuck bei Einbruch erbeutet",
+    "summary": "Nümbrecht (ots) - Zwischen 14 Uhr und 21:30 Uhr am Donnerstag (24. Dezember) brachen Unbekannte in ein Einfamilienhaus in der Wiehler Straße ein. Die Einbrecher hebelten eine Kellertür auf und durchwühlten dann sämtliche Räume im Haus. Sie ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416269",
+    "published": "Fri, 25 Dec 2026 11:15:01 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "nuembrecht",
+      "wiehl"
+    ],
+    "fetched": "2026-12-25T12:18:04.267701",
+    "feed_kommunen": []
+  },
+  {
+    "id": "e5bd60f207b3",
+    "title": "POL-GM: Fahrrad aus Keller gestohlen",
+    "summary": "Waldbröl (ots) - Im Ernst-Wiechert-Weg haben sich Unbekannte unbefugt Zugang zum Keller eines Mehrfamilienhauses verschafft. Zwischen 17 Uhr am Montag (21. Dezember) und 17 Uhr am Mittwoch entwendeten die Unbekannten ein blaues Damenrad der Marke ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416265",
+    "published": "Fri, 25 Dec 2026 11:10:03 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-25T12:18:04.267871",
+    "feed_kommunen": []
+  },
+  {
+    "id": "29f0749716bc",
+    "title": "POL-GM: Einbrecher steigen in Werkstatt ein",
+    "summary": "Marienheide (ots) - Zwischen 8 Uhr am Dienstag (22. Dezember) und 8 Uhr am Mittwoch verschafften sich Unbekannte Zugang zu einer Werkstatt in der Wiesenstraße. Sie hebelten gewaltsam einen Nebeneingang auf und lösten dabei einen Alarm aus. Beute ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416264",
+    "published": "Fri, 25 Dec 2026 11:10:01 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "marienheide"
+    ],
+    "fetched": "2026-12-25T12:18:04.268040",
+    "feed_kommunen": []
+  },
+  {
     "id": "85124947ffed",
     "title": "Goalgetter wechselt zurück nach Derschlag",
     "summary": "Gummersbach – Der A-Ligist verpflichtet einen torgefährlichen Angreifer mit Borussia-Vergangenheit.",
