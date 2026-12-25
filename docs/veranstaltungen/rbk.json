@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Advents- und Weihnachtsbrunch",
-    "datum": "25. Dez 2026",
-    "datum_raw": "2026-12-25T12:30:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 152 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/angebote/saisonale-angebote/weihnachten/weihnachtsbrunch",
-    "quelle": "Das Bergische",
-    "teaser": "Genießen Sie die traditionelle Vorweihnachtzeit und freuen sich zusammen mit Ihrer Familie, Freunden oder Kollegen auf weihnachtliche Köstlichkeiten und feine Gerichte. Was kann es Schöneres geben, als in der Vorweihnach"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "25. Dez 2026",
     "datum_raw": "2026-12-25T17:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://waldhotel.de/yoga-retreat#yoga-programm",
     "quelle": "Das Bergische",
     "teaser": "Morgens auf die Yogamatte, danach in Ruhe frühstücken. Draußen wartet der Wald, abends ein schönes Menü. Und dazwischen bleibt Zeit für Dich. Von Weiberfastnacht bis Karnevalssonntag lädt das Waldhotel Mangold zum ersten"
+  },
+  {
+    "titel": "Theologisches Wochenende im Kardinal Schulte Haus in Bensberg",
+    "datum": "6. Feb 2027",
+    "datum_raw": "2027-02-06T10:00:00+01:00",
+    "ort": "Kardinal Schulte Haus, Overather Straße 51-53, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Theologie für Alle - Theologisches Wochenende im Kardinal Schulte Haus „Wenn und wie alles zu Ende geht“ Themen und Perspektiven der biblischen Apokalyptik und der christlichen Erwartung Referent: Pfarrer Jonas Marquardt"
   }
 ]
