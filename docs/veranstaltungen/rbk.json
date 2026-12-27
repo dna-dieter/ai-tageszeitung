@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Tea & Elegance im Jan Wellem",
-    "datum": "27. Dez 2026",
-    "datum_raw": "2026-12-27T15:00:00+01:00",
-    "ort": "Grandhotel Schloss Bensberg, Kadettenstraße, 51429 Bergisch Gladbach",
-    "preis": "ab 59 €",
-    "link": "https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/restaurants-und-bars/schlossrestaurant-jan-wellem/tea-elegance-im-jan-wellem",
-    "quelle": "Das Bergische",
-    "teaser": "Der besondere Afternoon Tea am Sonntagnachmittag im Restaurant Jan Wellem. Wir laden Sie in das Restaurant Jan Wellem zu einem stilvollen Nachmittag voller Genuss, Eleganz und kulinarischer Raffinesse ein. Ganz im Geiste"
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "27. Dez 2026",
     "datum_raw": "2026-12-27T18:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Die Wanderung führt uns auf dem Bergbauweg von Hoffnungsthal über den Lüderich nach Bleifeld und zurück.Gästeführer: Marcus AligTreffpunkt: 10:00 Bahnhof Rösrath-HoffnungsthalAnmeldung: bis 06.02.2027 18:00 nur per Mail "
+  },
+  {
+    "titel": "Wein & Crime bei Kork & Kante in Bechen",
+    "datum": "13. Feb 2027",
+    "datum_raw": "2027-02-13T18:00:00+01:00",
+    "ort": "Weinhandel Kork & Kante, Kölner Str. 382, 51515 Kürten",
+    "preis": "ab 80 €",
+    "link": "https://korkundkante.de/products/wein-crime-13-02-2027-bei-kork-kante-bechen",
+    "quelle": "Das Bergische",
+    "teaser": "Tauche ein in eine Welt voller Spannung und Genuss! Am Samstag, den 13. Februar 2027 laden wir Dich herzlich zu einem besonderen Abend bei Kork & Kante ein. Freu Dich auf eine einzigartige Kombination aus Weinprobe und i"
   }
 ]
