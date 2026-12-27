@@ -1,5 +1,49 @@
 [
   {
+    "id": "f91684198417",
+    "title": "Gummersbach: Erdrutsch unterbricht RB 25 – fünf Busse ersetzen die Züge",
+    "summary": "Nach einem Erdrutsch fahren zwischen Dieringhausen und Ründeroth keine Züge der RB 25, das Ende der Sperrung kann die Bahn noch nicht abschätzen.",
+    "link": "https://www.news-on-tour.de/349812/gummersbach-erdrutsch-rb-25/",
+    "published": "Sun, 27 Dec 2026 16:39:27 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "engelskirchen",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-27T18:17:29.696620",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f571304ac75e",
+    "title": "Wiehl: Einbrecher stehlen in Tierarztpraxis – dazu vier weitere Polizeimeldungen",
+    "summary": "In eine Tierarztpraxis in Wiehl sind Unbekannte eingebrochen – außerdem Einbruch in Radevormwald, Taten in Engelskirchen und Wipperfürth.",
+    "link": "https://www.news-on-tour.de/349813/wiehl-tierarztpraxis-einbruch/",
+    "published": "Sun, 27 Dec 2026 16:38:21 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wipperfuerth",
+      "wiehl",
+      "engelskirchen",
+      "radevormwald"
+    ],
+    "fetched": "2026-12-27T18:17:29.696711",
+    "feed_kommunen": []
+  },
+  {
+    "id": "008ae7724d0b",
+    "title": "Teilausfälle und Verspätungen: Erdrutsch: Bahnstrecke bei Gummersbach gesperrt",
+    "summary": "Die Strecke zwischen Gummersbach-Dieringhausen und Ründeroth östlich von Köln ist aktuell nicht befahrbar. Fahrgäste der RB 25 müssen sich auf Einschränkungen einstellen.",
+    "link": "https://www.rundschau-online.de/region/oberberg/erdrutsch-bahnstrecke-bei-gummersbach-gesperrt-1449032",
+    "published": "Sun, 27 Dec 2026 16:23:31 +0100",
+    "source": "Kölnische Rundschau Oberberg",
+    "kommunen": [
+      "engelskirchen",
+      "gummersbach"
+    ],
+    "fetched": "2026-12-27T18:17:34.285538",
+    "feed_kommunen": []
+  },
+  {
     "id": "75a95e242a1c",
     "title": "Ersatzverkehr: RB 25-Strecke in Oberberg nach Erdrutsch gesperrt",
     "summary": "Nach einem Erdrutsch ist die Strecke der RB 25 zwischen Dieringhausen und Ründeroth gesperrt. Ein Ersatzverkehr mit Bussen wurde eingerichtet.",
