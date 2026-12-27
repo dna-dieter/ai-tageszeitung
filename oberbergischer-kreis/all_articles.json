@@ -1,5 +1,18 @@
 [
   {
+    "id": "1d2e7e914b92",
+    "title": "Lindlar: Techniktag mit alten Treckern – „Junge Dame gesucht“ (41 Leserfotos)",
+    "summary": "Dampfspritze von 1901, Lanz, Deutz und ein Laster mit dem Schild „Junge Dame gesucht“: Techniktag Lindlar vom Juli 2026 in 41 Leserfotos.",
+    "link": "https://www.news-on-tour.de/349859/techniktag-lindlar-traktoren/",
+    "published": "Sun, 27 Dec 2026 19:16:05 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-27T20:18:11.942897",
+    "feed_kommunen": []
+  },
+  {
     "id": "2bf64f5d7fd0",
     "title": "Brennender Adventskranz ruft die Feuerwehr auf den Plan",
     "summary": "Gummersbach - Brand in Dachgeschosswohnung in Windhagen konnte schnell gelöscht werden - Verletzte gab es nicht zu beklagen.",
@@ -56,17 +69,17 @@
     "feed_kommunen": []
   },
   {
-    "id": "008ae7724d0b",
+    "id": "d68d375d8626",
     "title": "Teilausfälle und Verspätungen: Erdrutsch: Bahnstrecke bei Gummersbach gesperrt",
     "summary": "Die Strecke zwischen Gummersbach-Dieringhausen und Ründeroth östlich von Köln ist aktuell nicht befahrbar. Fahrgäste der RB 25 müssen sich auf Einschränkungen einstellen.",
-    "link": "https://www.rundschau-online.de/region/oberberg/erdrutsch-bahnstrecke-bei-gummersbach-gesperrt-1449032",
+    "link": "https://www.ksta.de/region/oberberg/erdrutsch-bahnstrecke-bei-gummersbach-gesperrt-1449032",
     "published": "Sun, 27 Dec 2026 16:23:31 +0100",
-    "source": "Kölnische Rundschau Oberberg",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
     "kommunen": [
-      "engelskirchen",
-      "gummersbach"
+      "gummersbach",
+      "engelskirchen"
     ],
-    "fetched": "2026-12-27T18:17:34.285538",
+    "fetched": "2026-12-27T20:18:16.531711",
     "feed_kommunen": []
   },
   {
