@@ -1,5 +1,18 @@
 [
   {
+    "id": "75a95e242a1c",
+    "title": "Ersatzverkehr: RB 25-Strecke in Oberberg nach Erdrutsch gesperrt",
+    "summary": "Nach einem Erdrutsch ist die Strecke der RB 25 zwischen Dieringhausen und Ründeroth gesperrt. Ein Ersatzverkehr mit Bussen wurde eingerichtet.",
+    "link": "https://www.ksta.de/region/oberberg/rb-25-nach-erdrutsch-gesperrt-ersatzverkehr-eingerichtet-1448864",
+    "published": "Sun, 27 Dec 2026 10:29:12 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-27T12:16:16.155882",
+    "feed_kommunen": []
+  },
+  {
     "id": "6b6a3b6d2e65",
     "title": "Brand in Hebborner Pizzeria – Feuerwehr rettet zwei Menschen",
     "summary": "In einer Pizzeria an der Odenthaler Straße ist am frühen Sonntagmorgen ein Feuer ausgebrochen. Zwei Menschen im ersten Obergeschoss des Wohn- und Geschäftshauses brachte die Feuerwehr über eine Drehleiter in Sicherheit.",
@@ -7,7 +20,8 @@
     "published": "Sun, 27 Dec 2026 09:20:38 +0000",
     "source": "iGL Bürgerportal Bergisch Gladbach",
     "kommunen": [
-      "odenthal"
+      "odenthal",
+      "bergisch-gladbach"
     ],
     "fetched": "2026-12-27T11:15:50.048675",
     "feed_kommunen": []
