@@ -1,5 +1,20 @@
 [
   {
+    "id": "0ea211a7e1e4",
+    "title": "Erdrutsch: RB25-Strecke bleibt gesperrt",
+    "summary": "Oberberg - Behinderungen auf der Regionalbahn-Strecke - Ersatzverkehr mit Bussen eingerichtet - Geologische Begutachtung durch Experten (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+    "published": "Mon, 28 Dec 2026 14:50:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten",
+      "gummersbach",
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-28T15:18:19.714006",
+    "feed_kommunen": []
+  },
+  {
     "id": "3903d6017239",
     "title": "Heiligabend im Kreißsaal: Studentin im ersten Weihnachtsdienst",
     "summary": "Hebammenstudentin Isabella Hofmann erlebte am Klinikum Gummersbach ihren ersten Heiligabend-Dienst auf der Geburtsstation, mit Frühschicht und Eile.",
@@ -91,20 +106,6 @@
       "engelskirchen"
     ],
     "fetched": "2026-12-27T13:17:31.862081",
-    "feed_kommunen": []
-  },
-  {
-    "id": "c047c42afdda",
-    "title": "Erdrutsch: RB 25-Strecke zwischen Dieringhausen und Ründeroth gesperrt",
-    "summary": "Oberberg – Behinderungen auf der Regionalbahn-Strecke – Ersatzverkehr mit Bussen eingerichtet.",
-    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
-    "published": "Sun, 27 Dec 2026 09:36:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "gummersbach",
-      "engelskirchen"
-    ],
-    "fetched": "2026-12-27T10:17:36.895386",
     "feed_kommunen": []
   },
   {

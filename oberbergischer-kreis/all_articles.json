@@ -1,5 +1,48 @@
 [
   {
+    "id": "8bc47ed40437",
+    "title": "Bergischer HC verlegt Trainingsstätte nach Radevormwald – so lief die Saison",
+    "summary": "Die neue Trainingsstätte des Bergischen HC war im Frühjahr 2026 eines der großen Themen in der regionalen Sportszene. Wie es dazu kam und wie die Saisonvorbereitung für den Club dort gelaufen ist.",
+    "link": "https://www.rga.de/sport/regional/bergischer-hc-verlegt-trainingsstaette-nach-radevormwald-so-lief-die-saison-PP7E4J2CUNAF7BCYFNYZ4M47RM.html",
+    "published": "Mon, 28 Dec 2026 15:00:01 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-28T15:18:15.361089",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "a4988b8781f1",
+    "title": "Vom Aufstieg zum Absturz: Schönenbachs Landesligatraum droht zu zerplatzen",
+    "summary": "​​​​​​​Waldbröl – Beim SV Schönenbach war die Aufstiegseuphorie schnell verflogen – Nach einer schwierigen Halbserie steht der Klub am Scheideweg.",
+    "link": "http://www.oberberg-aktuell.de/fussball/vom-aufstieg-zum-absturz--sch--nenbachs-landesligatraum-droht-zu-zerplatzen-a-142346",
+    "published": "Mon, 28 Dec 2026 15:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "waldbroel"
+    ],
+    "fetched": "2026-12-28T15:18:19.713833",
+    "feed_kommunen": []
+  },
+  {
+    "id": "0ea211a7e1e4",
+    "title": "Erdrutsch: RB25-Strecke bleibt gesperrt",
+    "summary": "Oberberg - Behinderungen auf der Regionalbahn-Strecke - Ersatzverkehr mit Bussen eingerichtet - Geologische Begutachtung durch Experten (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+    "published": "Mon, 28 Dec 2026 14:50:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten",
+      "gummersbach",
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-28T15:18:19.714006",
+    "feed_kommunen": []
+  },
+  {
     "id": "160e18a31eff",
     "title": "Solingen/Remscheid: Gratis-Lesestoff: Der neue „Engelbert“ ist da Magazin B. Boll",
     "summary": "Das Hochglanzmagazin aus dem Hause B. Boll liegt ab sofort an zahlreichen Auslagestellen im Bergischen bereit. Was die Winter-Ausgabe bietet und wo man sie bekommt.",
@@ -498,20 +541,6 @@
       "wiehl"
     ],
     "fetched": "2026-12-27T11:21:11.931644",
-    "feed_kommunen": []
-  },
-  {
-    "id": "c047c42afdda",
-    "title": "Erdrutsch: RB 25-Strecke zwischen Dieringhausen und Ründeroth gesperrt",
-    "summary": "Oberberg – Behinderungen auf der Regionalbahn-Strecke – Ersatzverkehr mit Bussen eingerichtet.",
-    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
-    "published": "Sun, 27 Dec 2026 09:36:00 +0100",
-    "source": "Oberberg-Aktuell",
-    "kommunen": [
-      "gummersbach",
-      "engelskirchen"
-    ],
-    "fetched": "2026-12-27T10:17:36.895386",
     "feed_kommunen": []
   },
   {
