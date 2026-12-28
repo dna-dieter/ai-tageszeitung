@@ -1,5 +1,96 @@
 [
   {
+    "id": "65fd8a9a99aa",
+    "title": "Queen-Feeling in der Alten Drahtzieherei",
+    "summary": "Wipperfürth - Am 29. Januar ist die Queen-Tribute-Band \"The Queen Kings\" in Wipperfürth zu Gast - OA verlost 5 x 2 Karten.",
+    "link": "http://www.oberberg-aktuell.de/wipperfuerth/the-queen-kingss-a-142342",
+    "published": "Mon, 28 Dec 2026 10:05:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wipperfuerth"
+    ],
+    "fetched": "2026-12-28T10:17:57.769913",
+    "feed_kommunen": []
+  },
+  {
+    "id": "283f79e6e830",
+    "title": "Anhänger kracht in Gegenverkehr",
+    "summary": "Radevormwald – Anhänger löst sich während der Fahrt von Auto und prallt gegen entgegenkommenden Wagen – 59-Jähriger leicht verletzt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/anh--nger-kracht-in-gegenverkehr-a-142345",
+    "published": "Mon, 28 Dec 2026 10:02:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-28T10:17:57.770023",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c5024456594b",
+    "title": "Zwei Menschen bei Kollision leicht verletzt",
+    "summary": "Reichshof – Auf der B 256 bei Brüchermühle stießen am Samstag zwei Autos zusammen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-menschen-bei-kollision-leicht-verletzt-a-142344",
+    "published": "Mon, 28 Dec 2026 09:57:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-28T10:17:57.770093",
+    "feed_kommunen": []
+  },
+  {
+    "id": "b713bcfc7eea",
+    "title": "Kopfnuss mit Helm: Motocrossfahrer attackieren Jäger",
+    "summary": "Wiehl – Vier Unbekannte fuhren mit ihren Maschinen durch ein Naturschutzgebiet bei Marienhagen und verletzten einen Jäger, der sie zur Rede stellte – Der 40-Jährige wurde leicht verletzt – Polizei fahndet nach den Verdächtigen.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/kopfnuss-mit-helm--motocrossfahrer-attackieren-j--ger-a-142343",
+    "published": "Mon, 28 Dec 2026 09:44:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-28T10:17:57.770239",
+    "feed_kommunen": []
+  },
+  {
+    "id": "45afe4fbdabc",
+    "title": "POL-GM: Polizei bittet nach Körperverletzung um Hinweise",
+    "summary": "Wiehl (ots) - Am Sonntagnachmittag (27. Dezember) fuhren vier Motorradfahrer mit ihren Cross-Maschinen durch ein Naturschutzgebiet unweit der Ortschaft Marienhagen. Als sie gegen 15:30 Uhr von einem Jäger angetroffen und angesprochen wurden, ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416868",
+    "published": "Mon, 28 Dec 2026 09:28:04 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-28T10:17:56.338248",
+    "feed_kommunen": []
+  },
+  {
+    "id": "9727df42a950",
+    "title": "POL-GM: Unfall im Einmündungsbereich",
+    "summary": "Reichshof (ots) - Bei einem Verkehrsunfall in Brüchermühle wurden am Samstag (26. Dezember) zwei Menschen leicht verletzt. Gegen 16 Uhr wollte eine 27 jährige Kölnerin mit ihrem Volvo von der B 256 nach links auf die Eichenstraße in Richtung ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416864",
+    "published": "Mon, 28 Dec 2026 09:26:47 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "reichshof"
+    ],
+    "fetched": "2026-12-28T10:17:56.338414",
+    "feed_kommunen": []
+  },
+  {
+    "id": "3be772a11e20",
+    "title": "POL-GM: Anhänger kracht in Gegenverkehr",
+    "summary": "Radevormwald (ots) - Am Sonntag (27. Dezember) fuhr ein 36-Jähriger aus Lüdenscheid mit seinem PKW-Gespann (VW Golf und Anhänger) auf der B 229 von Halver in Richtung Radevormwald. Unweit der Einmündung \"Eich\" löste sich gegen 17:20 Uhr der ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416862",
+    "published": "Mon, 28 Dec 2026 09:25:42 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-28T10:17:56.338574",
+    "feed_kommunen": []
+  },
+  {
     "id": "54447bf93d91",
     "title": "Kreishaus am Abend",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
