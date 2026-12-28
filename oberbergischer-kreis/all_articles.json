@@ -1,5 +1,48 @@
 [
   {
+    "id": "0fff38cc61fa",
+    "title": "(Update 2) Spritpreisdeckel kommt: Erste Höchstpreise sollen ab 6. Januar gelten",
+    "summary": "Update: Gegen hohe Spritpreise kommt ein Deckel, die ersten Höchstpreise sollen ab dem 6. Januar gelten. Der Tankrabatt endet schon an Silvester.",
+    "link": "https://www.news-on-tour.de/348665/spritpreise-tankrabatt-oberberg/",
+    "published": "Mon, 28 Dec 2026 03:57:59 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-28T05:18:07.664709",
+    "feed_kommunen": []
+  },
+  {
+    "id": "7808b67bb470",
+    "title": "Hückeswagen: Kalender so bunt und vielfältig wie nie",
+    "summary": "Der Offene Adventskalender war in diesem Jahr größer als je zuvor in seiner elfjährigen Geschichte. Die Hauptorganisatorin blickt entsprechend zufrieden zurück.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/hueckeswagen-kalender-so-bunt-und-vielfaeltig-wie-nie-ADJGZKSJDGBTPKC2WZYC6643OY.html",
+    "published": "Mon, 28 Dec 2026 04:45:00 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2026-12-28T05:18:08.664521",
+    "feed_kommunen": [
+      "hueckeswagen"
+    ]
+  },
+  {
+    "id": "8c62c3138e82",
+    "title": "Bürgermeister Vujinovic nach einem Jahr im Amt – Bilanz zu Sicherheit und ÖPNV",
+    "summary": "Seit einem Jahr und zwei Monaten ist Dejan Vujinovic im Amt. Im Interview spricht er über die Stadtfinanzen, das Thema Sicherheit sowie Angebote für jungen Menschen.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/buergermeister-vujinovic-nach-einem-jahr-im-amt-bilanz-zu-sicherheit-und-oepnv-ZC6KTR2OW252RUYSE2RTIDOWJA.html",
+    "published": "Mon, 28 Dec 2026 04:30:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-28T05:18:09.435265",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
     "id": "d146b502a300",
     "title": "(Update 2) Gummersbach: Erdrutsch – RB 25 auch am Montag unterbrochen",
     "summary": "Update: Nach dem Erdrutsch bei Gummersbach fahren zwischen Dieringhausen und Ründeroth auch am Montag keine Züge der RB 25, Ersatzbusse sind unterwegs.",
@@ -24,6 +67,19 @@
       "gummersbach"
     ],
     "fetched": "2026-12-28T02:17:44.113882",
+    "feed_kommunen": []
+  },
+  {
+    "id": "767ff7d7d66e",
+    "title": "(Update 2) Oberberg: Kreisumlage steigt auf 43,54 Prozent – etwas weniger als geplant",
+    "summary": "Update: Der Kreistag hat den Doppelhaushalt beschlossen, die Kreisumlage in Oberberg steigt 2027 auf 43,54 Prozent statt der geplanten 44,4 Prozent.",
+    "link": "https://www.news-on-tour.de/344303/oberberg-kreisumlage-doppelhaushalt/",
+    "published": "Sun, 27 Dec 2026 19:16:07 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-28T05:18:07.666000",
     "feed_kommunen": []
   },
   {
@@ -5608,19 +5664,6 @@
       "bergneustadt"
     ],
     "fetched": "2026-12-15T13:18:06.676326",
-    "feed_kommunen": []
-  },
-  {
-    "id": "b037d9dc0e6e",
-    "title": "Spritpreise: Rekord 2,31 Euro bei uns, 2 Cent in Libyen – vielen reicht es",
-    "summary": "Einer fährt Rad, einer geht zu Fuß: Die Spritpreise regen viele auf. Was Super in anderen Ländern kostet und was ab Januar wegfällt.",
-    "link": "https://www.news-on-tour.de/348665/spritpreise-tankrabatt-oberberg/",
-    "published": "Tue, 15 Dec 2026 11:59:41 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-12-15T13:17:57.419151",
     "feed_kommunen": []
   },
   {
@@ -27085,19 +27128,6 @@
     "feed_kommunen": [
       "hueckeswagen"
     ]
-  },
-  {
-    "id": "c921b712019e",
-    "title": "Oberberg: Kreisumlage soll steigen – Kommunen zahlen fast 32 Millionen Euro mehr",
-    "summary": "Kreisumlage in Oberberg vor deutlichem Anstieg: Der Haushaltsentwurf 2027 sieht 44,4 Prozent und fast 32 Millionen Euro Mehrlast vor.",
-    "link": "https://www.news-on-tour.de/344303/oberberg-kreisumlage-doppelhaushalt/",
-    "published": "Fri, 06 Nov 2026 07:03:21 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "kreisweite-nachrichten"
-    ],
-    "fetched": "2026-11-06T08:17:00.311168",
-    "feed_kommunen": []
   },
   {
     "id": "4498d26768d5",
