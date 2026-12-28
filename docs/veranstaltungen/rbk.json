@@ -1,25 +1,5 @@
 [
   {
-    "titel": "Märchenwald Winterzauber",
-    "datum": "28. Dez 2026",
-    "datum_raw": "2026-12-28T12:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "ab 8 €",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
-  },
-  {
-    "titel": "Wandern & Workout",
-    "datum": "28. Dez 2026",
-    "datum_raw": "2026-12-28T12:30:00+02:00",
-    "ort": "Wanderparkplatz Eifgen, Eifgen 8, 42929 Wermelskirchen",
-    "preis": "ab 15 €",
-    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
-    "quelle": "Das Bergische",
-    "teaser": "Erleben Sie die perfekte Kombination aus Wandern in der Natur in Verbindung mit einem effektiven Workout. Es handelt sich um ein Ganzkörpertraining für jedes Fitnesslevel. Hier können Sie Energie tanken und abschalten. B"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "28. Dez 2026",
     "datum_raw": "2026-12-28T17:00:00+01:00",
@@ -28,6 +8,16 @@
     "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
     "quelle": "Das Bergische",
     "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
+  },
+  {
+    "titel": "Märchenwald Winterzauber",
+    "datum": "29. Dez 2026",
+    "datum_raw": "2026-12-29T12:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "ab 8 €",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
   },
   {
     "titel": "ZENsation",
@@ -398,5 +388,15 @@
     "link": "https://korkundkante.de/products/wein-crime-13-02-2027-bei-kork-kante-bechen",
     "quelle": "Das Bergische",
     "teaser": "Tauche ein in eine Welt voller Spannung und Genuss! Am Samstag, den 13. Februar 2027 laden wir Dich herzlich zu einem besonderen Abend bei Kork & Kante ein. Freu Dich auf eine einzigartige Kombination aus Weinprobe und i"
+  },
+  {
+    "titel": "Löwenland - Leben mit Löwin Sirga in Botswana",
+    "datum": "13. Feb 2027",
+    "datum_raw": "2027-02-13T18:00:00+01:00",
+    "ort": "Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach",
+    "preis": "ab 33 €",
+    "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=24e6f9d9-3779-43db-9215-ebd88398a6c5&datum=13.02.2027",
+    "quelle": "Das Bergische",
+    "teaser": "Von einem, der auszog, Wildhüter zu werden – und in Afrika fünfzehn Jahre lang ein unglaublich berührendes und intensives Leben führte: Valentin Grüner erzählt seine Geschichte zum ersten Mal live, zeigt unveröffentlicht"
   }
 ]
