@@ -1,5 +1,48 @@
 [
   {
+    "id": "2c23e0969e35",
+    "title": "Passantin beobachtet Einbrecher: Später klickten die Handschellen",
+    "summary": "Oberberg – Krimineller wollte in Engelskirchen in einen Baucontainer einbrechen – Waldbröl: Bargeld und Schmuck aus Wohnhaus entwendet – In Nümbrecht wurde ein vergessener Koffer zur Diebesbeute.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/passantin-beobachtet-einbrecher--sp--ter-klickten-die-handschellen-a-142372",
+    "published": "Tue, 29 Dec 2026 09:22:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen",
+      "nuembrecht",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-29T10:20:44.130245",
+    "feed_kommunen": []
+  },
+  {
+    "id": "73ec2a7ea979",
+    "title": "Waldbröl: Mann am Busbahnhof geschlagen – dazu drei weitere Polizeimeldungen",
+    "summary": "Am Busbahnhof in Waldbröl ist ein 37-Jähriger geschlagen worden – außerdem Einbrecher in Ründeroth und Ziegenhardt, Kofferdiebe in Nümbrecht.",
+    "link": "https://www.news-on-tour.de/350100/waldbroel-busbahnhof-angriff/",
+    "published": "Tue, 29 Dec 2026 08:20:38 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "engelskirchen",
+      "nuembrecht",
+      "waldbroel"
+    ],
+    "fetched": "2026-12-29T10:20:38.607327",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cd796d918e91",
+    "title": "Oberberg: TelefonSeelsorge kämpft gegen besetzte Leitung – 8.506 Anrufe 2025",
+    "summary": "Die TelefonSeelsorge in Oberberg will mehr Menschen erreichen: Wer gesprochen hat, kommt seit September meist erst am nächsten Tag wieder durch.",
+    "link": "https://www.news-on-tour.de/350103/oberberg-telefonseelsorge-gespraeche/",
+    "published": "Tue, 29 Dec 2026 08:20:35 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-29T10:20:38.607467",
+    "feed_kommunen": []
+  },
+  {
     "id": "9e245b2a16bc",
     "title": "37-Jähriger bei Auseinandersetzung am Busbahnhof verletzt",
     "summary": "Waldbröl – Der Waldbröler wurde von einem Unbekannten geschlagen – Polizei stellt den Verdächtigen.",
@@ -35,9 +78,9 @@
     "published": "Tue, 29 Dec 2026 08:55:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
-      "kreisweite-nachrichten",
       "engelskirchen",
-      "gummersbach"
+      "gummersbach",
+      "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-29T09:18:09.942734",
     "feed_kommunen": []
