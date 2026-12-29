@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "28. Dez 2026",
-    "datum_raw": "2026-12-28T17:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
     "titel": "Märchenwald Winterzauber",
     "datum": "29. Dez 2026",
     "datum_raw": "2026-12-29T12:00:00+01:00",
@@ -28,6 +18,16 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=91dce64e-1c24-4320-ba08-f7ed93255b0e&datum=29.12.2026",
     "quelle": "Das Bergische",
     "teaser": "Ein Handstand ist hier nicht nur ein Act – er ist ein Zustand der totalen Balance und Identifikation mit dem Sein. Mit der Show „ZENsation“ kehrt der Chinesische Nationalcircus zu seinen Wurzeln zurück: poetisch, philoso"
+  },
+  {
+    "titel": "Bensberger Hüttenzauber",
+    "datum": "29. Dez 2026",
+    "datum_raw": "2026-12-29T17:00:00+01:00",
+    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
+    "quelle": "Das Bergische",
+    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
