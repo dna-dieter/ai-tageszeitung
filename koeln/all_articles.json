@@ -1,5 +1,31 @@
 [
   {
+    "id": "5ec2cff3686d",
+    "title": "Zukunft des Automobilwerks: Ziehen Rüstungsfirmen auf das Kölner Ford-Gelände?",
+    "summary": "Laut Minister Liminski interessieren sich Rüstungskonzerne für Standorte in NRW – Arbeitgeberchef sieht Saarlouis als Blaupause.",
+    "link": "https://www.ksta.de/wirtschaft/zukunft-des-ford-standorts-kommt-ruestung-aufs-ford-gelaende-1449814",
+    "published": "Tue, 29 Dec 2026 05:02:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-29T06:20:20.454570",
+    "feed_kommunen": []
+  },
+  {
+    "id": "623494286ddb",
+    "title": "Nach Werks-Aus: Ford-Werk-Entwicklung braucht einen Plan",
+    "summary": "Für die Nachnutzung des Kölner Ford-Werks braucht es klare Regeln statt Spekulationen.",
+    "link": "https://www.ksta.de/koeln/kommentar-koeln-zukunft-des-ford-werks-nach-schliessung-1449820",
+    "published": "Mon, 28 Dec 2026 17:17:48 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-29T06:20:20.454608",
+    "feed_kommunen": []
+  },
+  {
     "id": "b4ae4d4fc76f",
     "title": "Öffentlichkeitsfahndung nach Vorfall im Juni: Kölner Polizei sucht Frau nach Angriff in Lindenthal",
     "summary": "Nach einem Angriff auf einen 38-Jährigen an der Bachemer Landstraße in Köln-Lindenthal fahndet die Polizei mit Fotos nach einer unbekannten Tatverdächtigen.",
@@ -23,6 +49,19 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-28T18:18:57.656348",
+    "feed_kommunen": []
+  },
+  {
+    "id": "37ddf6e70395",
+    "title": "Jahresrückblick 2026: Wer kommt und wer geht in der Kölner City",
+    "summary": "Das Jahr 2026 brachte in der Kölner Innenstadt zahlreiche Veränderungen. Wir blicken auf Schließungen, Neueröffnungen und geplante Umbauten zurück.",
+    "link": "https://www.ksta.de/koeln/koelner-innenstadt/koelner-city-geschaefte-eroeffnungen-und-schliessungen-1446766",
+    "published": "Mon, 28 Dec 2026 15:06:20 +0100",
+    "source": "Kölner Stadt-Anzeiger Köln",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-29T06:20:20.454654",
     "feed_kommunen": []
   },
   {
