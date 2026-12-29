@@ -10,16 +10,6 @@
     "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
   },
   {
-    "titel": "ZENsation",
-    "datum": "29. Dez 2026",
-    "datum_raw": "2026-12-29T20:00:00+01:00",
-    "ort": "Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=91dce64e-1c24-4320-ba08-f7ed93255b0e&datum=29.12.2026",
-    "quelle": "Das Bergische",
-    "teaser": "Ein Handstand ist hier nicht nur ein Act – er ist ein Zustand der totalen Balance und Identifikation mit dem Sein. Mit der Show „ZENsation“ kehrt der Chinesische Nationalcircus zu seinen Wurzeln zurück: poetisch, philoso"
-  },
-  {
     "titel": "Märchenwald Winterzauber",
     "datum": "30. Dez 2026",
     "datum_raw": "2026-12-30T12:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=24e6f9d9-3779-43db-9215-ebd88398a6c5&datum=13.02.2027",
     "quelle": "Das Bergische",
     "teaser": "Von einem, der auszog, Wildhüter zu werden – und in Afrika fünfzehn Jahre lang ein unglaublich berührendes und intensives Leben führte: Valentin Grüner erzählt seine Geschichte zum ersten Mal live, zeigt unveröffentlicht"
+  },
+  {
+    "titel": "Infoabend über Bienen: Was Sie schon immer über Imkerei wissen wollten",
+    "datum": "17. Feb 2027",
+    "datum_raw": "2027-02-17T17:00:00+01:00",
+    "ort": "Bergisches Museum für Bergbau, Handwerk und Gewerbe, Burggraben 19, 51429 Bergisch Gladbach",
+    "preis": "",
+    "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
+    "quelle": "Das Bergische",
+    "teaser": "Sie interessieren sich für Imkerei, wissen aber nicht, ob Sie es tatsächlich „wagen“ sollen, selber Bienen zu halten? Ein Grundkurs oder eine Imkerpatenschaft sind noch ein zu großer Schritt? Dann können Sie am Infoabend"
   }
 ]
