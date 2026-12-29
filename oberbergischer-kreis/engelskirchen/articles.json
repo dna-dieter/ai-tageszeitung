@@ -1,17 +1,30 @@
 [
   {
-    "id": "0ea211a7e1e4",
-    "title": "Erdrutsch: RB25-Strecke bleibt gesperrt",
-    "summary": "Oberberg - Behinderungen auf der Regionalbahn-Strecke - Ersatzverkehr mit Bussen eingerichtet - Geologische Begutachtung durch Experten (AKTUALISIERT).",
+    "id": "2d4a93f26c29",
+    "title": "Erdrutsch: Weiterhin Einschränkungen auf der RB25-Strecke - Ersatzbusse fahren wieder",
+    "summary": "Oberberg - Seit mehreren Tagen sorgt ein Erdrutsch bei Brunohl für Behinderungen auf der Regionalbahn-Strecke - Wegen Verspätungen sind auch wieder Ersatzbusse im Einsatz - Geologische Begutachtung durch Experten (AKTUALISIERT).",
     "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
-    "published": "Mon, 28 Dec 2026 14:50:00 +0100",
+    "published": "Tue, 29 Dec 2026 08:55:00 +0100",
     "source": "Oberberg-Aktuell",
     "kommunen": [
+      "kreisweite-nachrichten",
       "engelskirchen",
-      "gummersbach",
-      "kreisweite-nachrichten"
+      "gummersbach"
     ],
-    "fetched": "2026-12-28T15:18:19.714006",
+    "fetched": "2026-12-29T09:18:09.942734",
+    "feed_kommunen": []
+  },
+  {
+    "id": "5b7b8b38feca",
+    "title": "POL-GM: Passantin bemerkt Einbrecher",
+    "summary": "Engelskirchen (ots) - Am 28. Dezember (Montag) hat ein Mann versucht, in einen Baucontainer in der Rauscheider Straße in Ründeroth einzubrechen. Gegen 19:15 Uhr beobachtete eine Passantin, wie sich eine Person an einem Baucontainer zu schaffen ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6417547",
+    "published": "Tue, 29 Dec 2026 08:35:06 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "engelskirchen"
+    ],
+    "fetched": "2026-12-29T09:18:08.147353",
     "feed_kommunen": []
   },
   {
