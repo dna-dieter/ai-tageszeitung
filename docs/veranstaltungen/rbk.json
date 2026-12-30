@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Bensberger Hüttenzauber",
-    "datum": "30. Dez 2026",
-    "datum_raw": "2026-12-30T17:00:00+01:00",
-    "ort": "Schlossstraße, 51429 Bergisch Gladbach",
-    "preis": "",
-    "link": "https://www.facebook.com/bensbergerhuettenzauber/?locale=de_DE",
-    "quelle": "Das Bergische",
-    "teaser": "Der „Bensberger Hüttenzauber“ verlängert die festliche Stimmung über die Weihnachtstage hinaus. Bis zum 30. Dezember erwartet die Gäste ein abwechslungsreiches Programm mit Live-Musik und kulinarischen Themenabenden. Auf"
-  },
-  {
     "titel": "„Femme fatale“ mit dem Cirque Buffon",
     "datum": "30. Dez 2026",
     "datum_raw": "2026-12-30T19:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "https://www.dasbergische.de/aktivitaeten/veranstaltungen",
     "quelle": "Das Bergische",
     "teaser": "Sie interessieren sich für Imkerei, wissen aber nicht, ob Sie es tatsächlich „wagen“ sollen, selber Bienen zu halten? Ein Grundkurs oder eine Imkerpatenschaft sind noch ein zu großer Schritt? Dann können Sie am Infoabend"
+  },
+  {
+    "titel": "Die Nacht der Musicals",
+    "datum": "17. Feb 2027",
+    "datum_raw": "2027-02-17T20:00:00+01:00",
+    "ort": "Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach",
+    "preis": "ab 45 €",
+    "link": "http://www.bergischerloewe.de/programmdetails.aspx?vid=351d3e55-2b68-417f-9536-30addb3c501e&datum=17.02.2027",
+    "quelle": "Das Bergische",
+    "teaser": "nternationale Erfolgsmusicals, aktuelle Hits und altbekannte Klassiker! Stars der Originalproduktionen zeigen auf einer Reise durch die Welt der internationalen Musicals ausgewählte Solo-, Duett- und Ensemblenummern. Wel"
   }
 ]
