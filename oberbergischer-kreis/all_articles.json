@@ -1,5 +1,18 @@
 [
   {
+    "id": "c8b70afa0c9c",
+    "title": "Bergneustadt: Tischtennis-Krimi beim Schinkenturnier unter den Augen der Väter – Grothe Erster, Sasse Letzter",
+    "summary": "Fabian Grothe wehrt im Finale einen Matchball ab und gewinnt gegen Leon Werkshage. Ein Weltmeister wird Zwölfter und ein Chefredakteur Letzter.",
+    "link": "https://www.news-on-tour.de/350155/bergneustadt-tischtennis-turnier-2026/",
+    "published": "Wed, 30 Dec 2026 01:55:14 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "bergneustadt"
+    ],
+    "fetched": "2026-12-30T03:18:10.979416",
+    "feed_kommunen": []
+  },
+  {
     "id": "534e50f8bf97",
     "title": "(Update 2) Radevormwald: Auto überschlägt sich auf B483 – 82-Jähriger verletzt",
     "summary": "Update: Bei einem Unfall auf der B483 bei Radevormwald-Obernhof hat sich das Auto eines 82-Jährigen überschlagen, der Mann wurde nach bisherigem Kenntnisstand der Polizei leicht verletzt.",
@@ -265,8 +278,7 @@
     "source": "Oberberg-Aktuell",
     "kommunen": [
       "engelskirchen",
-      "gummersbach",
-      "kreisweite-nachrichten"
+      "gummersbach"
     ],
     "fetched": "2026-12-29T11:18:00.821541",
     "feed_kommunen": []
