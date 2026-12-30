@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Märchenwald Winterzauber",
-    "datum": "30. Dez 2026",
-    "datum_raw": "2026-12-30T12:00:00+01:00",
-    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
-    "preis": "ab 8 €",
-    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
-    "quelle": "Das Bergische",
-    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
-  },
-  {
     "titel": "Bensberger Hüttenzauber",
     "datum": "30. Dez 2026",
     "datum_raw": "2026-12-30T17:00:00+01:00",
@@ -38,6 +28,16 @@
     "link": "https://altenberger-hof.de/31-12-2026-casinonacht-im-altenberger-hof/",
     "quelle": "Das Bergische",
     "teaser": "Gönnen Sie sich eine Nacht voller Spannung, Glamour und Spitzenservice: Unsere Casinonacht verwandelt das Hotel in eine erstklassige Spielstätte. Erleben Sie echte Casino-Atmosphäre mit professionellen Croupiers an Poker"
+  },
+  {
+    "titel": "Märchenwald Winterzauber",
+    "datum": "31. Dez 2026",
+    "datum_raw": "2026-12-31T10:00:00+01:00",
+    "ort": "Märchenwald Altenberg, Märchenwaldweg 15, 51519 Odenthal",
+    "preis": "ab 8 €",
+    "link": "https://www.maerchenwald-altenberg.de/events-erleben/winterzauber/",
+    "quelle": "Das Bergische",
+    "teaser": "Ab dem 28. November erstrahlt der Märchenwald, an den Adventswochenenden und den Weihnachtsferien, in stimmungsvoller Illumination.Zwischen Bäumen, Wegen und Märchenfiguren schaffen leuchtende Installationen ein besonder"
   },
   {
     "titel": "Silvesterkonzert der Berliner Philharmoniker",
