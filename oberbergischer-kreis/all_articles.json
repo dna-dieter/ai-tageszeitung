@@ -1,5 +1,99 @@
 [
   {
+    "id": "38778c415e73",
+    "title": "Unglück in Radevormwald: Kind (5) stürzt aus Fenster bis zu 15 Meter in die Tiefe",
+    "summary": "Der Junge überlebt schwer verletzt. Die Polizei sagt, das Kind habe einen Schutzengel an seiner Seite gehabt.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/unglueck-in-radevormwald-kind-5-stuerzt-aus-fenster-bis-zu-15-meter-in-die-tiefe-MQWJ5ACUJJAL7I72LFCNVY477U.html",
+    "published": "Wed, 30 Dec 2026 12:02:49 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-30T12:17:52.336755",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "5c9eed7d4966",
+    "title": "Nymphensittich-Pärchen sucht neues Zuhause",
+    "summary": "Wiehl - Oberberg-Aktuell präsentiert das „Tier der Woche“ aus dem Tierheim Koppelweide in Wiehl.",
+    "link": "http://www.oberberg-aktuell.de/Wiehl/nymphensittich-p--rchen-sucht-neues-zuhause-a-142407",
+    "published": "Wed, 30 Dec 2026 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2026-12-30T12:17:56.065385",
+    "feed_kommunen": []
+  },
+  {
+    "id": "604e4e295222",
+    "title": "Zeuge beobachtet mutmaßlichen Einbrecher – Kraftstoff aus Lkw abgezapft",
+    "summary": "Oberberg – In Gummersbach hatten Unbekannte versucht, die Eingangstür eines Hauses aufzuhebeln – Einbruch auf Campingplatz in Wiehl.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zeuge-beobachtet-mutma--lichen-einbrecher-----kraftstoff-aus-lkw-abgezapft-a-142406",
+    "published": "Wed, 30 Dec 2026 11:32:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "gummersbach",
+      "wiehl"
+    ],
+    "fetched": "2026-12-30T12:17:56.065531",
+    "feed_kommunen": []
+  },
+  {
+    "id": "252143e05f75",
+    "title": "Osberghausen: Culturkirche plant Programm mit freiem Eintritt",
+    "summary": "Die Culturkirche in Osberghausen startet mit neuem Programm: Konzerte, Lesungen, Kabarett und Gespräche sind bei freiem Eintritt zu erleben.",
+    "link": "https://www.ksta.de/region/oberberg/culturkirche-osberghausen-programm-mit-freiem-eintritt-1451096",
+    "published": "Wed, 30 Dec 2026 11:21:55 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-30T12:17:55.058547",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8749cc8187e0",
+    "title": "Kamper Platz: Rat kippt Beschluss nach BSW-Patzer",
+    "summary": "Der Lindlarer Gemeinderat kippt seinen Oktober-Beschluss zum „Kamper Platz“ – die SPD ist verärgert, das BSW spricht von einem Missgeschick.",
+    "link": "https://www.ksta.de/region/oberberg/lindlar/lindlar-rat-kippt-beschluss-zum-kamper-platz-nach-bsw-panne-1451092",
+    "published": "Wed, 30 Dec 2026 11:20:05 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "lindlar"
+    ],
+    "fetched": "2026-12-30T12:17:55.058701",
+    "feed_kommunen": []
+  },
+  {
+    "id": "6bd02794c75b",
+    "title": "Silvester in Oberberg: Tierheim und Politik geben Tipps für Ihre Tiere",
+    "summary": "Rollladen zu, Radio an: Tierheim und Politik geben Tipps, wie Hund und Katze die Silvesternacht überstehen – und was Wildtieren helfen würde.",
+    "link": "https://www.ksta.de/region/oberberg/silvester-in-oberberg-tipps-fuer-haustiere-bei-boellerei-1451085",
+    "published": "Wed, 30 Dec 2026 11:16:14 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-30T12:17:55.058894",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1074f2063087",
+    "title": "Unfall im Oberbergischen Kreis: Fünfjähriger stürzt aus Fenster im zweiten Stock",
+    "summary": "Der Junge spielt in einer Wohnung, als das Unglück passiert. Die Polizei ermittelt, wie es zu dem Sturz aus dem Fenster kam.",
+    "link": "https://www.ksta.de/region/oberberg/fuenfjaehriger-stuerzt-aus-fenster-im-zweiten-stock-1451075",
+    "published": "Wed, 30 Dec 2026 11:08:52 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-30T12:17:55.059047",
+    "feed_kommunen": []
+  },
+  {
     "id": "7379dfcc6d8a",
     "title": "Fußgänger von Lieferwagen verletzt - Fahrer flüchtet",
     "summary": "Nümbrecht – 39-Jähriger wurde vom Außenspiegel eines Kleintransporters getroffen – Polizei stellte den flüchtigen Fahrer.",
