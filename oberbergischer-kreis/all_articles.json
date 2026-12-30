@@ -1,5 +1,33 @@
 [
   {
+    "id": "0176a50e2f65",
+    "title": "„Der größte Fehler ist, gar nicht zu laufen“",
+    "summary": "Der Verein „Röntgenlöper“ ging 2026 an den Start. Er führt die Laufabteilung des „TV Frischauf Lennep“ fort, der sich auflöst. Auch Radevormwalder engagieren sich im Verein, darunter das Ehepaar ...",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/radevormwald/der-groesste-fehler-ist-gar-nicht-zu-laufen-OEFTT6CVXXSPJWNEWAEFFDXVOE.html",
+    "published": "Wed, 30 Dec 2026 08:35:00 +0100",
+    "source": "RGA Radevormwald",
+    "kommunen": [
+      "radevormwald"
+    ],
+    "fetched": "2026-12-30T09:17:50.955804",
+    "feed_kommunen": [
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "0593547ea444",
+    "title": "Über Eichholz",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/--ber-eichholz-a-141927",
+    "published": "Wed, 30 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-30T09:17:55.797662",
+    "feed_kommunen": []
+  },
+  {
     "id": "002430c7344a",
     "title": "Hauptgewinn fällt aufs Los Nr. 65.370",
     "summary": "Die Weihnachtsverlosung des Stadtmarketing-vereins „Wir sind Hückeswagen“ endete Heiligabend, gestern wurden die Nummern der zehn Hauptgewinne im Schuhhaus Albus gezogen.",
@@ -293,7 +321,8 @@
     "source": "Oberberg-Aktuell",
     "kommunen": [
       "engelskirchen",
-      "gummersbach"
+      "gummersbach",
+      "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-29T11:18:00.821541",
     "feed_kommunen": []

@@ -1,5 +1,18 @@
 [
   {
+    "id": "0593547ea444",
+    "title": "Über Eichholz",
+    "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",
+    "link": "http://www.oberberg-aktuell.de/foto-des-tages/--ber-eichholz-a-141927",
+    "published": "Wed, 30 Dec 2026 08:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-30T09:17:55.797662",
+    "feed_kommunen": []
+  },
+  {
     "id": "f6bab23b89c3",
     "title": "In eigener Sache: Redakteur (w/m/d) gesucht",
     "summary": "Oberberg - Zur Unterstützung unserer Redaktion bei Oberberg-Aktuell suchen wir einen Redakteur in Vollzeit.",
@@ -36,6 +49,21 @@
       "kreisweite-nachrichten"
     ],
     "fetched": "2026-12-29T10:20:38.607467",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f988cae4e261",
+    "title": "Erdrutsch: Weiterhin Einschränkungen auf der RB 25-Strecke",
+    "summary": "Oberberg - Seit mehreren Tagen sorgt ein Erdrutsch bei Brunohl für Behinderungen auf der Regionalbahn-Strecke - Wegen Verspätungen waren auch wieder Ersatzbusse im Einsatz - Geologische Begutachtung durch Experten (AKTUALISIERT).",
+    "link": "http://www.oberberg-aktuell.de/oberbergischer-kreis/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+    "published": "Tue, 29 Dec 2026 08:55:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "engelskirchen",
+      "gummersbach",
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2026-12-29T11:18:00.821541",
     "feed_kommunen": []
   },
   {
