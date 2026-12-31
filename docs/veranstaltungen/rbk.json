@@ -1,15 +1,5 @@
 [
   {
-    "titel": "„Femme fatale“ mit dem Cirque Buffon",
-    "datum": "30. Dez 2026",
-    "datum_raw": "2026-12-30T19:00:00+01:00",
-    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
-    "preis": "",
-    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
-    "quelle": "Das Bergische",
-    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
-  },
-  {
     "titel": "Casinonacht im Altenberger Hof",
     "datum": "31. Dez 2026",
     "datum_raw": "2026-12-31T00:00:00+01:00",
@@ -48,6 +38,16 @@
     "link": "http://www.bergischerloewe.de/programmdetails.aspx?vid=0348fae4-afe2-4919-8053-a9e550556d00&datum=31.12.2026",
     "quelle": "Das Bergische",
     "teaser": "Klassik mit viel Schwung von Wolfgang Amadeus Mozart bis Johann Strauß erleben die Konzertbesucher an diesem Abend. Berühmte Walzer und Polkas der Wiener Strauss Familie stehen im Mittelpunkt des Konzertes. Das Orchester"
+  },
+  {
+    "titel": "„Femme fatale“ mit dem Cirque Buffon",
+    "datum": "31. Dez 2026",
+    "datum_raw": "2026-12-31T19:00:00+01:00",
+    "ort": "Hotel-Restaurant Wißkirchen, Am Rösberg 2, 51519 Odenthal",
+    "preis": "",
+    "link": "https://www.hotel-wisskirchen.de/das-spiegelzelt-in-altenberg/",
+    "quelle": "Das Bergische",
+    "teaser": "Der Cirque Bouffon gastiert zum 6. Mal mit einer faszinierenden Dinner-Show \"Femme fatale\" im nostalgischen Spiegelzelt in Altenberg. Das internationale Künstlerensemble des Cirque Bouffon verzaubert sein Publikum im Sti"
   },
   {
     "titel": "Schottland - Highlands & Islands",
