@@ -1,15 +1,5 @@
 [
   {
-    "titel": "Casinonacht im Altenberger Hof",
-    "datum": "31. Dez 2026",
-    "datum_raw": "2026-12-31T00:00:00+01:00",
-    "ort": "Altenberger Hof, Eugen-Heinen-Platz 7, 51519 Odenthal",
-    "preis": "ab 239 €",
-    "link": "https://altenberger-hof.de/31-12-2026-casinonacht-im-altenberger-hof/",
-    "quelle": "Das Bergische",
-    "teaser": "Gönnen Sie sich eine Nacht voller Spannung, Glamour und Spitzenservice: Unsere Casinonacht verwandelt das Hotel in eine erstklassige Spielstätte. Erleben Sie echte Casino-Atmosphäre mit professionellen Croupiers an Poker"
-  },
-  {
     "titel": "Märchenwald Winterzauber",
     "datum": "31. Dez 2026",
     "datum_raw": "2026-12-31T10:00:00+01:00",
@@ -398,5 +388,15 @@
     "link": "http://www.bergischerloewe.de/programmdetails.aspx?vid=351d3e55-2b68-417f-9536-30addb3c501e&datum=17.02.2027",
     "quelle": "Das Bergische",
     "teaser": "nternationale Erfolgsmusicals, aktuelle Hits und altbekannte Klassiker! Stars der Originalproduktionen zeigen auf einer Reise durch die Welt der internationalen Musicals ausgewählte Solo-, Duett- und Ensemblenummern. Wel"
+  },
+  {
+    "titel": "Aladin - Das Musical",
+    "datum": "19. Feb 2027",
+    "datum_raw": "2027-02-19T16:00:00+01:00",
+    "ort": "Bürgerhaus Bergischer Löwe, Konrad-Adenauer-Platz, 51465 Bergisch Gladbach",
+    "preis": "ab 27 €",
+    "link": "https://www.bergischerloewe.de/programmdetails.aspx?vid=24a7ed52-58e5-4a6e-b39e-e19dbe96d576&datum=19.02.2027",
+    "quelle": "Das Bergische",
+    "teaser": "Gerade erst hat Aladin Prinzessin Yasmin kennengelernt, die mit allen Mitteln versucht, ihr Volk vor dem bösen Zauberer Dschafar zu schützen, da wird er selbst in dessen fiese Machenschaften verwickelt. Dschafar will die"
   }
 ]
