@@ -1,5 +1,18 @@
 [
   {
+    "id": "1ca02684e716",
+    "title": "Silvesterbilanz: Feuerwehr Burscheid erlebt ruhigen Jahreswechsel",
+    "summary": "Die Feuerwehr Burscheid blickt auf einen ruhigen Jahreswechsel zurück. Zudem bleibt die Erweiterung des Gerätehauses in Dierath ein Thema.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/feuerwehr-burscheid-ruhige-silvesternacht-ohne-braende-1452272",
+    "published": "Fri, 01 Jan 2027 13:37:43 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2027-01-01T14:16:10.965792",
+    "feed_kommunen": []
+  },
+  {
     "id": "46a4e57daa5e",
     "title": "Silvesterbilanz: Feuerwehr macht feiernden Burscheidern ein großes Kompliment",
     "summary": "Die Einsatzkräfte mussten nur einmal ausrücken. Ganz anders verlief die Nacht in Leverkusen und Köln. Ein 14-Jähriger spielt dabei eine unrühmliche Rolle.",
@@ -30,6 +43,19 @@
       "wermelskirchen",
       "burscheid"
     ]
+  },
+  {
+    "id": "b9ced74df984",
+    "title": "Freizeit: Das kostet der Autorenn-Spaß in Burscheid ab 2027",
+    "summary": "Ab 2027 wird es für Erwachsene und Gruppen teurer, die Modellautobahn zu benutzen, unter anderem wegen der Umsatzsteuerpflicht.",
+    "link": "https://www.ksta.de/region/leverkusen/burscheid/megaphon-racing-center-burscheid-erhoeht-gebuehren-ab-2027-1450485",
+    "published": "Thu, 31 Dec 2026 16:18:00 +0100",
+    "source": "Kölner Stadt-Anzeiger Rhein-Berg",
+    "kommunen": [
+      "burscheid"
+    ],
+    "fetched": "2027-01-01T14:16:10.966156",
+    "feed_kommunen": []
   },
   {
     "id": "7343f4180fab",
