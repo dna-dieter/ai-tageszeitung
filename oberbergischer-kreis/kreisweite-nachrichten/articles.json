@@ -1,5 +1,44 @@
 [
   {
+    "id": "568525f00ade",
+    "title": "Weihnachtsbaum-Abholung in Oberberg",
+    "summary": "Oberberg - In den Kommunen finden diverse Sammelaktionen statt - Um Spenden wird gebeten.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/weihnachtsbaum-abholung-in-oberberg-----a-142203",
+    "published": "Fri, 01 Jan 2027 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:08.920855",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1ead7b542819",
+    "title": "Zwei Männer beim Abbrennen von Feuerwerk schwer verletzt",
+    "summary": "Oberberg – Polizei rückte während der Silvesternacht über 100-mal aus – Diverse Vorfälle mit Feuerwerk, einer davon endete für zwei Personen mit einem Krankenhausaufenthalt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-m--nner-beim-abbrennen-von-feuerwerk-schwer-verletzt-a-142461",
+    "published": "Fri, 01 Jan 2027 11:47:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:08.921148",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cbb351cce025",
+    "title": "POL-GM: Bilanz der Oberbergischen Polizei zum Jahreswechsel",
+    "summary": "Oberbergischer Kreis (ots) - Auch wenn der Jahreswechsel aus Sicht der Oberbergischen Polizei weitgehend friedlich verlief, hatten die Beamtinnen und Beamten viel zu tun. Kreisweit wurden sie in der Zeit zwischen 18 Uhr am Silvesterabend und 6 Uhr ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6418934",
+    "published": "Fri, 01 Jan 2027 11:02:34 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:07.831692",
+    "feed_kommunen": []
+  },
+  {
     "id": "22987d4868de",
     "title": "Der Morgen erwacht",
     "summary": "Oberberg – Das Foto des Tages auf Oberberg-Aktuell.",

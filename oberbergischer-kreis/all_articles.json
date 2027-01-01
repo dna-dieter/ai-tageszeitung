@@ -1,5 +1,127 @@
 [
   {
+    "id": "568525f00ade",
+    "title": "Weihnachtsbaum-Abholung in Oberberg",
+    "summary": "Oberberg - In den Kommunen finden diverse Sammelaktionen statt - Um Spenden wird gebeten.",
+    "link": "http://www.oberberg-aktuell.de/lokalmix/weihnachtsbaum-abholung-in-oberberg-----a-142203",
+    "published": "Fri, 01 Jan 2027 12:00:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:08.920855",
+    "feed_kommunen": []
+  },
+  {
+    "id": "c5b86a49ba54",
+    "title": "Zigarettenautomat in Bielstein aufgebrochen",
+    "summary": "Oberberg – Tat ereignete sich Mittwochnacht – Gummersbach: Unbekannte steigen ins Vereinsheim ein.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zigarettenautomat-in-bielstein-aufgebrochen-a-142462",
+    "published": "Fri, 01 Jan 2027 11:58:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2027-01-01T12:18:08.920964",
+    "feed_kommunen": []
+  },
+  {
+    "id": "34cbde1fdfbe",
+    "title": "Ruhige Silvesternacht für die Feuerwehren in Rade und Hückeswagen",
+    "summary": "Regen und Wind haben den Einsatzkräften in Radevormwald und Hückeswagen offenbar Arbeit erspart: Während die Feuerwehr in Rade in der Silvesternacht gar nicht ausrücken musste, gab es in Hückeswagen nur zwei Einsätze – beide ohne direkten Bezug zum Jahreswechsel.",
+    "link": "https://www.rga.de/lokales/oberbergischer-kreis/hueckeswagen/ruhige-silvesternacht-fuer-die-feuerwehren-in-rade-und-hueckeswagen-GRVB6REZ4NEKZHXB5DCUTCZWGE.html",
+    "published": "Fri, 01 Jan 2027 11:57:30 +0100",
+    "source": "RGA Hückeswagen",
+    "kommunen": [
+      "radevormwald",
+      "hueckeswagen"
+    ],
+    "fetched": "2027-01-01T12:18:03.349888",
+    "feed_kommunen": [
+      "hueckeswagen",
+      "radevormwald"
+    ]
+  },
+  {
+    "id": "1ead7b542819",
+    "title": "Zwei Männer beim Abbrennen von Feuerwerk schwer verletzt",
+    "summary": "Oberberg – Polizei rückte während der Silvesternacht über 100-mal aus – Diverse Vorfälle mit Feuerwerk, einer davon endete für zwei Personen mit einem Krankenhausaufenthalt.",
+    "link": "http://www.oberberg-aktuell.de/blaulicht/zwei-m--nner-beim-abbrennen-von-feuerwerk-schwer-verletzt-a-142461",
+    "published": "Fri, 01 Jan 2027 11:47:00 +0100",
+    "source": "Oberberg-Aktuell",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:08.921148",
+    "feed_kommunen": []
+  },
+  {
+    "id": "21434e51cc39",
+    "title": "POL-GM: Einbruch in Einfamilienhaus",
+    "summary": "Hückeswagen (ots) - In der Silvesternacht hebelten Unbekannte zwischen 17:45 Uhr und 1 Uhr das Fenster eines Einfamilienhauses in der Bachstraße auf. Die Kriminellen durchsuchten das gesamte Haus und entkamen mit Bargeld. Hinweise nimmt die ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6418943",
+    "published": "Fri, 01 Jan 2027 11:06:49 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "hueckeswagen"
+    ],
+    "fetched": "2027-01-01T12:18:07.831125",
+    "feed_kommunen": []
+  },
+  {
+    "id": "50c4beb211b1",
+    "title": "POL-GM: Unbekannte plündern Zigarettenautomat",
+    "summary": "Wiehl (ots) - In der Nacht zum Mittwoch (30. Dezember) brachen Kriminelle zwischen 0 Uhr und 10 Uhr einen Zigarettenautomaten in der Bielsteiner Straße auf. Sie stahlen Zigarettenschachteln und entkamen unerkannt. Hinweise nimmt das ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6418940",
+    "published": "Fri, 01 Jan 2027 11:05:40 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2027-01-01T12:18:07.831307",
+    "feed_kommunen": []
+  },
+  {
+    "id": "f438c9abc2d4",
+    "title": "POL-GM: Einbruch in Vereinsheim",
+    "summary": "Gummersbach (ots) - Ein Vereinsheim in der Peter-König-Straße war zwischen 12 Uhr am Mittwoch (30. Dezember) und 13:10 Uhr am Donnerstag das Ziel von Einbrechern. Die Unbekannten schoben den Rollladen der Terrassentür hoch und warfen die ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6418938",
+    "published": "Fri, 01 Jan 2027 11:04:18 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "gummersbach"
+    ],
+    "fetched": "2027-01-01T12:18:07.831487",
+    "feed_kommunen": []
+  },
+  {
+    "id": "cbb351cce025",
+    "title": "POL-GM: Bilanz der Oberbergischen Polizei zum Jahreswechsel",
+    "summary": "Oberbergischer Kreis (ots) - Auch wenn der Jahreswechsel aus Sicht der Oberbergischen Polizei weitgehend friedlich verlief, hatten die Beamtinnen und Beamten viel zu tun. Kreisweit wurden sie in der Zeit zwischen 18 Uhr am Silvesterabend und 6 Uhr ...",
+    "link": "https://www.presseportal.de/blaulicht/pm/65843/6418934",
+    "published": "Fri, 01 Jan 2027 11:02:34 +0100",
+    "source": "Presseportal Polizei OBK",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T12:18:07.831692",
+    "feed_kommunen": []
+  },
+  {
+    "id": "1121968b54a7",
+    "title": "Silvesterbilanz Oberberg: Zwei Schwerverletzte durch Feuerwerk in Wiehl, 105 Einsätze",
+    "summary": "Silvesterbilanz für Oberberg: In Wiehl-Alferzhagen verletzt ein Feuerwerkskörper zwei Männer schwer, die Polizei zählt kreisweit 105 Einsätze.",
+    "link": "https://www.news-on-tour.de/350463/silvesterbilanz-oberberg-2027/",
+    "published": "Fri, 01 Jan 2027 07:04:31 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wiehl"
+    ],
+    "fetched": "2027-01-01T12:18:01.937016",
+    "feed_kommunen": []
+  },
+  {
     "id": "b7b2597765e5",
     "title": "Rentensprechtag in Morsbach – Neu ab 01.02.2027",
     "summary": "Bisher erfolgte die Rentenberatung nach Terminvereinbarung zu den Öffnungszeiten des Rathauses. Ab Februar 2027, beginnend am 18.02.2027 findet nun ein Rentensprechtag jeweils am 1. und 3. Donnerstag des Monats jeweils von 8.00 – 12.00 Uhr und von 14.00 – 18.00 Uhr statt. Die Mitarbeiterin im Versicherungsamt der Gemeinde Morsbach, Frau Marita Schneider, hilft Ihnen, nach […] The post Rentensprech",
