@@ -1,5 +1,20 @@
 [
   {
+    "id": "61bcb1115832",
+    "title": "Unfall in Wiehl: 47-Jähriger verliert beide Hände beim Abbrennen von Feuerwerk",
+    "summary": "Zwei Männer aus Gummersbach und Nümbrecht verletzten sich schwer an Händen und Augen. Möglicherweise war der Böller illegal.",
+    "link": "https://www.ksta.de/region/oberberg/wiehl/wiehl-mann-verliert-haende-durch-feuerwerk-1452297",
+    "published": "Fri, 01 Jan 2027 13:54:58 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "wiehl",
+      "nuembrecht",
+      "gummersbach"
+    ],
+    "fetched": "2027-01-01T15:17:34.003490",
+    "feed_kommunen": []
+  },
+  {
     "id": "efae007179e2",
     "title": "Budenzauber: Schönenbach sagt ab, Gummersbach rückt nach",
     "summary": "Gummersbach – Zum 38. Mal führt der FC Borussia Derschlag sein traditionelles Hallenturnier durch – Zwei Tage vor dem Turnier hat der SV Schönenbach abgesagt, ein Nachrücker steht aber parat (AKTUALISIERT).",
@@ -24,6 +39,19 @@
       "gummersbach"
     ],
     "fetched": "2027-01-01T14:17:52.554597",
+    "feed_kommunen": []
+  },
+  {
+    "id": "8088ae697c13",
+    "title": "Kooperation mit Impence: Die Amateur-Elf der Hinrunde aus dem Kreis Berg",
+    "summary": "In Kooperation mit der Datenplattform Impence kürt die Sportredaktion künftig die besten Amateurfußballer der Region anhand objektiver Kennzahlen.",
+    "link": "https://www.ksta.de/region/rhein-berg/rhein-berg-lokalsport/kreis-berg-amateur-elf-der-hinrunde-mit-impence-gekuert-1452247",
+    "published": "Fri, 01 Jan 2027 12:26:05 +0100",
+    "source": "Kölner Stadt-Anzeiger Oberberg",
+    "kommunen": [
+      "kreisweite-nachrichten"
+    ],
+    "fetched": "2027-01-01T15:17:34.003616",
     "feed_kommunen": []
   },
   {
