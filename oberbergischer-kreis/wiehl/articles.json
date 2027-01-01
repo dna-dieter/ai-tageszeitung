@@ -1,5 +1,19 @@
 [
   {
+    "id": "834f2e9363bb",
+    "title": "Silvester-Drama in Wiehl: Beide Hände weg! Verliert 44-Jähriger sein Augenlicht?",
+    "summary": "Silvesterbilanz für Oberberg: Ein 47-Jähriger hat beim Feuerwerk in Wiehl-Alferzhagen beide Hände verloren, ein 44-Jähriger wurde schwer an den Augen verletzt, die Kriminalpolizei ermittelt.",
+    "link": "https://www.news-on-tour.de/350463/silvesterbilanz-oberberg-2027/",
+    "published": "Fri, 01 Jan 2027 21:10:13 +0000",
+    "source": "NEWS-on-Tour Oberberg",
+    "kommunen": [
+      "wiehl",
+      "gummersbach"
+    ],
+    "fetched": "2027-01-01T22:17:28.194612",
+    "feed_kommunen": []
+  },
+  {
     "id": "61bcb1115832",
     "title": "Unfall in Wiehl: 47-Jähriger verliert beide Hände beim Abbrennen von Feuerwerk",
     "summary": "Zwei Männer aus Gummersbach und Nümbrecht verletzten sich schwer an Händen und Augen. Möglicherweise war der Böller illegal.",
@@ -39,20 +53,6 @@
       "wiehl"
     ],
     "fetched": "2027-01-01T12:18:07.831307",
-    "feed_kommunen": []
-  },
-  {
-    "id": "1121968b54a7",
-    "title": "Silvesterbilanz Oberberg: Zwei Schwerverletzte durch Feuerwerk in Wiehl, 105 Einsätze",
-    "summary": "Silvesterbilanz für Oberberg: In Wiehl-Alferzhagen verletzt ein Feuerwerkskörper zwei Männer schwer, die Polizei zählt kreisweit 105 Einsätze.",
-    "link": "https://www.news-on-tour.de/350463/silvesterbilanz-oberberg-2027/",
-    "published": "Fri, 01 Jan 2027 07:04:31 +0000",
-    "source": "NEWS-on-Tour Oberberg",
-    "kommunen": [
-      "wiehl",
-      "gummersbach"
-    ],
-    "fetched": "2027-01-01T12:18:01.937016",
     "feed_kommunen": []
   },
   {
